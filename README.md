@@ -4,7 +4,7 @@ A public, source-numbered index of conjectures, proofs, counterexamples and refi
 
 **Literature audit — 26 December 2026**
 
-[All 311 entries and priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md) · [Extended Sun catalogue](docs/EXTENDED_CATALOG.md)
+[All 311 entries and priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md) · [Extended Sun catalogue](docs/EXTENDED_CATALOG.md) · [Submitted truncated-periods manuscript](docs/TRUNCATED_PERIODS.md)
 
 ## Research progress at a glance
 
@@ -31,6 +31,34 @@ A targeted literature search was performed for every source-numbered entry. **68
 | Sun 2020-C | 67 | 10 |
 | Sun 2021 | 72 | 17 |
 | Sun 2022 / AIMS | 83 | 16 |
+
+## Submitted manuscript: truncated periods (302 pages)
+
+[**Supercongruences for Apéry-like sequences and truncated periods**](docs/TRUNCATED_PERIODS.md), S. Pineda Montoya and V. Menđušić, manuscript dated 25 December 2026, reported submitted to HexagonMath on 26 December. The public article URL has not yet been verified. Related code and data DOI: [10.5281/zenodo.25647404](https://doi.org/10.5281/zenodo.25647404) (as cited in the submission; not the paper DOI).
+
+| Original source family | Catalogue entries addressed by submission |
+|---|---:|
+| Sun 2018 / PMD 2020 | 10 |
+| Sun 2020-A | 3 |
+| Sun 2020-B | 20 |
+| Sun 2020-C | 24 |
+| Sun 2021 | 32 |
+| Sun 2022 / AIMS | 24 |
+| **Total already in the 311-entry catalogue** | **113** |
+
+The [complete concordance](catalog/submitted_truncated_periods.csv) also contains **24 supplementary scope records** from the 2015 Domb/Almkvist–Zudilin paper (distinct from the dual-sequence paper), A9–A12, A26, Swisher, Cui–Gu–Tang, Beckwith et al. and the ternary equality. It distinguishes proof claims (63 existing catalogue entries), partial results (4), dependent claims (6), scope matches (36), corrections/refutations (2) and differences between original and published formulas (2). These are not counts of distinct new proofs.
+
+| Problem | Submission's stated progress |
+|---|---|
+| A26 | Weighted congruence at all odd prime-power heights and exact denominator; earlier unweighted results credited |
+| Swisher E.3 / F.3 | All stated classes claimed, with earlier ordinary cases credited |
+| SW-shifts | Bounded-degree valuation law for nonnegative shifts; cubic special form under the unit condition |
+| Cui–Gu–Tang 1.4 | Three sharp congruences at every height claimed |
+| SW-unit | Equivalent class-group and local-power criteria; universal nonvanishing remains open |
+| IV-C | Stronger digit restrictions and finiteness criteria; unrestricted uniqueness remains open |
+| Beckwith 1.6 | Partial ranges and exceptional-prime bound; universal exclusion remains open |
+
+The 113 mapped entries include one with earlier linked public literature. **180 of the 311 entries now have either a linked public contribution or a submission-level mapping.** Public proof counts above remain unchanged pending the public release. Prior dated public work takes precedence; no claim of new priority is made by the submission mapping.
 
 ## Priority and later contributions
 
@@ -69,7 +97,7 @@ The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourtee
 
 - The unrestricted Almkvist–Zudilin equality a(3n)=a(n) remains explicitly open in [HexagonMath 2612.08046v1](https://hexagonmath.org/2612.08046v1); a large finite exclusion does not settle the unbounded statement.
 - Separate higher-height Liu-type comparisons from the stated mod p⁴ result in [2612.08028v1](https://hexagonmath.org/2612.08028v1).
-- Check the 243 unmatched entries for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
+- Check the 243 entries without a confirmed public statement-level match (112 have a submission-level mapping) for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
 - Record subsequent proof versions and genuinely different proofs even when an earlier proof already exists. Preserve exact statement, prime range, truncation, modulus and all hypotheses.
 
 **How to contribute:** Link the original conjecture version and exact theorem or counterexample; provide the first publicly available date and subsequent versions; identify partial results and alternate proofs. A computation or a weaker congruence is not a proof of a universally quantified statement. No internal notes are used as public proof evidence.
