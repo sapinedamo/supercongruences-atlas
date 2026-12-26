@@ -12,13 +12,15 @@
 | Liu 2024 | 4 | 2 |
 | Cui–Sun 2026 | 1 | 1 |
 | Sun 2018 / PMD 2020 | 29 | 1 |
-| Sun 2020-A | 12 | 7 |
+| Sun 2020-A | 12 | 8 |
 | Sun 2020-B | 37 | 9 |
 | Sun 2020-C | 67 | 10 |
 | Sun 2021 | 72 | 17 |
 | Sun 2022 / AIMS | 83 | 16 |
 
 [Complete 311-entry priority table](../catalog/public_progress.csv) · [Chronological contribution records](../catalog/public_proof_history.csv) · [Original source register](../catalog/public_sources.csv)
+
+The [Sun 2019 journal collection](SUN2019.md) has its own 100-row register and is excluded from the 311-entry counts above.
 
 ## Statement-by-statement evidence
 
@@ -118,6 +120,10 @@ Earliest located full-scope record: [J.-C. Liu; H.-X. Ni — 2021-04-14](https:/
 Earliest located full-scope record: [J.-C. Liu; H.-X. Ni — 2021-04-14](https://doi.org/10.21136/CMJ.2021.0384-20).
 
 - **[J.-C. Liu; H.-X. Ni — 2021-04-14](https://doi.org/10.21136/CMJ.2021.0384-20)** — full proof claim; journal article. Two conjectures of Z.-H. Sun. Sum G_n/16^n; match to Conjecture 2.2. (Online article).
+
+### AT-043 — Sun 2020-A, 2.3
+
+[Original](https://arxiv.org/abs/2004.07172v2) · [Huimin Zheng, 2026-12-18](https://hexagonmath.org/2612.03955v1), Theorem 1.1. Theorem 1.1 claims all six split/inert branches at bases −16, 8, 32 modulo p²; reports Lean kernel checking, but the project was not included in the preprint. No independent verification.
 
 ### AT-046 — Sun 2020-A, 2.6
 
@@ -526,4 +532,4 @@ Earliest located full-scope record: [G.-S. Mao — 2025-11-06](https://www.resea
 
 ## Unassigned entries
 
-The 243 entries without confirmed statement-level matches remain in the [full table](../catalog/public_progress.csv), with original sources and explicit no-match status. They may already have solutions under different terminology, numbers or versions. They must not be represented as an open-problem count. Further work should compare original formulas clause by clause, earliest preprint versions, journal versions, formal proofs and citations in later literature.
+The 242 entries without confirmed statement-level matches remain in the [full table](../catalog/public_progress.csv), with original sources and explicit no-match status. They may already have solutions under different terminology, numbers or versions. They must not be represented as an open-problem count. Further work should compare original formulas clause by clause, earliest preprint versions, journal versions, formal proofs and citations in later literature.
