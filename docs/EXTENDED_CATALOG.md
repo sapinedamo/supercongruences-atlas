@@ -23,6 +23,10 @@ Original source: [arXiv:1512.00712](https://arxiv.org/abs/1512.00712), first dep
 | [6.13](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
 | [6.14](https://arxiv.org/abs/1512.00712) | Partial proof | [H.-L. Han and C. Wang, 13 October 2025](https://arxiv.org/abs/2510.11338) | Theorem 1.1 proves (i); Theorem 1.2 and Corollary 1.1 prove (iii). Scope of (ii) not confirmed here. |
 
+## Submitted manuscript on Apéry-like sequences and truncated periods
+
+The [submitted 302-page manuscript](TRUNCATED_PERIODS.md) has a dedicated statement-level crosswalk with the eleven **Z.-H. Sun** 2015 Domb/Almkvist–Zudilin source numbers (6.1–6.11), the **Z.-W. Sun** 2011 v59 entries A9–A12 and A26, the remark after A10, Swisher E.3/F.3 and related unit/shift problems, Cui–Gu–Tang 1.4, Beckwith et al. 1.6, and the Almkvist–Zudilin equality. These are 24 supplemental scope records, not 24 additional distinct solved problems. The submission is not counted as publicly released; earlier authors and partial proofs keep their chronology. See the [CSV](../catalog/submitted_truncated_periods.csv).
+
 ## Earlier collections and additional numbered statements
 
 | Original source / exact edition | Number | Earliest located public contribution | Later proof or extension / scope |
