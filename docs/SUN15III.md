@@ -1,6 +1,6 @@
 # A proposed proof of Sun 15(iii)
 
-The numbering is from [Z.-W. Sun, Open Conjectures on Congruences, 2019, pp. 13–14](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences). This is a repository argument for review. It concerns only part (iii). The valuation bound uses the weak inequality. If an extracted greater-than sign is read strictly, length one already contradicts it since both sides then equal zero.
+The numbering is from [Z.-W. Sun, Open Conjectures on Congruences, 2019, pp. 13–14](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences). This is a repository argument for review. For all four parts see the [complete argument](MORE_SUN.md). The valuation bound uses the weak inequality. If an extracted greater-than sign is read strictly, length one already contradicts it since both sides then equal zero.
 
 Let $p\equiv3\pmod4$ be prime, $m\in\{8,-16,32\}$ and $c_k=\binom{2k}k^2/m^k$. For every $n\ge1$ we claim
 
@@ -114,11 +114,11 @@ $$
 
 For $b=v_p(i)$ the last binomial has valuation exactly $r-b$ by writing it as $\frac N{2i}\prod_{j=1}^{2i-1}(1+N/j)$. The middle binomial has valuation at least $\lceil b/2\rceil$. Indeed the low $b$ digits in both addends $B_r\pm i$ agree with $B_r$. For each odd $j\le b$ its remainder modulo $p^j$ is $(3p^j-1)/4$, which causes a carry on doubling. Thus only $b\ge r-2$ can contribute modulo $p^{n+2}$.
 
-Put $D=p^{r-2}$ and write $i=Da$, $1\le a\le B_2$. We have $B_r=DB_2+B_{r-2}$ and $H=DH_2+H_{r-2}$. The leading unit of the middle binomial is the product of the leading units of $C_{r-2}$ and $\binom{H_2}{B_2+a}$, and their valuations add. To see this directly, iterate $j!=p^{\lfloor j/p\rfloor}\lfloor j/p\rfloor!U(j)$ and use $U(j)\equiv(-1)^{\lfloor j/p\rfloor}(j\bmod p)!\pmod p$. The sign in the factorial quotient is the parity of its valuation and there is no carry across the digit boundary since $2B_{r-2}=H_{r-2}$. The last binomial has leading term $-p^2/(2a)$ with relative error divisible by $p$. As every retained product has valuation at least $n+1$, this gives
+Put $D=p^{r-2}$ and write $i=Da$, $1\le a\le B_2$. We have $B_r=DB_2+B_{r-2}$ and $H=DH_2+H_{r-2}$. The leading unit of the middle binomial is the product of the leading units of $C_{r-2}$ and $\binom{H_2}{B_2+a}$, and their valuations add. To see this directly, iterate $j!=p^{\lfloor j/p\rfloor}\lfloor j/p\rfloor!U(j)$ and use $U(j)\equiv(-1)^{\lfloor j/p\rfloor}(j\bmod p)!\pmod p$. The sign in the factorial quotient is the parity of its valuation and there is no carry across the digit boundary since $2B_{r-2}=H_{r-2}$. The last binomial has leading term $p^2/(2a)$ with relative error divisible by $p$. As every retained product has valuation at least $n+1$, this gives
 
 $$
 P_H(3)-C_r\equiv C_{r-2}\,E\pmod {p^{n+2}},\qquad
-E=-\frac{p^2}{2}\sum_{a=1}^{B_2}\frac{(-1)^a}a\binom{H_2}{B_2+a}\pmod{p^3}.
+E=\frac{p^2}{2}\sum_{a=1}^{B_2}\frac{(-1)^a}a\binom{H_2}{B_2+a}\pmod{p^3}.
 $$
 
 We evaluate this short sum in two parts.
@@ -126,17 +126,17 @@ We evaluate this short sum in two parts.
 * For $a=pu$, $1\le u\le q$, the factorial calculation just used gives
 $\binom{H_2}{B_2+pu}/C_2\equiv\binom{2q}{q+u}/\binom{2q}q\pmod p$. Indeed both low digits are $d$, with one carry, and the upper denominator digits are $q+u,q-u$. The contribution is
 $$
-\frac{p C_2}2 (L_{2q}-L_q)\equiv-p^2(1+Q/2)\pmod{p^3}.
+-\frac{p C_2}2 (L_{2q}-L_q)\equiv p^2(1+Q/2)\pmod{p^3}.
 $$
 Here $\sum_{u=1}^q(-1)^u\binom{2q}{q+u}/u=-\binom{2q}q(L_{2q}-L_q)$ follows by comparing the linear coefficient in $\binom{2q+x}q=\sum_{u=0}^q\binom{2q}{q-u}\binom xu$, and $L_{2q}=L_h-1/h$.
 * For $a=pu+s$ with $1\le s<p$, Lucas' theorem leaves exactly $s=q+1+t$ with $0\le t\le h$, $0\le u\le q$. The contribution is
 $$
--\frac{p^2}2(-1)^{q+1}
+\frac{p^2}2(-1)^{q+1}
 \sum_{u=0}^q(-1)^u\binom h{q+1+u}
 \sum_{t=0}^h\frac{(-1)^t}{q+1+t}\binom ht
-=-\frac{p^2}2(-1)^{q+1}\binom{2q}q\frac{q!\,h!}{d!}
+=\frac{p^2}2(-1)^{q+1}\binom{2q}q\frac{q!\,h!}{d!}
 \pmod{p^3}.
 $$
-The first sum telescopes by Pascal's identity, and the second follows by integrating $x^q(1-x)^h$ from zero to one. Using $d!\,q!\equiv(-1)^q(p-1)!$ and $(p-1)!\equiv-(h!)^2$ modulo $p$, the factor $(-1)^{q+1}\binom{2q}q\,q!\,h!/d!$ reduces to $1/h\equiv-2$. This part gives $p^2$.
+The first sum telescopes by Pascal's identity, and the second follows by integrating $x^q(1-x)^h$ from zero to one. Using $d!\,q!\equiv(-1)^q(p-1)!$ and $(p-1)!\equiv-(h!)^2$ modulo $p$, the factor $(-1)^{q+1}\binom{2q}q\,q!\,h!/d!$ reduces to $1/h\equiv-2$. This part gives $-p^2$.
 
-Consequently $E\equiv-p^2Q/2\pmod{p^3}$, and $C_{r-2}\equiv(-p)^{n-1}\pmod {p^n}$ even at $r=2$. Adding to $C_r$ cancels the correction and gives $P_H(3)\equiv(-p)^n\pmod {p^{n+2}}$. Together with the deformation this proves both assertions in (iii).
+Consequently $E\equiv p^2Q/2\pmod{p^3}$, and $C_{r-2}\equiv(-p)^{n-1}\pmod {p^n}$ even at $r=2$. Since $(-p)^{n-1} p^2 Q/2=-(-p)^n pQ/2$, adding to $C_r$ cancels the correction and gives $P_H(3)\equiv(-p)^n\pmod {p^{n+2}}$. Together with the deformation this proves both assertions in (iii).

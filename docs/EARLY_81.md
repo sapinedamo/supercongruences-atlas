@@ -1,5 +1,7 @@
 # Sun 2019, twenty entries through No. 54
 
+**Subsequent results.** See [No. 15](MORE_SUN.md), [No. 17](BASE48.md), [No. 54(i)–(ii)](HARMONIC_54.md) and [the universal correction of 54(iii)](HEXAGON_00907.md). The following table is the previous review.
+
 This review uses [the 2019 journal record](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) and [the author's text](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences). The comparison covers the register, related preprints on arXiv and HexagonMath, and the formulas themselves. “Unresolved” records a gap in this review. It makes no claim of absolute priority or nonexistence of a proof. A counterexample to one clause disproves a conjunction but leaves its other clauses to be assessed on their own.
 
 ## Clause register

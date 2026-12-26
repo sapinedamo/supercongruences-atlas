@@ -1,0 +1,33 @@
+{
+  "sieve": {
+    "backend": "cuda",
+    "version": "2.0.0",
+    "command": "primes",
+    "method": "wheel",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "lo": 5,
+    "hi": 50000,
+    "batches": 1,
+    "bucket_batches": 0,
+    "extension": "stream-1",
+    "profile_applied": false,
+    "test_batches": 0,
+    "aux_limit": 0,
+    "compute_ms": 5.3994,
+    "verified": false,
+    "fallback": false,
+    "arguments": []
+  },
+  "prime_list_cpu_match": true,
+  "kernel": "periods82.cu",
+  "kernel_ms": 380.72525,
+  "block_threads": 64,
+  "primes": 5131,
+  "last_prime": 49999,
+  "base_vectors": 25655,
+  "direct_primes": 52,
+  "inert24": 2583,
+  "inert7": 2568,
+  "failures": 0,
+  "canonical_sha256": "134dfcf2f55d6e3eb82663622669d422113e4f4687551e3a946e9b98b03ed575"
+}

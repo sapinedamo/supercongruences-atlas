@@ -4,12 +4,12 @@ We use the numbering of [Z.-W. Sun, *Open Conjectures on Congruences*](https://d
 
 | ID | Result of the review | Outstanding part |
 |---|---|---|
-| SUN19-021 | Theorem F in [B] covers (i)–(ii). Below, (iii) reduces to one height at each odd prime | First admissible heights as the prime varies, and the prime 2 |
+| SUN19-021 | Theorem F in [B] covers (i)–(ii). Below, (iii) reduces to one height at each odd prime | [Odd-prime final digit](MORE_TOWERS.md). The binary case has a proposed proof |
 | SUN19-023 | Theorem G in [B] covers (2.24). Mao's prime evaluation extends below to every multiplier in (2.25) | Prime evaluation in (2.26) |
 | SUN19-024 | The unweighted cases have prior coverage. Below, (iii) has a denominator proof and (ii) reduces to one multiplier | Bernoulli evaluation in (ii) at $n=1$ |
 | SUN19-025 | The argument below covers (i)–(iii). Proposition 28.14 of [T] supplies (iv) | Independent review |
 | SUN19-026 | Part (i) is covered. A cubic endpoint with carries follows below for $p\ge5$ | The extra power of $pn$ and harmonic value in (ii), including the separate prime 3 |
-| SUN19-027 | The stated cases in (i) are covered. Below, (ii) reduces to one multiplier | Bernoulli evaluation in (ii) at $n=1$ |
+| SUN19-027 | The stated cases in (i) are covered. Below, (ii) reduces to one multiplier | [Prime evaluation supplied](SUN27_82.md). Independent review pending |
 | SUN19-029 | Prior results cover both parts | None |
 | AT-028, AT-032 | Two literal counterexamples in the inert comparisons | Revised statements would require separate proofs |
 | AT-031 | Theorem 26.1 of [T] gives (i) | (ii) |
@@ -65,7 +65,7 @@ Assume the assertion at height 2. With $r=1$, $M=0$, $N=h$, $L_0=8$, the left si
 
 The digits $h$ generate carries and $l$ stops them, even after incrementing the last digit of $M$ or $N$ by one. Thus $v_p(g(M))=v_p(g(M+1))=3(r-1)$ and $v_p(g(N+1))=3r$. For $r\ge2$ the three terms on the right of (4) have valuations at least $3r+4,3r+2,3r+2$. Each is at least $2r+4$. This proves the induction for even exponents and finishes the reduction.
 
-At 5 the check is $F(17)\equiv200\pmod{5^6}$, and at 7 it is $F(5)\equiv56\pmod{7^5}$. In both cases all admissible heights now follow. The base identities as $p$ varies and the separate assertion at $p=2$ remain open in this argument.
+At 5 the check is $F(17)\equiv200\pmod{5^6}$, and at 7 it is $F(5)\equiv56\pmod{7^5}$. In both cases all admissible heights now follow. The [further analysis](MORE_TOWERS.md) addresses the binary case and the first heights at odd primes.
 
 
 ## SUN19-029

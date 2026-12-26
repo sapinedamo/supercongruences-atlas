@@ -7,16 +7,18 @@
 | Outcome | Previously partial | Previously unlinked | All reviewed | Sun 2019 subset |
 | --- | --- | --- | --- | --- |
 | Earlier coverage | 1 | 0 | 1 | 1 |
-| Proposed proof | 1 | 23 | 24 | 15 |
+| Proposed proof | 2 | 24 | 26 | 17 |
 | Counterexample to a clause | 2 | 9 | 11 | 9 |
-| Partial result | 10 | 20 | 30 | 19 |
-| Unresolved in this review | 0 | 14 | 14 | 10 |
+| Partial result | 9 | 20 | 29 | 18 |
+| Unresolved in this review | 0 | 13 | 13 | 9 |
 | Domain issue | 0 | 1 | 1 | 1 |
 | **Total** | **14** | **67** | **81** | **55** |
 
-There are 79 families after merging AT-116 with AT-249 and AT-252 with AT-298. Of the 24 proposals, 22 are distinct at this level. The two additional records are one further family. These are source-level decisions. A proposed proof covers every part of the indicated source statement according to the argument supplied. It remains subject to verification of the proof and its inputs.
+There are 79 families after merging AT-116 with AT-249 and AT-252 with AT-298. Of the 26 proposals, 24 are distinct at this level. The two additional records are one further family. These are source-level decisions. A proposed proof covers every part of the indicated source statement according to the argument supplied. It remains subject to verification of the proof and its inputs.
 
 Sun 29 was already covered and was left as a cross-reference. AT-032 was already a recorded discrepancy. Sun 65 is kept apart because the last comparison and its table suggest different prime domains. A false component does not resolve the surviving components. Statements depending on the transfer or crystalline comparison arguments retain those dependencies in their proof notes.
+
+For Sun 15 the proposed proof uses the weak valuation inequality. A strict inequality fails at length one. See [new derivations](MORE_SUN.md), [the two-thirds cutoff](MORE_TOWERS.md) and [the correction to Sun 54](HEXAGON_00907.md). The [additional period comparisons](../catalog/period_comparisons.csv) are counted separately.
 
 ## Reading order
 
@@ -30,15 +32,15 @@ Start with the direct [counterexamples and device results](COMPUTATION_81.md), [
 | --- | --- | --- | --- |
 | [SUN19-006](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](RESIDUAL_81.md) | First digit of the base-2 and base-4 identities. Higher digits and the middle sum remain. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-013](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Unresolved in this review](EARLY_81.md) | The normalized cubic multinomial quotient and affine law remain unverified. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
-| [SUN19-015](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](SUN15III.md) | Proposed proof of both claims of (iii) for all three bases. Parts (i), (ii) and (iv) remain separate. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
-| [SUN19-017](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Unresolved in this review](EARLY_81.md) | The base-48 prime, reciprocal and affine statements require separate proofs. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
+| [SUN19-015](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Proposed proof](MORE_SUN.md) | Proposed coverage under the weak inequality in (iii). The strict reading fails at length one. Telescoping gives (i), reflection gives (ii), and Z.-H. Sun already implies (iv), later refined by Y. Liu. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
+| [SUN19-017](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](BASE48.md) | A polynomial Pell identity gives divisibility of the dilation numerator by p^(1+v_p(n)) at every length. Reflection gives the reciprocal first digit 4(p/3). The Bernoulli term, the reciprocal correction and the normalized affine law remain. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-018](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](RESIDUAL_81.md) | A Lucas block argument gives the first digit of both numerators for every n. The required precision is 2+2vₚ(n). | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
-| [SUN19-021](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](TOWERS_81.md) | Theorem F covers (i)–(ii). Proposed reduction of (iii) at odd primes to the first admissible height, settling all heights at 5 and 7. The varying-prime inputs and 2 remain. | [Source](https://hexagonmath.org/pdf/2612.00907v1#page=5) |
+| [SUN19-021](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](MORE_TOWERS.md) | Theorem F covers (i)–(ii). Proposed proof of (iii) at 2 for every admissible height, and one digit short for every odd prime. Hermite interpolation reduces the final digit to two explicit congruences modulo p². The earlier argument gives full precision at 5 and 7. | [Source](https://hexagonmath.org/pdf/2612.00907v1#page=5) |
 | [SUN19-023](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](TOWERS_81.md) | Theorem G covers (2.24). Proposed transfer from Mao gives (2.25) for all multipliers and reduces (2.26) to its prime sum, which remains to be evaluated in general. | [Source](https://arxiv.org/abs/1910.00779v2) |
 | [SUN19-024](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](TOWERS_81.md) | The unweighted cases are covered. Proposed denominator proof for (iii) and all-multiplier reduction of (ii). The prime Bernoulli coefficient still needs proof. | [Source](https://hexagonmath.org/pdf/2612.08173v1#page=137) |
 | [SUN19-025](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Proposed proof](TOWERS_81.md) | Proposed proof of (i)–(iii) by CM transfer, explicit branch division and digit carries, including a small-prime extension at 3. Proposition 28.14 already gives (iv). | [Source](https://hexagonmath.org/2612.08173v1) |
 | [SUN19-026](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](TOWERS_81.md) | Theorem 14.3 and finite exceptions give (i). Proposed cubic endpoint at 8 for p≥5. The stronger fourth-order harmonic residue in (ii) remains. | [Source](https://hexagonmath.org/pdf/2612.08173v1#page=117) |
-| [SUN19-027](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](TOWERS_81.md) | The stated branches of (i) are covered. Proposed transfer reduces all of (ii) to the prime Bernoulli coefficient at base −27. | [Source](https://hexagonmath.org/pdf/2612.08173v1#page=117) |
+| [SUN19-027](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Proposed proof](SUN27_82.md) | Theorem 14.4 with a finite exception gives (i). For (ii) a polynomial continuation of the Hessami Pilehrood WZ pair evaluates the fourth digit at every prime. The multiplier lemma transfers it to all n. | [Source](https://hexagonmath.org/pdf/2612.08173v1#page=117) |
 | [SUN19-029](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Earlier coverage](TOWERS_81.md) | Earlier coverage by combining Z.-H. Sun 5.2, Sun–Ye 1.8 and Theorem E of 2612.00907. No new proof counted. | [Source](https://hexagonmath.org/pdf/2612.00907v1#page=4) |
 | [SUN19-030](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](RESIDUAL_81.md) | The full power of 2 in the last divisibility follows termwise. Odd primes and the two normalized cutoffs remain. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-031](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](EARLY_81.md) | An earlier result covers lower precision. The refinements at −256 and 4096 and the normalized all-n quotients remain. | [Source](https://arxiv.org/pdf/1909.13173#page=2) |
@@ -54,7 +56,7 @@ Start with the direct [counterexamples and device results](COMPUTATION_81.md), [
 | [SUN19-051](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Unresolved in this review](EARLY_81.md) | Five weighted sums and divisibilities tested on a finite range. The five unweighted tables remain separate. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-052](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Unresolved in this review](EARLY_81.md) | Both harmonic-square congruences need proofs at the stated precision. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-053](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Counterexample to a clause](EARLY_81.md) | The middle sum in (ii) fails at p = 5 as printed. The six other claims are separate. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
-| [SUN19-054](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Counterexample to a clause](EARLY_81.md) | Part (iii) fails at p = 5, with 130 ≡ 5 mod 25. Parts (i) and (ii) are separate. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
+| [SUN19-054](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Counterexample to a clause](HEXAGON_00907.md) | Proposed proofs of (i)–(ii), including Mao’s earlier split comparison. Every admissible prime refutes (iii). The proposed replacement is 7p/(6R₇) modulo p². | [Source](https://hexagonmath.org/pdf/2612.00907v1) |
 | [SUN19-061](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](MIDDLE_81.md) | Exact reduction of G to two neighboring g values and the first digit of the G-block congruence. Higher precisions and F remain. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-065](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Domain issue](MIDDLE_81.md) | The last comparison fails at p = 5 under the opening domain (20 versus 0 mod 25). Its adjacent table omits this prime. The listed classes remain separate. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
 | [SUN19-067](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | [Partial result](MIDDLE_81.md) | Positivity holds at every length by pairing consecutive terms. Integrality and the correction (4.18) require proof. | [Source](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) |
@@ -110,7 +112,7 @@ Start with the direct [counterexamples and device results](COMPUTATION_81.md), [
 | [DUAL-07](https://arxiv.org/abs/1512.00712v5) | [Partial result](DUAL_81.md) | Part (ii) follows from a polynomial sum with an endpoint correction. The two-digit assertions in (i) remain. | [Source](https://arxiv.org/abs/1512.00712v5) |
 | [DUAL-08](https://arxiv.org/abs/1512.00712v5) | [Unresolved in this review](DUAL_81.md) | The degree-two generating function identifies the transform. The squared CM values and the 48n+25 weight remain. | [Source](https://arxiv.org/abs/1512.00712v5) |
 | [DUAL-09](https://arxiv.org/abs/1512.00712v5) | [Unresolved in this review](DUAL_81.md) | The linear transform is explicit. All required vanishing classes and the weighted evaluation still need proof. | [Source](https://arxiv.org/abs/1512.00712v5) |
-| [DUAL-13](https://arxiv.org/abs/1512.00712v5) | [Proposed proof](DUAL_81.md) | Two exact summation identities and endpoint cancellation give all eight congruences, using previous square-sum evaluations. | [Source](https://arxiv.org/abs/2506.18287) |
+| [DUAL-13](https://arxiv.org/abs/1512.00712v5) | [Proposed proof](DUAL_81.md) | All eight formulas. The exact endpoint identities extend to arbitrary length. The prime-length result extends to p-adic parameters with x(1+x) a unit. | [Source](https://arxiv.org/abs/2506.18287) |
 | [EXT-R26-21](https://arxiv.org/abs/1504.01028) | [Partial result](COMPUTATION_81.md) | No zero in the 174,321 eligible primes through 5,000,000. The first digit still requires a universal argument. | [Source](https://hexagonmath.org/2612.08173v1) |
 | [EXT-R26-23](https://arxiv.org/abs/2206.11779v1) | [Partial result](RESIDUAL_81.md) | MS §§19.9–19.16 give finite exclusions and a bound on the number of exceptions. A uniform exclusion in the remaining sectors is missing. | [Source](https://hexagonmath.org/2612.08173v1) |
 | [EXT-R26-24](https://hexagonmath.org/2612.08046v1) | [Partial result](RESIDUAL_81.md) | Simultaneous digit bounds, an odd-part restriction and lacunarity constrain any additional solution. Unrestricted uniqueness remains unresolved. | [Source](https://hexagonmath.org/2612.08173v1) |
@@ -143,6 +145,15 @@ python3 tools/verify_r24_81.py
 python3 tools/g81.py
 python3 tools/scan_trinomial_81.py
 python3 tools/sw_unit_81.py
+python3 tools/check_00907.py
+python3 tools/periods82.py
+python3 tools/check_quartic82.py
+python3 tools/check_catalan82.py
+python3 tools/check_sun82extra.py
+python3 tools/check_towers82.py
+python3 tools/check_harmonic54.py
+python3 tools/check_sun27_82.py
+python3 tools/check_base48.py
 ~~~
 
 The earlier public-source matrix and proposal-group CSV are preserved as the baseline. Use the review CSV for the latest disposition of these IDs. AI-assisted research and code were used in this review. The notes record proposals, without a claim of formal verification, independent peer review or first publication.

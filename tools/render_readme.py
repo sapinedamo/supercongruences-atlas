@@ -19,6 +19,11 @@ def read(name):
 
 main = read('combined_progress')
 extra = read('supplementary_sources')
+comparisons = {v['id']:v for v in read('period_comparisons')}
+additional = [v for v in comparisons.values() if v['additional_proposal']=='yes']
+assert set(comparisons)<=set(v['id'] for v in main+extra) and len(comparisons)==33
+assert len(additional)==15 and len({v['family'] for v in additional})==11
+assert all((ROOT/v['argument']).exists() and v['scope']=='exact' and v['id'] not in review.index for v in additional)
 submitted = {r['catalogue_id']: r for r in read('submitted_truncated_periods')}
 checks = {r['id']: r for r in read('clause_checks')}
 history = defaultdict(list)
@@ -337,6 +342,28 @@ def entry(row):
             new = link('Long, Osburn & Swisher (2014)', 'https://arxiv.org/abs/1404.4723') + '<br>' + link('C. Wang & S.-J. Wang (2025)', result['reference']) + '<br>' + new
         refs = new if refs == 'No proposal located' else refs+'<br>'+new
         details = safe(result['summary'])
+    if i in comparisons:
+        finding = comparisons[i]
+        if finding['additional_proposal']=='yes' or finding['scope']=='refuted':
+            refs = refs.replace('No confirmed proposal<br>', '').replace('No proposal located','')
+        if finding['additional_proposal']=='yes':
+            flag = 'Proposed proof'
+        else:
+            flag = {'exact':'Prior coverage','refuted':'Correction and scope',
+                    'partial':'Clause comparison','related':'Related result'}[finding['scope']]
+        if i not in review.index and finding['scope']!='related':
+            details = safe(finding['summary'])
+        if i=='AT-028':
+            details += ' ' + safe(finding['summary'])
+        if i!='SUN19-054':
+            refs = '<br>'.join(x for x in (refs,link(flag, finding['argument'])) if x)
+    if i=='SUN19-015':
+        refs = link('Z.-H. Sun (2022), (iv)', 'https://arxiv.org/pdf/2210.17255v4#page=28') + '<br>' + link('Y. Liu, stronger (iv)', 'https://borowiecki.dev/pdf/2610.34160#page=8') + '<br>' + refs
+    if i=='SUN19-054':
+        refs = link('Tauraso (2017), (23) and (26)','https://arxiv.org/abs/1701.00729') + '<br>' + link('G.-S. Mao and R. Tauraso, part of (i)','https://doi.org/10.1016/j.jmaa.2024.128651') + '<br>' + link('Proposed proof of (i)–(ii)','docs/HARMONIC_54.md') + '<br>' + refs
+    if i=='DUAL-13':
+        title = 'Eight square-sum congruences for Catalan transforms at −16, −27, −64 and −432'
+        refs += '<br>' + link('Parameter extension','docs/CATALAN_82.md')
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
@@ -360,7 +387,15 @@ def make_index():
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     sections = ['# Supercongruences Atlas',
         '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[Latest review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        '[Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        '## Factorial blocks and truncated periods',
+        '**15 further records in 11 families have proposed proofs outside the review of 81.** The [crosswalk](catalog/period_comparisons.csv) includes previously covered statements, corrections and related results. Only the rows marked yes in its additional proposal column enter this count.',
+        table(['Argument','Additional records','Families','Catalogue IDs'],[
+            [link('Factorial blocks and companion papers','docs/HEXAGON_00907.md'),10,7,'AT-019, 094, 108, 110, 227, 241–245'],
+            [link('Cubic periods and harmonic weights','docs/HARMONIC_54.md'),2,2,'AT-020, 021'],
+            [link('Quartic moments at 2304','docs/QUARTIC_82.md'),3,2,'AT-173, 251, 297']]),
+        'The [109-page preprint](https://hexagonmath.org/pdf/2612.00907v1) proves polynomial moment statements. The reciprocal-weight conclusions also use earlier results and the derivations linked above. The 2020 versions AT-109, 111 and 112 have false clauses. Their journal counterparts are counted separately. Independent review of the transfer and comparison inputs is pending.',
+        '[Sun 15](docs/MORE_SUN.md) · [Sun 17](docs/BASE48.md) · [Sun 21](docs/MORE_TOWERS.md) · [Sun 27](docs/SUN27_82.md) · [Sun 54(i)–(ii)](docs/HARMONIC_54.md) · [Sun 54(iii)](docs/HEXAGON_00907.md#a-universal-correction-of-sun19-054iii) · [Catalan transforms](docs/CATALAN_82.md) · [Five-base CUDA run](docs/PERIODS_82.md)',
         *review.opening(table), '## Programme scope', '**Historical baseline before the 81-entry review**', *audit.programme_section()[1:], *audit.priority_section(), '## Source index']
     index = []
     for source in sources:
@@ -408,7 +443,7 @@ def make_index():
     cols.append(['**Total**',len(main),len(sun),len(original)])
     nms = sum(i in submitted and submitted[i]['submitted_result_type'] in ('submitted-proof-claim','submitted-proposed-proof') for i in in_main)
     sections.extend(['## Progress',
-        '**Pre-review counts.** For current decisions see the [81-entry review](#review-of-81-entries).',
+        '**Pre-review counts.** For current decisions see [the comparisons](#factorial-blocks-and-truncated-periods) and the [81-entry review](#review-of-81-entries).',
         f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} entries then unmatched, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently. The seven supplementary proposals in the [scope review](docs/PROPOSED_PROOFS.md) fall outside this table.',
         table(['Evidence before the latest review','Main entries','Sun 2019','Previously unmatched'],cols),
         f'The main catalogue has public records for {a} entries. The 302-page preprint is compared with {b} of them, including {both} with another public reference. Of the {len(main)-a} entries without a linked paper, {len(main)-a-missing} have an exact arithmetic check only. In the main catalogue, {nms} entries have direct proof proposals in the preprint, including overlapping editions and prior results. The dashboard counts each source entry once.',

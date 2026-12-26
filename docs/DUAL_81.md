@@ -104,7 +104,7 @@ For 6.2 and 6.3 the same reflection gives the parameters $-2/3,-5/6$ in the prod
 
 ## A proposed proof of all eight congruences in 6.13
 
-See the [original displays on p. 32](https://arxiv.org/pdf/1512.00712v5#page=32). Take $d=2,3,4,6$, respectively, with the original bounds $p>2,3,3,5$. Set $a=1/d$, $c=a(1-a)$, $x=-a$, $s=\langle x\rangle_p$, $e=(-1)^s$, $u=1-c$, and
+See the [general parameter extension](CATALAN_82.md) and the [original displays on p. 32](https://arxiv.org/pdf/1512.00712v5#page=32). Take $d=2,3,4,6$, respectively, with the original bounds $p>2,3,3,5$. Set $a=1/d$, $c=a(1-a)$, $x=-a$, $s=\langle x\rangle_p$, $e=(-1)^s$, $u=1-c$, and
 
 $$
 A_j=\binom{x}j\binom{-1-x}j,\quad
