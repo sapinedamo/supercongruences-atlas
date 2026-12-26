@@ -4,35 +4,45 @@ A public, source-numbered index of conjectures, proofs, counterexamples and refi
 
 **Literature audit — 26 December 2026**
 
-[All 311 entries and priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md) · [Extended Sun catalogue](docs/EXTENDED_CATALOG.md) · [Submitted truncated-periods manuscript](docs/TRUNCATED_PERIODS.md)
+[Combined main table — all 411 entries](catalog/combined_progress.csv) · [Original 311 entries and public priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md) · [Extended Sun catalogue](docs/EXTENDED_CATALOG.md) · [Submitted truncated-periods manuscript](docs/TRUNCATED_PERIODS.md)
 
-## Research progress at a glance
+## Research progress at a glance — public literature and submitted manuscript
 
-**411 source-numbered entries** in the two primary registers: the previous 311 entries plus the complete [Sun 2019 collection (100 entries)](docs/SUN2019.md). The two registers are counted separately below to preserve original edition numbering.
+**411 source-numbered entries** across both primary registers. The [combined main table (CSV)](catalog/combined_progress.csv) places dated public evidence and the claims in [*Supercongruences for Apéry-like sequences and truncated periods* (302 pages)](docs/TRUNCATED_PERIODS.md) side by side. It retains public priority independently of submission-level coverage.
 
-| Public evidence status | Source entries |
-|---|---:|
-| Public full-proof claim located | **32** |
-| Public refutation claim located | **1** |
-| Public refutation/correction of a clause | **1** |
-| Public partial proof located | **16** |
-| Related result or scope match requiring closer comparison | **19** |
-| No statement-level match confirmed during this search pass | **242** |
-| **Total source-numbered entries** | **311** |
+| Combined evidence status (mutually exclusive) | Source entries | Meaning |
+|---|---:|---|
+| Public full-proof claim | **33** | Dated public source |
+| Public refutation claim | **1** | Dated public source |
+| Public clause refutation/correction | **1** | Not necessarily whole statement |
+| Public partial proof | **32** | Incomplete scope |
+| Public related result or candidate | **23** | Scope comparison pending |
+| Submitted proof claim (no prior public match in register) | **63** | 302-page submitted manuscript |
+| Submitted correction/refutation (no prior public match in register) | **2** | Original formula corrected or counterexample; scope varies |
+| Submitted partial proof only | **3** | Three additional rows; one overlap already counted under public full proof |
+| Submitted dependent proof claim | **6** | Hypotheses/comparisons remain |
+| Submitted scope match | **36** | Clause-level comparison pending |
+| Submitted version discrepancy | **2** | Original and published formula differ |
+| No linked public or submission-level match | **209** | Not a count of open conjectures |
+| **Total** | **411** | Source-numbered records, not distinct conjectures |
 
-A targeted literature search was performed for every source-numbered entry. **69 entries now have linked public literature**, with **97 contribution records** in the chronological register. A full-proof claim identifies the scope asserted by the cited work, not independent certification. The remaining entries are not automatically open. Some entries are the same mathematical conjecture in different editions, and one is a remark; the figures are catalogue coverage, not counts of distinct mathematical problems solved.
+**202 of 411 entries** have linked public literature or a submission-level mapping (90 public, 112 additional through the manuscript). **209** have neither in the current concordance, compared with 321 lacking a public match alone. The submission's 63 proof claims and two correction/refutation records are therefore visible in the principal progress table without being misrepresented as public priority or independently certified proofs. No result is counted twice in this table. An exact formula crosswalk to the 2019 journal collection remains outstanding; some source entries are duplicate statements in different editions and one is a remark.
 
-| Original source family | Entries | Linked literature |
-|---|---:|---:|
-| Sun 2026 | 6 | 5 |
-| Liu 2024 | 4 | 2 |
-| Cui–Sun 2026 | 1 | 1 |
-| Sun 2018 / PMD 2020 | 29 | 1 |
-| Sun 2020-A | 12 | 8 |
-| Sun 2020-B | 37 | 9 |
-| Sun 2020-C | 67 | 10 |
-| Sun 2021 | 72 | 17 |
-| Sun 2022 / AIMS | 83 | 16 |
+| Original source family | Entries | Public literature linked | Submission mapping | Of which submission proof claims | Submission corrections | No public or submission match |
+|---|---:|---:|---:|---:|---:|---:|
+| Sun 2026 | 6 | 5 | 0 | 0 | 0 | 1 |
+| Liu 2024 | 4 | 2 | 0 | 0 | 0 | 2 |
+| Cui–Sun 2026 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Sun 2018 / PMD 2020 | 29 | 1 | 10 | 7 | 0 | 19 |
+| Sun 2020-A | 12 | 8 | 3 | 3 | 0 | 1 |
+| Sun 2020-B | 37 | 9 | 20 | 8 | 1 | 8 |
+| Sun 2020-C | 67 | 10 | 24 | 21 | 1 | 33 |
+| Sun 2021 | 72 | 17 | 32 | 0 | 0 | 23 |
+| Sun 2022 / AIMS | 83 | 16 | 24 | 24 | 0 | 43 |
+| Z.-W. Sun 2019 | 100 | 21 | 0 | 0 | 0 | 79 |
+| **Total** | **411** | **90** | **113** | **63** | **2** | **209** |
+
+The 113 submission-mapped rows overlap the public literature in one row, AT-040. Across both public registers there are 130 dated contribution records. The earlier 311-row public-only table and the 100-row public-only table remain available separately.
 
 ## Submitted manuscript: truncated periods (302 pages)
 
@@ -48,7 +58,7 @@ A targeted literature search was performed for every source-numbered entry. **69
 | Sun 2022 / AIMS | 24 |
 | **Total already in the 311-entry catalogue** | **113** |
 
-The [complete concordance](catalog/submitted_truncated_periods.csv) also contains **24 supplementary scope records** from the 2015 Domb/Almkvist–Zudilin paper (distinct from the dual-sequence paper), A9–A12, A26, Swisher, Cui–Gu–Tang, Beckwith et al. and the ternary equality. It distinguishes proof claims (63 existing catalogue entries), partial results (4), dependent claims (6), scope matches (36), corrections/refutations (2) and differences between original and published formulas (2). These are not counts of distinct new proofs.
+The [complete concordance](catalog/submitted_truncated_periods.csv) contains **137 scope records (113 primary + 24 supplementary)**; the latter are from the 2015 Domb/Almkvist–Zudilin paper (distinct from the dual-sequence paper), A9–A12, A26, Swisher, Cui–Gu–Tang, Beckwith et al. and the ternary equality. It distinguishes proof claims (63 existing catalogue entries), partial results (4), dependent claims (6), scope matches (36), corrections/refutations (2) and differences between original and published formulas (2). The 24 supplementary records comprise five proof claims (A26, Swisher E.3, F.3, SW-shifts and Cui–Gu–Tang 1.4), eight scope matches, six dependent claims (one a remark), two partial proofs and three explicitly open questions with partial advances. Across the full 137-record concordance: **68 proof claims and two correction/refutation claims**; not 70 distinct conjectures newly proved. SW-shifts is an extension and the simple cubic specialization requires the unit condition. Of the 68 proof-claim records, 67 refer to numbered conjectures and one (SW-shifts) to an extension. Section 31.1 explicitly pairs six preprint/journal entries (12 rows); grouping just those pairs yields 61 numbered proof-claim groups, plus the extension. This grouping is not an exact formula-equivalence classification (one inert assertion asks for different precision), and further overlap or prior proofs may reduce novelty.
 
 | Problem | Submission's stated progress |
 |---|---|
@@ -60,7 +70,7 @@ The [complete concordance](catalog/submitted_truncated_periods.csv) also contain
 | IV-C | Stronger digit restrictions and finiteness criteria; unrestricted uniqueness remains open |
 | Beckwith 1.6 | Partial ranges and exceptional-prime bound; universal exclusion remains open |
 
-The 113 mapped entries include one with earlier linked public literature. **181 of the 311 entries now have either a linked public contribution or a submission-level mapping.** The submission is excluded from public-proof counts pending public release. Prior dated public work takes precedence; no claim of new priority is made by the submission mapping.
+The 113 mapped entries include one with earlier linked public literature. The integrated main table above includes these mappings, without upgrading any submission to publicly released status. The 302-page manuscript's §31 (pp. 282–284) explicitly distinguishes scope, corrected versions, remaining hypotheses and open questions. Prior dated public work takes precedence; no claim of new priority is made by the submission mapping.
 
 ## Priority and later contributions
 
@@ -115,7 +125,7 @@ The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourtee
 
 - The unrestricted Almkvist–Zudilin equality a(3n)=a(n) remains explicitly open in [HexagonMath 2612.08046v1](https://hexagonmath.org/2612.08046v1); a large finite exclusion does not settle the unbounded statement.
 - Separate higher-height Liu-type comparisons from the stated mod p⁴ result in [2612.08028v1](https://hexagonmath.org/2612.08028v1).
-- Check the 242 entries without a confirmed public statement-level match (112 have a submission-level mapping) for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
+- Check the 209 primary entries without any public or submission-level match (130 in the 311-row register and 79 in the 2019 register), and separately verify the 112 additional submission-mapped rows for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
 - Record subsequent proof versions and genuinely different proofs even when an earlier proof already exists. Preserve exact statement, prime range, truncation, modulus and all hypotheses.
 
 **How to contribute:** Link the original conjecture version and exact theorem or counterexample; provide the first publicly available date and subsequent versions; identify partial results and alternate proofs. A computation or a weaker congruence is not a proof of a universally quantified statement. No internal notes are used as public proof evidence.
