@@ -1,6 +1,6 @@
 # The denominator 64 in Sun 2019, No. 76
 
-[Priority decision](PRIORITY_79.md#sun19-076) · [Original collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) · [Finite checks](../tools/check_domb_76.py)
+[Priority decision](PRIORITY_90.md#sun19-076) · [Original collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) · [Finite checks](../tools/check_domb_76.py)
 
 **What appeared earlier.** [Kevin Calderon, *Supercongruences for Domb numbers*](https://arxiv.org/abs/2610.04772) explicitly cites No. 76. [Corollary 1.2](https://arxiv.org/html/2610.04772v1#S1.Thmtheorem2) states the ordinary sum for $p>5$. It does not display the second sum with denominator $64^n$. The comparison below deduces that second formula from Calderon and [Frits Beukers, *Supercongruences using modular forms*, v3](https://arxiv.org/abs/2403.03301v3). Deducibility from those papers does not date an explicit announcement of the second formula.
 
@@ -78,4 +78,4 @@ $$
 
 Take a root $x$ of $9X^2+54X+1$ in the integers of an unramified extension of $\mathbb Q_p$. Its discriminant is $2880$, a unit for $p>5$, so a simple root in a finite residue field lifts. The constant term shows $x$ is a unit. Thus $\Delta(x)=-64x$ is a unit and $w(x)=-1/64$. Reduction in the residue field gives $A_p(x)^2=0$, hence $A_p(x)\equiv0\pmod p$. Both terms on the right now vanish modulo $p^2$. Dividing by the unit on the left proves the required inert zero.
 
-This calculation addresses No. 76 at precision $p^2$. The longer comparisons [AT-025](PRIORITY_79.md#at-025) and [EXT-R26-01](PRIORITY_79.md#ext-r26-01) involve additional sums and precision requirements. The calculation does not assign historical priority for those statements.
+This calculation addresses No. 76 at precision $p^2$. The longer comparisons [AT-025](PRIORITY_90.md#at-025) and [EXT-R26-01](PRIORITY_90.md#ext-r26-01) involve additional sums and precision requirements. The calculation does not assign historical priority for those statements.

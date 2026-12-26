@@ -71,8 +71,8 @@ def main():
         dates = [e['date'] for e in history[i]]
         assert dates == sorted(dates) and int(row['history_record_count']) == len(dates), i
         assert bool(dates) == (row['public_status'] != 'no-confirmed-match'), i
-        full = [e for e in history[i] if e['role'] in ('full-proof-claim', 'refutation-claim')]
-        if full and i != 'AT-006':
+        full = [e for e in history[i] if e['role'] in ('full-proof-claim', 'refutation-claim', 'coverage-completed')]
+        if full:
             for k in ('authors', 'url', 'date'):
                 assert row['earliest_full_claim_' + k] == full[0][k], i
         else:
@@ -97,7 +97,7 @@ def main():
     import priority_review
     for path, body in priority_review.outputs().items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
-    print('Validated the 79-group review, its evidence, and both figures.')
+    print('Validated the 90-group review, its evidence, and both figures.')
     print('All catalogue consistency checks passed.')
 
 

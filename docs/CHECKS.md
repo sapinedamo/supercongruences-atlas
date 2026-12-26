@@ -17,11 +17,12 @@ python3 tools/verify_editions.py
 python3 tools/check_lucas.py
 python3 tools/verify_conditional.py --limit 251
 python3 tools/check_domb_76.py
+python3 tools/check_priority_11.py
 python3 tools/render_readme.py --check
 python3 tools/audit_catalog.py
 ~~~
 
-The first three scripts test the witnesses and several exceptional primes. The fourth checks 363 selected branches at primes through 97 for numbers 85–100. In particular the tested branch of number 99 differs from the failed branch below. The fifth checks the [four conditional deductions](CONDITIONAL.md) in 667 instances through 251. Passing these finite checks cannot establish a universal statement. The sixth script checks both [Domb sums for No. 76](DOMB_76.md) and their coefficient reversal for all 93 primes from 5 through 499. The final two commands verify that the README, the 79 priority decisions and both figures agree with the underlying catalogue.
+The first three scripts test the witnesses and several exceptional primes. The fourth checks 363 selected branches at primes through 97 for numbers 85–100. In particular the tested branch of number 99 differs from the failed branch below. The fifth checks the [four conditional deductions](CONDITIONAL.md) in 667 instances through 251. Passing these finite checks cannot establish a universal statement. The sixth script checks both [Domb sums for No. 76](DOMB_76.md) and their coefficient reversal for all 93 primes from 5 through 499. The seventh checks [the V, G and Q specializations](COMPARISONS_11.md#finite-checks) independently. The final two commands verify that the README, the 90 priority decisions and both figures agree with the underlying catalogue.
 
 | Entry | Clause | Input | Left | Right | Modulus |
 | --- | --- | --- | --- | --- | --- |

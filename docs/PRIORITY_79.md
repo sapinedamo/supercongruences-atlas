@@ -1,5 +1,7 @@
 # Priority review of 79 grouped proposals
 
+> **Historical snapshot.** The [complete 90-group review](PRIORITY_90.md) includes the eleven additional groups. All original group anchors remain available here.
+
 [Atlas and charts](../README.md#priority-review) · [Group decisions](../catalog/priority_79.csv) · [Evidence](../catalog/priority_79_evidence.csv) · [All programme groups](../catalog/proposal_groups.csv)
 
 **26 December 2026.** The previous lists contained 61 and 18 proposals. The first contained complete proposals without a known predecessor. The second contained proposed completions. These are historical labels. Each row below gives the current assessment.

@@ -67,6 +67,7 @@ sources = {
  'Almkvist–Zudilin equality': ('Almkvist Zudilin equality', 'IV-C', 'Almkvist–Zudilin equality, Conjecture 1.1', ''),
 }
 roles = {
+ 'coverage-completed':'All seven across two papers', 'journal-version':'Journal version',
  'full-proof-claim':'Complete', 'partial-proof':'Partial', 'refutation-claim':'Refutation',
  'clause-refutation-claim':'Clause refuted', 'related':'Related', 'scope-candidate':'Possible match',
  'candidate-partial-proof':'Partial candidate', 'reported-proof':'Reported proof',
@@ -135,13 +136,9 @@ notes = {
  'AT-001':'The announced result predates the preprint. Counterexamples for m ≥ 2 and p > 4m leave the m = 1 case intact.',
  'AT-002':'Li and Sun cover four clauses. The later preprint adds t = −1/2 and stronger precision.',
  'AT-003':'Li and Sun cover three clauses. The later preprint adds both t = ±1/2 cases.',
- 'AT-004':'Five first-moment values. The source calls this a remark.',
- 'AT-006':'Two full claims. The formal record lacks a day and month, so priority between them is unresolved.',
  'AT-009':'Liu and Mao give n = 1, 2, 3. The later preprint covers all n, taking the omitted modulus to be p⁴.',
  'AT-010':'All n for p ≥ 5, interpreting the omitted modulus in (6.2) as p⁴.',
- 'AT-011':'Formal proof record and later classification. The recorded change date need not be the first announcement.',
  'AT-040':'Guo gives p³ and Mao gives p⁴ for the first sum. Theorem 27.1 gives the second. The other seven sums require separate matches.',
- 'AT-044':'Zheng gives all six branches. See also Theorem 4.7 and Corollary 4.8.',
  'AT-070':'The split sign in this version fails. Theorem 16.3 gives the correction.',
  'AT-082':'The displayed comparison differs from AIMS 3.4. Only the matching terms transfer.',
  'AT-126':'The split formula differs from AIMS 6.10. The journal version has a proposed proof.',
@@ -191,9 +188,17 @@ def reference(e):
     role = roles[e['role']]
     if e.get('kind') == 'original remark attribution':
         role = 'Partial, cited by Sun' if e['role'] == 'partial-proof' else 'Reported by Sun'
-    if e['id'] == 'AT-006':
-        role += ' · order uncertain'
+    if e['id'] in ('AT-006', 'AT-011') and 'Pineda' in authors:
+        role = 'Complete, later proof and extensions'
+    if e['id'] == 'AT-011' and e['role'] == 'reported-announcement':
+        role = 'Proof outline'
+    if e['id'] in ('AT-006', 'AT-011') and e['role'] == 'full-proof-claim' and 'Omega' in authors:
+        role = 'Complete, Lean source'
+    if e['id'] == 'AT-063' and '356474580' in e['url']:
+        role = 'First two formulas'
     text = link(authors + ' (' + e['date'] + ')', e['url']) + ' · ' + role
+    if e['id'] in ('AT-050','AT-051','AT-063','AT-064','AT-072','AT-073','AT-079','AT-212') and e['kind'] == 'author copy':
+        text += ' · ' + e['version'].replace('Author copy uploaded ', 'Text ')
     if '359579007' in e['url']:
         text += ' · Text by Dec 2023 · ' + link('Journal', 'https://doi.org/10.1007/s11464-024-0146-x')
     if e['id'] == 'SUN19-010' and e['authors'] == 'Eric Mortenson':
@@ -212,7 +217,7 @@ def citations(i):
     if i in submitted:
         ms = submitted[i]
         role = ms_roles[ms['submitted_result_type']]
-        if i in ('AT-121', 'AT-277'):
+        if i in ('AT-044', 'AT-063', 'AT-079', 'AT-121', 'AT-212', 'AT-277'):
             role = 'Complete, later derivation'
         if i == 'EXT-R26-20':
             role = 'Extension'
@@ -294,7 +299,7 @@ def comment(row):
     if i in audit.by_id:
         review = audit.by_id[i]
         k = review['group_id']
-        result = link('Priority · ' + audit.short[audit.verdict(review)], 'docs/PRIORITY_79.md#' + k.lower()) + '<br>' + safe(review['note'])
+        result = link('Priority · ' + audit.short[audit.verdict(review)], 'docs/PRIORITY_90.md#' + k.lower()) + '<br>' + safe(review['note'])
         if k == 'SUN19-076':
             result += ' ' + link('Derivation', 'docs/DOMB_76.md') + ' · ' + link('Checks', 'tools/verify_sun2019.py')
     return result
@@ -334,8 +339,7 @@ def make_index():
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     sections = ['# Supercongruences Atlas',
         '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        'Choose a source below. **The original number opens the paper.** The catalogue ID opens the detailed notes. Each author link leads to a proposed solution or its documented source.',
-        '[Priority review](#priority-review) · [Sun’s 100 conjectures](#sun-2019) · [Other collections](#source-index) · [Progress](#progress) · [Supplementary records](#supplementary-records) · [Full data](catalog/combined_progress.csv)',
+        '[Priority](#priority-review) · [Last 11](#the-last-11-groups) · [Programme](#programme-scope) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
         *audit.priority_section(), *audit.programme_section(), '## Source index']
     index = []
     for source in sources:
@@ -345,7 +349,7 @@ def make_index():
         index.append([group_link(source), len(g), sum(r['baseline_209']=='yes' for r in g),
                       sum(r['combined_evidence_status']=='no-public-or-submission-match' for r in g),
                       sum(r['id'] in submitted for r in g)])
-    sections += [table(['Jump to collection','Entries','Previously unmatched','Still unlinked','With MS comparison'], index),
+    sections += ['The original number opens the paper. The catalogue ID opens the notes. Each author link leads to the proposed solution or its documented source. **MS** denotes [HexagonMath 2612.08173v1](https://hexagonmath.org/2612.08173v1).', table(['Jump to collection','Entries','Previously unmatched','Still unlinked','With MS comparison'], index),
         '## How to read the proposals',
         'The **Proposed solution** column records claims and contributions at their documented scope. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
         'Contributions follow the earliest public dates located for each scope. A first deposit can precede the version checked. Equal or incomplete dates leave the relative order unresolved. A link to a remark gives the attribution there when a primary text could not be located. An empty search result does not establish that the problem is open.',
@@ -396,6 +400,8 @@ def make_index():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true')
+    if not __debug__:
+        raise SystemExit('Run with assertions enabled.')
     args = parser.parse_args()
     generated = audit.outputs()
     generated['README.md'] = make_index()

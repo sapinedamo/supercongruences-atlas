@@ -1,30 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img" aria-labelledby="title desc">
-<title id="title">Scope of the 129 programme groups</title><desc id="desc">Complete proposals 90. Conditional results 17. Partial results 14. Corrections or refutations 8</desc>
-<rect width="960" height="314" fill="#f5f8fb" rx="15"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="330" viewBox="0 0 552 330" role="img" aria-labelledby="title desc">
+<title id="title">Programme scope</title><desc id="desc">Complete proposals 90 of 129. Conditional results 17 of 129. Partial results 14 of 129. Corrections or refutations 8 of 129</desc>
+<rect x="1" y="1" width="550" height="328" rx="15" fill="#f8fafc" stroke="#cbd9e4"/>
 <g font-family="DejaVu Sans,Arial,sans-serif">
-<text x="28" y="40" text-anchor="start" font-weight="700" font-size="27" fill="#142e43">Scope of the programme</text>
-<text x="930" y="38" text-anchor="end" font-weight="700" font-size="16" fill="#445e70">129 GROUPS</text>
-<text x="28" y="73" text-anchor="start" font-weight="400" font-size="17" fill="#142e43">A complete proposal can overlap earlier work. The priority review covers 79 of the 90.</text>
-<text x="29" y="116" text-anchor="start" font-weight="500" font-size="17" fill="#142e43">Complete proposals</text>
-<rect x="300" y="100" width="440.00" height="18" rx="4" fill="#e1e9f1"/>
-<rect x="300" y="100" width="440.00" height="18" rx="4" fill="#146c73"/>
-<text x="812" y="116" text-anchor="end" font-weight="700" font-size="20" fill="#142e43">90</text>
-<text x="925" y="116" text-anchor="end" font-weight="500" font-size="17" fill="#425969">69.8%</text>
-<text x="29" y="161" text-anchor="start" font-weight="500" font-size="17" fill="#142e43">Conditional results</text>
-<rect x="300" y="145" width="440.00" height="18" rx="4" fill="#e1e9f1"/>
-<rect x="300" y="145" width="83.11" height="18" rx="4" fill="#5863ab"/>
-<text x="812" y="161" text-anchor="end" font-weight="700" font-size="20" fill="#142e43">17</text>
-<text x="925" y="161" text-anchor="end" font-weight="500" font-size="17" fill="#425969">13.2%</text>
-<text x="29" y="206" text-anchor="start" font-weight="500" font-size="17" fill="#142e43">Partial results</text>
-<rect x="300" y="190" width="440.00" height="18" rx="4" fill="#e1e9f1"/>
-<rect x="300" y="190" width="68.44" height="18" rx="4" fill="#b8641e"/>
-<text x="812" y="206" text-anchor="end" font-weight="700" font-size="20" fill="#142e43">14</text>
-<text x="925" y="206" text-anchor="end" font-weight="500" font-size="17" fill="#425969">10.9%</text>
-<text x="29" y="251" text-anchor="start" font-weight="500" font-size="17" fill="#142e43">Corrections or refutations</text>
-<rect x="300" y="235" width="440.00" height="18" rx="4" fill="#e1e9f1"/>
-<rect x="300" y="235" width="39.11" height="18" rx="4" fill="#596c81"/>
-<text x="812" y="251" text-anchor="end" font-weight="700" font-size="20" fill="#142e43">8</text>
-<text x="925" y="251" text-anchor="end" font-weight="500" font-size="17" fill="#425969">6.2%</text>
-<text x="29" y="292" text-anchor="start" font-weight="400" font-size="16" fill="#455c70">Excludes 32 scope comparisons. Conditional results include four catalogue deductions.</text>
+<text x="23" y="39" text-anchor="start" fill="#152e42" font-size="24" font-weight="700">Programme scope</text>
+<text x="529" y="39" text-anchor="end" fill="#36546a" font-size="20" font-weight="700">129 groups</text>
+<path d="M23 58H529" stroke="#cbd9e4"/>
+<text x="23" y="89" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Complete proposals</text>
+<text x="427" y="89" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">90</text>
+<text x="529" y="89" text-anchor="end" fill="#405568" font-size="20" font-weight="400">69.8%</text>
+<rect x="23" y="101" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="101" width="353.02" height="12" rx="3" fill="#176d73"/>
+<text x="23" y="152" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Conditional results</text>
+<text x="427" y="152" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">17</text>
+<text x="529" y="152" text-anchor="end" fill="#405568" font-size="20" font-weight="400">13.2%</text>
+<rect x="23" y="164" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="164" width="66.68" height="12" rx="3" fill="#385ab0"/>
+<text x="23" y="215" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Partial results</text>
+<text x="427" y="215" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">14</text>
+<text x="529" y="215" text-anchor="end" fill="#405568" font-size="20" font-weight="400">10.9%</text>
+<rect x="23" y="227" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="227" width="54.91" height="12" rx="3" fill="#976020"/>
+<text x="23" y="278" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Corrections or refutations</text>
+<text x="427" y="278" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">8</text>
+<text x="529" y="278" text-anchor="end" fill="#405568" font-size="20" font-weight="400">6.2%</text>
+<rect x="23" y="290" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="290" width="31.38" height="12" rx="3" fill="#7357a4"/>
 </g>
 </svg>

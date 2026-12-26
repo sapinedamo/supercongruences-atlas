@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="456" viewBox="0 0 552 456" role="img" aria-labelledby="title desc">
+<title id="title">Earlier coverage</title><desc id="desc">Some cases at full precision 34 of 90. Related work only 28 of 90. Lower precision only 20 of 90. Full earlier coverage 6 of 90. Follows from prior results 1 of 90. New extension 1 of 90</desc>
+<rect x="1" y="1" width="550" height="454" rx="15" fill="#f8fafc" stroke="#cbd9e4"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="23" y="39" text-anchor="start" fill="#152e42" font-size="24" font-weight="700">Earlier coverage</text>
+<text x="529" y="39" text-anchor="end" fill="#36546a" font-size="20" font-weight="700">90 groups</text>
+<path d="M23 58H529" stroke="#cbd9e4"/>
+<text x="23" y="89" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Some cases at full precision</text>
+<text x="427" y="89" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">34</text>
+<text x="529" y="89" text-anchor="end" fill="#405568" font-size="20" font-weight="400">37.8%</text>
+<rect x="23" y="101" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="101" width="191.16" height="12" rx="3" fill="#176d73"/>
+<text x="23" y="152" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Related work only</text>
+<text x="427" y="152" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">28</text>
+<text x="529" y="152" text-anchor="end" fill="#405568" font-size="20" font-weight="400">31.1%</text>
+<rect x="23" y="164" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="164" width="157.42" height="12" rx="3" fill="#385ab0"/>
+<text x="23" y="215" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Lower precision only</text>
+<text x="427" y="215" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">20</text>
+<text x="529" y="215" text-anchor="end" fill="#405568" font-size="20" font-weight="400">22.2%</text>
+<rect x="23" y="227" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="227" width="112.44" height="12" rx="3" fill="#176d73"/>
+<text x="23" y="278" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Full earlier coverage</text>
+<text x="427" y="278" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">6</text>
+<text x="529" y="278" text-anchor="end" fill="#405568" font-size="20" font-weight="400">6.7%</text>
+<rect x="23" y="290" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="290" width="33.73" height="12" rx="3" fill="#7357a4"/>
+<text x="23" y="341" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Follows from prior results</text>
+<text x="427" y="341" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">1</text>
+<text x="529" y="341" text-anchor="end" fill="#405568" font-size="20" font-weight="400">1.1%</text>
+<rect x="23" y="353" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="353" width="5.62" height="12" rx="3" fill="#7357a4"/>
+<text x="23" y="404" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">New extension</text>
+<text x="427" y="404" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">1</text>
+<text x="529" y="404" text-anchor="end" fill="#405568" font-size="20" font-weight="400">1.1%</text>
+<rect x="23" y="416" width="506" height="12" rx="3" fill="#dfe7ef"/>
+<rect x="23" y="416" width="5.62" height="12" rx="3" fill="#86531c"/>
+</g>
+</svg>
