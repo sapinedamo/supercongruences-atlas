@@ -1,6 +1,8 @@
 # Priority by original statement · 311 catalogue entries
 
-[Dashboard](../README.md) · [Methods and deductions](AUDIT.md) · [Submission](TRUNCATED_PERIODS.md) · [Exact checks](CHECKS.md)
+[Priority review of 79 grouped proposals](PRIORITY_79.md) · [Evidence by group](../catalog/priority_79_evidence.csv)
+
+[Dashboard](../README.md) · [Methods and deductions](AUDIT.md) · [302-page preprint](TRUNCATED_PERIODS.md) · [Exact checks](CHECKS.md)
 
 [Source editions](../catalog/public_sources.csv) · [Dated records](../catalog/public_proof_history.csv) · [Sun 2019](SUN2019.md)
 
@@ -23,75 +25,75 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-011](PRIORITY.md#at-011) | Cui–Sun 2026 2.1 | Public full-proof claim | 2 |
 | [AT-012](PRIORITY.md#at-012) | Sun 2018 / PMD 2020 4.1 | Public partial proof | 3 |
 | [AT-013](PRIORITY.md#at-013) | Sun 2018 / PMD 2020 4.2 | Public partial proof | 3 |
-| [AT-014](PRIORITY.md#at-014) | Sun 2018 / PMD 2020 4.3 | Exact discrepancy in a printed clause | 1 |
-| [AT-015](PRIORITY.md#at-015) | Sun 2018 / PMD 2020 4.4 | Submitted proof claim | 0 |
-| [AT-016](PRIORITY.md#at-016) | Sun 2018 / PMD 2020 4.5 | Submitted proof claim | 0 |
-| [AT-017](PRIORITY.md#at-017) | Sun 2018 / PMD 2020 4.6 | Submitted proof claim | 0 |
-| [AT-018](PRIORITY.md#at-018) | Sun 2018 / PMD 2020 4.7 | Submitted proof claim | 0 |
+| [AT-014](PRIORITY.md#at-014) | Sun 2018 / PMD 2020 4.3 | Public clause correction or refutation | 2 |
+| [AT-015](PRIORITY.md#at-015) | Sun 2018 / PMD 2020 4.4 | Public full-proof claim | 5 |
+| [AT-016](PRIORITY.md#at-016) | Sun 2018 / PMD 2020 4.5 | Public full-proof claim | 3 |
+| [AT-017](PRIORITY.md#at-017) | Sun 2018 / PMD 2020 4.6 | Public full-proof claim | 4 |
+| [AT-018](PRIORITY.md#at-018) | Sun 2018 / PMD 2020 4.7 | Public full-proof claim | 5 |
 | [AT-019](PRIORITY.md#at-019) | Sun 2018 / PMD 2020 4.8 | Public partial proof | 1 |
 | [AT-020](PRIORITY.md#at-020) | Sun 2018 / PMD 2020 4.9 | Public partial proof | 1 |
 | [AT-021](PRIORITY.md#at-021) | Sun 2018 / PMD 2020 4.10 | Public partial proof | 2 |
 | [AT-022](PRIORITY.md#at-022) | Sun 2018 / PMD 2020 4.11 | Public partial proof | 1 |
-| [AT-023](PRIORITY.md#at-023) | Sun 2018 / PMD 2020 4.12 | Submitted proof claim | 3 |
-| [AT-024](PRIORITY.md#at-024) | Sun 2018 / PMD 2020 4.13 | Submitted proof claim | 1 |
-| [AT-025](PRIORITY.md#at-025) | Sun 2018 / PMD 2020 4.14 | Submitted proof claim | 2 |
-| [AT-026](PRIORITY.md#at-026) | Sun 2018 / PMD 2020 4.15 | Submitted proof claim | 1 |
-| [AT-027](PRIORITY.md#at-027) | Sun 2018 / PMD 2020 4.16 | Submitted proof claim | 0 |
-| [AT-028](PRIORITY.md#at-028) | Sun 2018 / PMD 2020 4.17 | Public partial proof | 1 |
+| [AT-023](PRIORITY.md#at-023) | Sun 2018 / PMD 2020 4.12 | Public full-proof claim | 5 |
+| [AT-024](PRIORITY.md#at-024) | Sun 2018 / PMD 2020 4.13 | Public full-proof claim | 4 |
+| [AT-025](PRIORITY.md#at-025) | Sun 2018 / PMD 2020 4.14 | Public full-proof claim | 4 |
+| [AT-026](PRIORITY.md#at-026) | Sun 2018 / PMD 2020 4.15 | Public full-proof claim | 7 |
+| [AT-027](PRIORITY.md#at-027) | Sun 2018 / PMD 2020 4.16 | Public full-proof claim | 6 |
+| [AT-028](PRIORITY.md#at-028) | Sun 2018 / PMD 2020 4.17 | Public partial proof | 2 |
 | [AT-029](PRIORITY.md#at-029) | Sun 2018 / PMD 2020 4.18 | Public partial proof | 1 |
 | [AT-030](PRIORITY.md#at-030) | Sun 2018 / PMD 2020 4.19 | Public partial proof | 1 |
-| [AT-031](PRIORITY.md#at-031) | Sun 2018 / PMD 2020 4.20 | Public partial proof | 1 |
-| [AT-032](PRIORITY.md#at-032) | Sun 2018 / PMD 2020 4.21 | Exact discrepancy in a printed clause | 3 |
+| [AT-031](PRIORITY.md#at-031) | Sun 2018 / PMD 2020 4.20 | Public partial proof | 2 |
+| [AT-032](PRIORITY.md#at-032) | Sun 2018 / PMD 2020 4.21 | Exact discrepancy in a printed clause | 4 |
 | [AT-033](PRIORITY.md#at-033) | Sun 2018 / PMD 2020 4.22 | Public partial proof | 3 |
 | [AT-034](PRIORITY.md#at-034) | Sun 2018 / PMD 2020 4.23 | Public partial proof | 2 |
-| [AT-035](PRIORITY.md#at-035) | Sun 2018 / PMD 2020 4.24 | Submitted proof claim | 0 |
-| [AT-036](PRIORITY.md#at-036) | Sun 2018 / PMD 2020 4.25 | Submitted proof claim | 0 |
-| [AT-037](PRIORITY.md#at-037) | Sun 2018 / PMD 2020 4.26 | Submitted proof claim | 0 |
+| [AT-035](PRIORITY.md#at-035) | Sun 2018 / PMD 2020 4.24 | Public full-proof claim | 5 |
+| [AT-036](PRIORITY.md#at-036) | Sun 2018 / PMD 2020 4.25 | Public full-proof claim | 2 |
+| [AT-037](PRIORITY.md#at-037) | Sun 2018 / PMD 2020 4.26 | Public full-proof claim | 3 |
 | [AT-038](PRIORITY.md#at-038) | Sun 2018 / PMD 2020 4.27 | Public full-proof claim | 1 |
 | [AT-039](PRIORITY.md#at-039) | Sun 2018 / PMD 2020 4.28 | Related work, report or candidate | 1 |
-| [AT-040](PRIORITY.md#at-040) | Sun 2018 / PMD 2020 4.29 | Public partial proof | 2 |
+| [AT-040](PRIORITY.md#at-040) | Sun 2018 / PMD 2020 4.29 | Public partial proof | 3 |
 | [AT-041](PRIORITY.md#at-041) | Sun 2020-A 2.1 | Public full-proof claim | 1 |
 | [AT-042](PRIORITY.md#at-042) | Sun 2020-A 2.2 | Public full-proof claim | 1 |
 | [AT-043](PRIORITY.md#at-043) | Sun 2020-A 2.3 | Public full-proof claim | 1 |
-| [AT-044](PRIORITY.md#at-044) | Sun 2020-A 2.4 | Public full-proof claim | 1 |
+| [AT-044](PRIORITY.md#at-044) | Sun 2020-A 2.4 | Public full-proof claim | 2 |
 | [AT-045](PRIORITY.md#at-045) | Sun 2020-A 2.5 | Public full-proof claim | 1 |
 | [AT-046](PRIORITY.md#at-046) | Sun 2020-A 2.6 | Public full-proof claim | 1 |
 | [AT-047](PRIORITY.md#at-047) | Sun 2020-A 2.7 | Public full-proof claim | 1 |
 | [AT-048](PRIORITY.md#at-048) | Sun 2020-A 3.1 | Public full-proof claim | 1 |
 | [AT-049](PRIORITY.md#at-049) | Sun 2020-A 3.2 | Public partial proof | 2 |
-| [AT-050](PRIORITY.md#at-050) | Sun 2020-A 3.3 | Submitted proof claim | 0 |
-| [AT-051](PRIORITY.md#at-051) | Sun 2020-A 3.4 | Submitted proof claim | 0 |
-| [AT-052](PRIORITY.md#at-052) | Sun 2020-B 3.1 | Submitted proof claim | 0 |
-| [AT-053](PRIORITY.md#at-053) | Sun 2020-B 3.2 | Submitted proof claim | 0 |
-| [AT-054](PRIORITY.md#at-054) | Sun 2020-B 3.3 | Submitted proof claim | 0 |
-| [AT-055](PRIORITY.md#at-055) | Sun 2020-B 3.4 | Submitted proof claim | 0 |
-| [AT-056](PRIORITY.md#at-056) | Sun 2020-B 3.5 | Submitted proof claim | 0 |
-| [AT-057](PRIORITY.md#at-057) | Sun 2020-B 3.6 | Submitted proof claim | 0 |
+| [AT-050](PRIORITY.md#at-050) | Sun 2020-A 3.3 | Public full-proof claim | 1 |
+| [AT-051](PRIORITY.md#at-051) | Sun 2020-A 3.4 | Public full-proof claim | 1 |
+| [AT-052](PRIORITY.md#at-052) | Sun 2020-B 3.1 | Public full-proof claim | 2 |
+| [AT-053](PRIORITY.md#at-053) | Sun 2020-B 3.2 | Public full-proof claim | 2 |
+| [AT-054](PRIORITY.md#at-054) | Sun 2020-B 3.3 | Public full-proof claim | 2 |
+| [AT-055](PRIORITY.md#at-055) | Sun 2020-B 3.4 | Public full-proof claim | 2 |
+| [AT-056](PRIORITY.md#at-056) | Sun 2020-B 3.5 | Public full-proof claim | 2 |
+| [AT-057](PRIORITY.md#at-057) | Sun 2020-B 3.6 | Public full-proof claim | 2 |
 | [AT-058](PRIORITY.md#at-058) | Sun 2020-B 3.7 | No result linked | 0 |
 | [AT-059](PRIORITY.md#at-059) | Sun 2020-B 3.8 | No result linked | 0 |
 | [AT-060](PRIORITY.md#at-060) | Sun 2020-B 3.9 | No result linked | 0 |
 | [AT-061](PRIORITY.md#at-061) | Sun 2020-B 3.10 | Public partial proof | 1 |
 | [AT-062](PRIORITY.md#at-062) | Sun 2020-B 3.11 | Public full-proof claim | 1 |
-| [AT-063](PRIORITY.md#at-063) | Sun 2020-B 4.1 | Submitted proof claim | 1 |
-| [AT-064](PRIORITY.md#at-064) | Sun 2020-B 4.2 | Submitted proof claim | 1 |
-| [AT-065](PRIORITY.md#at-065) | Sun 2020-B 4.3 | Submitted proof claim | 0 |
-| [AT-066](PRIORITY.md#at-066) | Sun 2020-B 4.4 | Submitted proof claim | 0 |
-| [AT-067](PRIORITY.md#at-067) | Sun 2020-B 4.5 | Submitted proof claim | 0 |
-| [AT-068](PRIORITY.md#at-068) | Sun 2020-B 4.6 | Submitted proof claim | 0 |
-| [AT-069](PRIORITY.md#at-069) | Sun 2020-B 4.7 | Submitted proof claim | 0 |
-| [AT-070](PRIORITY.md#at-070) | Sun 2020-B 4.8 | Submitted correction or refutation | 0 |
-| [AT-071](PRIORITY.md#at-071) | Sun 2020-B 4.9 | Submitted proof claim | 0 |
-| [AT-072](PRIORITY.md#at-072) | Sun 2020-B 4.10 | Submitted proof claim | 0 |
-| [AT-073](PRIORITY.md#at-073) | Sun 2020-B 4.11 | Submitted proof claim | 0 |
+| [AT-063](PRIORITY.md#at-063) | Sun 2020-B 4.1 | Public full-proof claim | 2 |
+| [AT-064](PRIORITY.md#at-064) | Sun 2020-B 4.2 | Public full-proof claim | 2 |
+| [AT-065](PRIORITY.md#at-065) | Sun 2020-B 4.3 | Public full-proof claim | 2 |
+| [AT-066](PRIORITY.md#at-066) | Sun 2020-B 4.4 | Public full-proof claim | 2 |
+| [AT-067](PRIORITY.md#at-067) | Sun 2020-B 4.5 | Public full-proof claim | 3 |
+| [AT-068](PRIORITY.md#at-068) | Sun 2020-B 4.6 | Public full-proof claim | 3 |
+| [AT-069](PRIORITY.md#at-069) | Sun 2020-B 4.7 | Public full-proof claim | 3 |
+| [AT-070](PRIORITY.md#at-070) | Sun 2020-B 4.8 | Public clause correction or refutation | 1 |
+| [AT-071](PRIORITY.md#at-071) | Sun 2020-B 4.9 | Public full-proof claim | 2 |
+| [AT-072](PRIORITY.md#at-072) | Sun 2020-B 4.10 | Public full-proof claim | 1 |
+| [AT-073](PRIORITY.md#at-073) | Sun 2020-B 4.11 | Public full-proof claim | 1 |
 | [AT-074](PRIORITY.md#at-074) | Sun 2020-B 4.12 | Public full-proof claim | 1 |
 | [AT-075](PRIORITY.md#at-075) | Sun 2020-B 5.1 | Public partial proof | 3 |
 | [AT-076](PRIORITY.md#at-076) | Sun 2020-B 5.2 | Public partial proof | 1 |
 | [AT-077](PRIORITY.md#at-077) | Sun 2020-B 5.3 | Public partial proof | 4 |
 | [AT-078](PRIORITY.md#at-078) | Sun 2020-B 5.4 | Public partial proof | 1 |
-| [AT-079](PRIORITY.md#at-079) | Sun 2020-B 5.5 | Submitted proof claim | 1 |
-| [AT-080](PRIORITY.md#at-080) | Sun 2020-B 5.6 | Submitted proof claim | 1 |
-| [AT-081](PRIORITY.md#at-081) | Sun 2020-B 5.7 | Submitted proof claim | 0 |
-| [AT-082](PRIORITY.md#at-082) | Sun 2020-B 5.8 | Submitted scope comparison | 0 |
+| [AT-079](PRIORITY.md#at-079) | Sun 2020-B 5.5 | Public full-proof claim | 2 |
+| [AT-080](PRIORITY.md#at-080) | Sun 2020-B 5.6 | Public full-proof claim | 4 |
+| [AT-081](PRIORITY.md#at-081) | Sun 2020-B 5.7 | Public full-proof claim | 3 |
+| [AT-082](PRIORITY.md#at-082) | Sun 2020-B 5.8 | Scope comparison with the preprint | 1 |
 | [AT-083](PRIORITY.md#at-083) | Sun 2020-B 5.9 | Public full-proof claim | 1 |
 | [AT-084](PRIORITY.md#at-084) | Sun 2020-B 5.10 | Public full-proof claim | 2 |
 | [AT-085](PRIORITY.md#at-085) | Sun 2020-B 5.11 | Public full-proof claim | 2 |
@@ -111,11 +113,11 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-099](PRIORITY.md#at-099) | Sun 2020-C 2.11 | Related work, report or candidate | 1 |
 | [AT-100](PRIORITY.md#at-100) | Sun 2020-C 2.12 | Related work, report or candidate | 1 |
 | [AT-101](PRIORITY.md#at-101) | Sun 2020-C 2.13 | Public partial proof | 1 |
-| [AT-102](PRIORITY.md#at-102) | Sun 2020-C 2.14 | Conditional deduction in this audit | 0 |
+| [AT-102](PRIORITY.md#at-102) | Sun 2020-C 2.14 | Conditional deduction by the catalogue | 1 |
 | [AT-103](PRIORITY.md#at-103) | Sun 2020-C 2.15 | Public partial proof | 2 |
 | [AT-104](PRIORITY.md#at-104) | Sun 2020-C 2.16 | Related work, report or candidate | 1 |
 | [AT-105](PRIORITY.md#at-105) | Sun 2020-C 2.17 | Exact discrepancy in a printed clause | 1 |
-| [AT-106](PRIORITY.md#at-106) | Sun 2020-C 2.18 | Conditional deduction in this audit | 0 |
+| [AT-106](PRIORITY.md#at-106) | Sun 2020-C 2.18 | Conditional deduction by the catalogue | 1 |
 | [AT-107](PRIORITY.md#at-107) | Sun 2020-C 2.19 | Related work, report or candidate | 1 |
 | [AT-108](PRIORITY.md#at-108) | Sun 2020-C 2.20 | Public partial proof | 1 |
 | [AT-109](PRIORITY.md#at-109) | Sun 2020-C 2.21 | Exact discrepancy in a printed clause | 3 |
@@ -124,34 +126,34 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-112](PRIORITY.md#at-112) | Sun 2020-C 2.24 | Exact discrepancy in a printed clause | 2 |
 | [AT-113](PRIORITY.md#at-113) | Sun 2020-C 2.25 | Public partial proof | 1 |
 | [AT-114](PRIORITY.md#at-114) | Sun 2020-C 2.26 | Public partial proof | 2 |
-| [AT-115](PRIORITY.md#at-115) | Sun 2020-C 2.27 | Public partial proof | 1 |
+| [AT-115](PRIORITY.md#at-115) | Sun 2020-C 2.27 | Public partial proof | 2 |
 | [AT-116](PRIORITY.md#at-116) | Sun 2020-C 2.28 | No result linked | 0 |
-| [AT-117](PRIORITY.md#at-117) | Sun 2020-C 3.1 | Submitted proof claim | 0 |
-| [AT-118](PRIORITY.md#at-118) | Sun 2020-C 3.2 | Submitted proof claim | 0 |
-| [AT-119](PRIORITY.md#at-119) | Sun 2020-C 3.3 | Submitted proof claim | 0 |
-| [AT-120](PRIORITY.md#at-120) | Sun 2020-C 3.4 | Submitted proof claim | 0 |
-| [AT-121](PRIORITY.md#at-121) | Sun 2020-C 3.5 | Submitted proof claim | 0 |
-| [AT-122](PRIORITY.md#at-122) | Sun 2020-C 3.6 | Submitted proof claim | 0 |
-| [AT-123](PRIORITY.md#at-123) | Sun 2020-C 3.7 | Submitted proof claim | 0 |
-| [AT-124](PRIORITY.md#at-124) | Sun 2020-C 3.8 | Submitted proof claim | 0 |
-| [AT-125](PRIORITY.md#at-125) | Sun 2020-C 3.9 | Submitted proof claim | 0 |
-| [AT-126](PRIORITY.md#at-126) | Sun 2020-C 3.10 | Versions differ | 0 |
-| [AT-127](PRIORITY.md#at-127) | Sun 2020-C 3.11 | Submitted proof claim | 0 |
-| [AT-128](PRIORITY.md#at-128) | Sun 2020-C 3.12 | Submitted proof claim | 0 |
-| [AT-129](PRIORITY.md#at-129) | Sun 2020-C 3.13 | Versions differ | 0 |
-| [AT-130](PRIORITY.md#at-130) | Sun 2020-C 3.14 | Submitted proof claim | 0 |
-| [AT-131](PRIORITY.md#at-131) | Sun 2020-C 3.15 | Submitted proof claim | 0 |
-| [AT-132](PRIORITY.md#at-132) | Sun 2020-C 3.16 | Submitted proof claim | 0 |
-| [AT-133](PRIORITY.md#at-133) | Sun 2020-C 3.17 | Submitted proof claim | 0 |
-| [AT-134](PRIORITY.md#at-134) | Sun 2020-C 3.18 | Submitted proof claim | 0 |
-| [AT-135](PRIORITY.md#at-135) | Sun 2020-C 3.19 | Submitted proof claim | 0 |
-| [AT-136](PRIORITY.md#at-136) | Sun 2020-C 3.20 | Submitted proof claim | 0 |
-| [AT-137](PRIORITY.md#at-137) | Sun 2020-C 3.21 | Submitted proof claim | 0 |
-| [AT-138](PRIORITY.md#at-138) | Sun 2020-C 3.22 | Submitted proof claim | 0 |
-| [AT-139](PRIORITY.md#at-139) | Sun 2020-C 3.23 | Submitted correction or refutation | 0 |
-| [AT-140](PRIORITY.md#at-140) | Sun 2020-C 3.24 | Submitted proof claim | 0 |
-| [AT-141](PRIORITY.md#at-141) | Sun 2020-C 3.25 | Submitted proof claim | 0 |
-| [AT-142](PRIORITY.md#at-142) | Sun 2020-C 3.26 | Submitted proof claim | 0 |
+| [AT-117](PRIORITY.md#at-117) | Sun 2020-C 3.1 | Public full-proof claim | 3 |
+| [AT-118](PRIORITY.md#at-118) | Sun 2020-C 3.2 | Public full-proof claim | 2 |
+| [AT-119](PRIORITY.md#at-119) | Sun 2020-C 3.3 | Public full-proof claim | 2 |
+| [AT-120](PRIORITY.md#at-120) | Sun 2020-C 3.4 | Public full-proof claim | 2 |
+| [AT-121](PRIORITY.md#at-121) | Sun 2020-C 3.5 | Public full-proof claim | 3 |
+| [AT-122](PRIORITY.md#at-122) | Sun 2020-C 3.6 | Public full-proof claim | 5 |
+| [AT-123](PRIORITY.md#at-123) | Sun 2020-C 3.7 | Public full-proof claim | 2 |
+| [AT-124](PRIORITY.md#at-124) | Sun 2020-C 3.8 | Public full-proof claim | 2 |
+| [AT-125](PRIORITY.md#at-125) | Sun 2020-C 3.9 | Public full-proof claim | 3 |
+| [AT-126](PRIORITY.md#at-126) | Sun 2020-C 3.10 | Different source versions | 1 |
+| [AT-127](PRIORITY.md#at-127) | Sun 2020-C 3.11 | Public full-proof claim | 4 |
+| [AT-128](PRIORITY.md#at-128) | Sun 2020-C 3.12 | Public full-proof claim | 2 |
+| [AT-129](PRIORITY.md#at-129) | Sun 2020-C 3.13 | Different source versions | 1 |
+| [AT-130](PRIORITY.md#at-130) | Sun 2020-C 3.14 | Public full-proof claim | 3 |
+| [AT-131](PRIORITY.md#at-131) | Sun 2020-C 3.15 | Public full-proof claim | 2 |
+| [AT-132](PRIORITY.md#at-132) | Sun 2020-C 3.16 | Public full-proof claim | 2 |
+| [AT-133](PRIORITY.md#at-133) | Sun 2020-C 3.17 | Public full-proof claim | 2 |
+| [AT-134](PRIORITY.md#at-134) | Sun 2020-C 3.18 | Public full-proof claim | 2 |
+| [AT-135](PRIORITY.md#at-135) | Sun 2020-C 3.19 | Public full-proof claim | 2 |
+| [AT-136](PRIORITY.md#at-136) | Sun 2020-C 3.20 | Public full-proof claim | 3 |
+| [AT-137](PRIORITY.md#at-137) | Sun 2020-C 3.21 | Public full-proof claim | 2 |
+| [AT-138](PRIORITY.md#at-138) | Sun 2020-C 3.22 | Public full-proof claim | 3 |
+| [AT-139](PRIORITY.md#at-139) | Sun 2020-C 3.23 | Public clause correction or refutation | 1 |
+| [AT-140](PRIORITY.md#at-140) | Sun 2020-C 3.24 | Public full-proof claim | 3 |
+| [AT-141](PRIORITY.md#at-141) | Sun 2020-C 3.25 | Public full-proof claim | 2 |
+| [AT-142](PRIORITY.md#at-142) | Sun 2020-C 3.26 | Public full-proof claim | 2 |
 | [AT-143](PRIORITY.md#at-143) | Sun 2021 2.1 | Related work, report or candidate | 1 |
 | [AT-144](PRIORITY.md#at-144) | Sun 2021 2.2 | Public partial proof | 2 |
 | [AT-145](PRIORITY.md#at-145) | Sun 2021 2.3 | Public partial proof | 2 |
@@ -165,66 +167,66 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-153](PRIORITY.md#at-153) | Sun 2021 2.11 | Exact discrepancy in a printed clause | 0 |
 | [AT-154](PRIORITY.md#at-154) | Sun 2021 2.12 | Exact discrepancy in a printed clause | 3 |
 | [AT-155](PRIORITY.md#at-155) | Sun 2021 2.13 | Exact discrepancy in a printed clause | 2 |
-| [AT-156](PRIORITY.md#at-156) | Sun 2021 2.14 | Submitted dependent claim | 0 |
+| [AT-156](PRIORITY.md#at-156) | Sun 2021 2.14 | Conditional proposal in the preprint | 1 |
 | [AT-157](PRIORITY.md#at-157) | Sun 2021 2.15 | Public partial proof | 1 |
 | [AT-158](PRIORITY.md#at-158) | Sun 2021 2.16 | Related work, report or candidate | 1 |
 | [AT-159](PRIORITY.md#at-159) | Sun 2021 2.17 | Exact discrepancy in a printed clause | 2 |
-| [AT-160](PRIORITY.md#at-160) | Sun 2021 2.18 | Submitted dependent claim | 0 |
+| [AT-160](PRIORITY.md#at-160) | Sun 2021 2.18 | Conditional proposal in the preprint | 1 |
 | [AT-161](PRIORITY.md#at-161) | Sun 2021 2.19 | Exact discrepancy in a printed clause | 2 |
-| [AT-162](PRIORITY.md#at-162) | Sun 2021 2.20 | Public full-proof claim | 2 |
-| [AT-163](PRIORITY.md#at-163) | Sun 2021 2.21 | Public full-proof claim | 2 |
+| [AT-162](PRIORITY.md#at-162) | Sun 2021 2.20 | Public full-proof claim | 4 |
+| [AT-163](PRIORITY.md#at-163) | Sun 2021 2.21 | Public full-proof claim | 3 |
 | [AT-164](PRIORITY.md#at-164) | Sun 2021 2.22 | Public clause correction or refutation | 2 |
-| [AT-165](PRIORITY.md#at-165) | Sun 2021 2.23 | Public full-proof claim | 2 |
-| [AT-166](PRIORITY.md#at-166) | Sun 2021 2.24 | Public full-proof claim | 2 |
-| [AT-167](PRIORITY.md#at-167) | Sun 2021 2.25 | Submitted dependent claim | 0 |
+| [AT-165](PRIORITY.md#at-165) | Sun 2021 2.23 | Public full-proof claim | 4 |
+| [AT-166](PRIORITY.md#at-166) | Sun 2021 2.24 | Public full-proof claim | 5 |
+| [AT-167](PRIORITY.md#at-167) | Sun 2021 2.25 | Conditional proposal in the preprint | 1 |
 | [AT-168](PRIORITY.md#at-168) | Sun 2021 2.26 | Exact discrepancy in a printed clause | 2 |
 | [AT-169](PRIORITY.md#at-169) | Sun 2021 2.27 | Related work, report or candidate | 2 |
 | [AT-170](PRIORITY.md#at-170) | Sun 2021 2.28 | Related work, report or candidate | 2 |
 | [AT-171](PRIORITY.md#at-171) | Sun 2021 2.29 | Related work, report or candidate | 1 |
 | [AT-172](PRIORITY.md#at-172) | Sun 2021 2.30 | No result linked | 0 |
 | [AT-173](PRIORITY.md#at-173) | Sun 2021 2.31 | Related work, report or candidate | 2 |
-| [AT-174](PRIORITY.md#at-174) | Sun 2021 2.32 | Submitted dependent claim | 0 |
+| [AT-174](PRIORITY.md#at-174) | Sun 2021 2.32 | Conditional proposal in the preprint | 1 |
 | [AT-175](PRIORITY.md#at-175) | Sun 2021 2.33 | Exact discrepancy in a printed clause | 0 |
 | [AT-176](PRIORITY.md#at-176) | Sun 2021 2.34 | Related work, report or candidate | 2 |
-| [AT-177](PRIORITY.md#at-177) | Sun 2021 2.35 | Submitted dependent claim | 0 |
+| [AT-177](PRIORITY.md#at-177) | Sun 2021 2.35 | Conditional proposal in the preprint | 1 |
 | [AT-178](PRIORITY.md#at-178) | Sun 2021 3.1 | Exact discrepancy in a printed clause | 0 |
-| [AT-179](PRIORITY.md#at-179) | Sun 2021 3.2 | Submitted scope comparison | 0 |
-| [AT-180](PRIORITY.md#at-180) | Sun 2021 3.3 | Submitted proof claim | 0 |
-| [AT-181](PRIORITY.md#at-181) | Sun 2021 3.4 | Submitted proof claim | 0 |
+| [AT-179](PRIORITY.md#at-179) | Sun 2021 3.2 | Scope comparison with the preprint | 1 |
+| [AT-180](PRIORITY.md#at-180) | Sun 2021 3.3 | Public full-proof claim | 5 |
+| [AT-181](PRIORITY.md#at-181) | Sun 2021 3.4 | Public full-proof claim | 5 |
 | [AT-182](PRIORITY.md#at-182) | Sun 2021 3.5 | Public full-proof claim | 2 |
 | [AT-183](PRIORITY.md#at-183) | Sun 2021 3.6 | Public full-proof claim | 2 |
 | [AT-184](PRIORITY.md#at-184) | Sun 2021 3.7 | Exact discrepancy in a printed clause | 0 |
-| [AT-185](PRIORITY.md#at-185) | Sun 2021 3.8 | Submitted scope comparison | 0 |
-| [AT-186](PRIORITY.md#at-186) | Sun 2021 3.9 | Submitted scope comparison | 0 |
-| [AT-187](PRIORITY.md#at-187) | Sun 2021 3.10 | Submitted scope comparison | 0 |
-| [AT-188](PRIORITY.md#at-188) | Sun 2021 3.11 | Submitted scope comparison | 0 |
-| [AT-189](PRIORITY.md#at-189) | Sun 2021 3.12 | Submitted scope comparison | 0 |
-| [AT-190](PRIORITY.md#at-190) | Sun 2021 3.13 | Submitted proof claim | 0 |
-| [AT-191](PRIORITY.md#at-191) | Sun 2021 3.14 | Submitted scope comparison | 0 |
-| [AT-192](PRIORITY.md#at-192) | Sun 2021 3.15 | Submitted scope comparison | 0 |
+| [AT-185](PRIORITY.md#at-185) | Sun 2021 3.8 | Scope comparison with the preprint | 1 |
+| [AT-186](PRIORITY.md#at-186) | Sun 2021 3.9 | Scope comparison with the preprint | 1 |
+| [AT-187](PRIORITY.md#at-187) | Sun 2021 3.10 | Scope comparison with the preprint | 1 |
+| [AT-188](PRIORITY.md#at-188) | Sun 2021 3.11 | Scope comparison with the preprint | 1 |
+| [AT-189](PRIORITY.md#at-189) | Sun 2021 3.12 | Scope comparison with the preprint | 1 |
+| [AT-190](PRIORITY.md#at-190) | Sun 2021 3.13 | Public full-proof claim | 2 |
+| [AT-191](PRIORITY.md#at-191) | Sun 2021 3.14 | Scope comparison with the preprint | 1 |
+| [AT-192](PRIORITY.md#at-192) | Sun 2021 3.15 | Scope comparison with the preprint | 1 |
 | [AT-193](PRIORITY.md#at-193) | Sun 2021 3.16 | Exact discrepancy in a printed clause | 0 |
-| [AT-194](PRIORITY.md#at-194) | Sun 2021 3.17 | Submitted scope comparison | 0 |
-| [AT-195](PRIORITY.md#at-195) | Sun 2021 3.18 | Submitted scope comparison | 0 |
-| [AT-196](PRIORITY.md#at-196) | Sun 2021 3.19 | Submitted scope comparison | 0 |
-| [AT-197](PRIORITY.md#at-197) | Sun 2021 3.20 | Submitted scope comparison | 0 |
-| [AT-198](PRIORITY.md#at-198) | Sun 2021 3.21 | Submitted scope comparison | 0 |
-| [AT-199](PRIORITY.md#at-199) | Sun 2021 3.22 | Submitted scope comparison | 0 |
-| [AT-200](PRIORITY.md#at-200) | Sun 2021 3.23 | Submitted scope comparison | 0 |
-| [AT-201](PRIORITY.md#at-201) | Sun 2021 3.24 | Submitted scope comparison | 0 |
-| [AT-202](PRIORITY.md#at-202) | Sun 2021 3.25 | Submitted scope comparison | 0 |
-| [AT-203](PRIORITY.md#at-203) | Sun 2021 3.26 | Submitted scope comparison | 0 |
-| [AT-204](PRIORITY.md#at-204) | Sun 2021 3.27 | Submitted scope comparison | 0 |
-| [AT-205](PRIORITY.md#at-205) | Sun 2021 3.28 | Submitted scope comparison | 0 |
-| [AT-206](PRIORITY.md#at-206) | Sun 2021 3.29 | Submitted scope comparison | 0 |
-| [AT-207](PRIORITY.md#at-207) | Sun 2021 3.30 | Submitted scope comparison | 0 |
-| [AT-208](PRIORITY.md#at-208) | Sun 2021 3.31 | Submitted scope comparison | 0 |
-| [AT-209](PRIORITY.md#at-209) | Sun 2021 3.32 | Submitted scope comparison | 0 |
-| [AT-210](PRIORITY.md#at-210) | Sun 2021 3.33 | Submitted scope comparison | 0 |
-| [AT-211](PRIORITY.md#at-211) | Sun 2021 3.34 | Submitted scope comparison | 0 |
-| [AT-212](PRIORITY.md#at-212) | Sun 2022 / AIMS 3.1 | Submitted proof claim | 1 |
-| [AT-213](PRIORITY.md#at-213) | Sun 2022 / AIMS 3.2 | Submitted proof claim | 2 |
-| [AT-214](PRIORITY.md#at-214) | Sun 2022 / AIMS 3.3 | Submitted proof claim | 0 |
-| [AT-215](PRIORITY.md#at-215) | Sun 2022 / AIMS 3.4 | Submitted proof claim | 0 |
+| [AT-194](PRIORITY.md#at-194) | Sun 2021 3.17 | Scope comparison with the preprint | 1 |
+| [AT-195](PRIORITY.md#at-195) | Sun 2021 3.18 | Scope comparison with the preprint | 1 |
+| [AT-196](PRIORITY.md#at-196) | Sun 2021 3.19 | Scope comparison with the preprint | 1 |
+| [AT-197](PRIORITY.md#at-197) | Sun 2021 3.20 | Scope comparison with the preprint | 1 |
+| [AT-198](PRIORITY.md#at-198) | Sun 2021 3.21 | Scope comparison with the preprint | 1 |
+| [AT-199](PRIORITY.md#at-199) | Sun 2021 3.22 | Scope comparison with the preprint | 1 |
+| [AT-200](PRIORITY.md#at-200) | Sun 2021 3.23 | Scope comparison with the preprint | 1 |
+| [AT-201](PRIORITY.md#at-201) | Sun 2021 3.24 | Scope comparison with the preprint | 1 |
+| [AT-202](PRIORITY.md#at-202) | Sun 2021 3.25 | Scope comparison with the preprint | 1 |
+| [AT-203](PRIORITY.md#at-203) | Sun 2021 3.26 | Scope comparison with the preprint | 1 |
+| [AT-204](PRIORITY.md#at-204) | Sun 2021 3.27 | Scope comparison with the preprint | 1 |
+| [AT-205](PRIORITY.md#at-205) | Sun 2021 3.28 | Scope comparison with the preprint | 1 |
+| [AT-206](PRIORITY.md#at-206) | Sun 2021 3.29 | Scope comparison with the preprint | 1 |
+| [AT-207](PRIORITY.md#at-207) | Sun 2021 3.30 | Scope comparison with the preprint | 1 |
+| [AT-208](PRIORITY.md#at-208) | Sun 2021 3.31 | Scope comparison with the preprint | 1 |
+| [AT-209](PRIORITY.md#at-209) | Sun 2021 3.32 | Scope comparison with the preprint | 1 |
+| [AT-210](PRIORITY.md#at-210) | Sun 2021 3.33 | Scope comparison with the preprint | 1 |
+| [AT-211](PRIORITY.md#at-211) | Sun 2021 3.34 | Scope comparison with the preprint | 1 |
+| [AT-212](PRIORITY.md#at-212) | Sun 2022 / AIMS 3.1 | Public full-proof claim | 2 |
+| [AT-213](PRIORITY.md#at-213) | Sun 2022 / AIMS 3.2 | Public full-proof claim | 4 |
+| [AT-214](PRIORITY.md#at-214) | Sun 2022 / AIMS 3.3 | Public full-proof claim | 3 |
+| [AT-215](PRIORITY.md#at-215) | Sun 2022 / AIMS 3.4 | Public full-proof claim | 3 |
 | [AT-216](PRIORITY.md#at-216) | Sun 2022 / AIMS 3.5 | Public full-proof claim | 1 |
 | [AT-217](PRIORITY.md#at-217) | Sun 2022 / AIMS 3.6 | Public full-proof claim | 2 |
 | [AT-218](PRIORITY.md#at-218) | Sun 2022 / AIMS 3.7 | Public full-proof claim | 2 |
@@ -244,11 +246,11 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-232](PRIORITY.md#at-232) | Sun 2022 / AIMS 5.11 | Related work, report or candidate | 1 |
 | [AT-233](PRIORITY.md#at-233) | Sun 2022 / AIMS 5.12 | Related work, report or candidate | 1 |
 | [AT-234](PRIORITY.md#at-234) | Sun 2022 / AIMS 5.13 | Public partial proof | 1 |
-| [AT-235](PRIORITY.md#at-235) | Sun 2022 / AIMS 5.14 | Conditional deduction in this audit | 0 |
+| [AT-235](PRIORITY.md#at-235) | Sun 2022 / AIMS 5.14 | Conditional deduction by the catalogue | 1 |
 | [AT-236](PRIORITY.md#at-236) | Sun 2022 / AIMS 5.15 | Public partial proof | 1 |
 | [AT-237](PRIORITY.md#at-237) | Sun 2022 / AIMS 5.16 | Related work, report or candidate | 1 |
 | [AT-238](PRIORITY.md#at-238) | Sun 2022 / AIMS 5.17 | Exact discrepancy in a printed clause | 1 |
-| [AT-239](PRIORITY.md#at-239) | Sun 2022 / AIMS 5.18 | Conditional deduction in this audit | 0 |
+| [AT-239](PRIORITY.md#at-239) | Sun 2022 / AIMS 5.18 | Conditional deduction by the catalogue | 1 |
 | [AT-240](PRIORITY.md#at-240) | Sun 2022 / AIMS 5.19 | Related work, report or candidate | 1 |
 | [AT-241](PRIORITY.md#at-241) | Sun 2022 / AIMS 5.20 | Public partial proof | 2 |
 | [AT-242](PRIORITY.md#at-242) | Sun 2022 / AIMS 5.21 | Public partial proof | 2 |
@@ -257,9 +259,9 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-245](PRIORITY.md#at-245) | Sun 2022 / AIMS 5.24 | Public partial proof | 2 |
 | [AT-246](PRIORITY.md#at-246) | Sun 2022 / AIMS 5.25 | Public partial proof | 1 |
 | [AT-247](PRIORITY.md#at-247) | Sun 2022 / AIMS 5.26 | Public partial proof | 2 |
-| [AT-248](PRIORITY.md#at-248) | Sun 2022 / AIMS 5.27 | Public partial proof | 1 |
+| [AT-248](PRIORITY.md#at-248) | Sun 2022 / AIMS 5.27 | Public partial proof | 2 |
 | [AT-249](PRIORITY.md#at-249) | Sun 2022 / AIMS 5.28 | No result linked | 0 |
-| [AT-250](PRIORITY.md#at-250) | Sun 2022 / AIMS 5.29 | Submitted scope comparison | 0 |
+| [AT-250](PRIORITY.md#at-250) | Sun 2022 / AIMS 5.29 | Scope comparison with the preprint | 1 |
 | [AT-251](PRIORITY.md#at-251) | Sun 2022 / AIMS 5.30 | Public partial proof | 1 |
 | [AT-252](PRIORITY.md#at-252) | Sun 2022 / AIMS 5.31 | No result linked | 0 |
 | [AT-253](PRIORITY.md#at-253) | Sun 2022 / AIMS 5.32 | Public partial proof | 2 |
@@ -268,8 +270,8 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-256](PRIORITY.md#at-256) | Sun 2022 / AIMS 5.35 | Public partial proof | 2 |
 | [AT-257](PRIORITY.md#at-257) | Sun 2022 / AIMS 5.36 | Public partial proof | 2 |
 | [AT-258](PRIORITY.md#at-258) | Sun 2022 / AIMS 5.37 | Covered by combining public results | 2 |
-| [AT-259](PRIORITY.md#at-259) | Sun 2022 / AIMS 5.38 | Conditional deduction in this audit | 1 |
-| [AT-260](PRIORITY.md#at-260) | Sun 2022 / AIMS 5.39 | Conditional deduction in this audit | 1 |
+| [AT-259](PRIORITY.md#at-259) | Sun 2022 / AIMS 5.38 | Conditional deduction by the catalogue | 2 |
+| [AT-260](PRIORITY.md#at-260) | Sun 2022 / AIMS 5.39 | Conditional deduction by the catalogue | 2 |
 | [AT-261](PRIORITY.md#at-261) | Sun 2022 / AIMS 5.40 | Public partial proof | 1 |
 | [AT-262](PRIORITY.md#at-262) | Sun 2022 / AIMS 5.41 | Exact discrepancy in a printed clause | 1 |
 | [AT-263](PRIORITY.md#at-263) | Sun 2022 / AIMS 5.42 | Public partial proof | 2 |
@@ -282,30 +284,30 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-270](PRIORITY.md#at-270) | Sun 2022 / AIMS 5.49 | Public full-proof claim | 1 |
 | [AT-271](PRIORITY.md#at-271) | Sun 2022 / AIMS 5.50 | Public refutation claim | 1 |
 | [AT-272](PRIORITY.md#at-272) | Sun 2022 / AIMS 5.51 | Public refutation claim | 1 |
-| [AT-273](PRIORITY.md#at-273) | Sun 2022 / AIMS 6.1 | Submitted proof claim | 0 |
-| [AT-274](PRIORITY.md#at-274) | Sun 2022 / AIMS 6.2 | Submitted proof claim | 0 |
-| [AT-275](PRIORITY.md#at-275) | Sun 2022 / AIMS 6.3 | Submitted proof claim | 0 |
-| [AT-276](PRIORITY.md#at-276) | Sun 2022 / AIMS 6.4 | Submitted proof claim | 0 |
-| [AT-277](PRIORITY.md#at-277) | Sun 2022 / AIMS 6.5 | Submitted proof claim | 0 |
-| [AT-278](PRIORITY.md#at-278) | Sun 2022 / AIMS 6.6 | Submitted proof claim | 0 |
-| [AT-279](PRIORITY.md#at-279) | Sun 2022 / AIMS 6.7 | Submitted proof claim | 0 |
-| [AT-280](PRIORITY.md#at-280) | Sun 2022 / AIMS 6.8 | Submitted proof claim | 0 |
-| [AT-281](PRIORITY.md#at-281) | Sun 2022 / AIMS 6.9 | Submitted proof claim | 0 |
-| [AT-282](PRIORITY.md#at-282) | Sun 2022 / AIMS 6.10 | Submitted proof claim | 0 |
-| [AT-283](PRIORITY.md#at-283) | Sun 2022 / AIMS 6.11 | Submitted proof claim | 0 |
-| [AT-284](PRIORITY.md#at-284) | Sun 2022 / AIMS 6.12 | Submitted proof claim | 0 |
-| [AT-285](PRIORITY.md#at-285) | Sun 2022 / AIMS 6.13 | Submitted proof claim | 0 |
-| [AT-286](PRIORITY.md#at-286) | Sun 2022 / AIMS 6.14 | Submitted proof claim | 0 |
-| [AT-287](PRIORITY.md#at-287) | Sun 2022 / AIMS 6.15 | Submitted proof claim | 0 |
-| [AT-288](PRIORITY.md#at-288) | Sun 2022 / AIMS 6.16 | Submitted proof claim | 0 |
-| [AT-289](PRIORITY.md#at-289) | Sun 2022 / AIMS 6.17 | Submitted proof claim | 0 |
-| [AT-290](PRIORITY.md#at-290) | Sun 2022 / AIMS 6.18 | Submitted proof claim | 0 |
-| [AT-291](PRIORITY.md#at-291) | Sun 2022 / AIMS 6.19 | Submitted proof claim | 0 |
-| [AT-292](PRIORITY.md#at-292) | Sun 2022 / AIMS 6.20 | Submitted proof claim | 0 |
-| [AT-293](PRIORITY.md#at-293) | Sun 2022 / AIMS 6.21 | Submitted proof claim | 0 |
-| [AT-294](PRIORITY.md#at-294) | Sun 2022 / AIMS 6.22 | Submitted proof claim | 0 |
+| [AT-273](PRIORITY.md#at-273) | Sun 2022 / AIMS 6.1 | Public full-proof claim | 3 |
+| [AT-274](PRIORITY.md#at-274) | Sun 2022 / AIMS 6.2 | Public full-proof claim | 2 |
+| [AT-275](PRIORITY.md#at-275) | Sun 2022 / AIMS 6.3 | Public full-proof claim | 2 |
+| [AT-276](PRIORITY.md#at-276) | Sun 2022 / AIMS 6.4 | Public full-proof claim | 2 |
+| [AT-277](PRIORITY.md#at-277) | Sun 2022 / AIMS 6.5 | Public full-proof claim | 3 |
+| [AT-278](PRIORITY.md#at-278) | Sun 2022 / AIMS 6.6 | Public full-proof claim | 5 |
+| [AT-279](PRIORITY.md#at-279) | Sun 2022 / AIMS 6.7 | Public full-proof claim | 2 |
+| [AT-280](PRIORITY.md#at-280) | Sun 2022 / AIMS 6.8 | Public full-proof claim | 2 |
+| [AT-281](PRIORITY.md#at-281) | Sun 2022 / AIMS 6.9 | Public full-proof claim | 3 |
+| [AT-282](PRIORITY.md#at-282) | Sun 2022 / AIMS 6.10 | Public full-proof claim | 3 |
+| [AT-283](PRIORITY.md#at-283) | Sun 2022 / AIMS 6.11 | Public full-proof claim | 4 |
+| [AT-284](PRIORITY.md#at-284) | Sun 2022 / AIMS 6.12 | Public full-proof claim | 2 |
+| [AT-285](PRIORITY.md#at-285) | Sun 2022 / AIMS 6.13 | Public full-proof claim | 3 |
+| [AT-286](PRIORITY.md#at-286) | Sun 2022 / AIMS 6.14 | Public full-proof claim | 3 |
+| [AT-287](PRIORITY.md#at-287) | Sun 2022 / AIMS 6.15 | Public full-proof claim | 2 |
+| [AT-288](PRIORITY.md#at-288) | Sun 2022 / AIMS 6.16 | Public full-proof claim | 2 |
+| [AT-289](PRIORITY.md#at-289) | Sun 2022 / AIMS 6.17 | Public full-proof claim | 2 |
+| [AT-290](PRIORITY.md#at-290) | Sun 2022 / AIMS 6.18 | Public full-proof claim | 2 |
+| [AT-291](PRIORITY.md#at-291) | Sun 2022 / AIMS 6.19 | Public full-proof claim | 3 |
+| [AT-292](PRIORITY.md#at-292) | Sun 2022 / AIMS 6.20 | Public full-proof claim | 2 |
+| [AT-293](PRIORITY.md#at-293) | Sun 2022 / AIMS 6.21 | Public full-proof claim | 2 |
+| [AT-294](PRIORITY.md#at-294) | Sun 2022 / AIMS 6.22 | Public full-proof claim | 4 |
 | [AT-295](PRIORITY.md#at-295) | Sun 2020-A 4.1 | Related work, report or candidate | 1 |
-| [AT-296](PRIORITY.md#at-296) | Sun 2020-C 2.29 | Submitted scope comparison | 0 |
+| [AT-296](PRIORITY.md#at-296) | Sun 2020-C 2.29 | Scope comparison with the preprint | 1 |
 | [AT-297](PRIORITY.md#at-297) | Sun 2020-C 2.30 | Public partial proof | 1 |
 | [AT-298](PRIORITY.md#at-298) | Sun 2020-C 2.31 | No result linked | 0 |
 | [AT-299](PRIORITY.md#at-299) | Sun 2020-C 2.32 | Public partial proof | 2 |
@@ -318,7 +320,7 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-306](PRIORITY.md#at-306) | Sun 2020-C 2.39 | Public full-proof claim | 1 |
 | [AT-307](PRIORITY.md#at-307) | Sun 2020-C 2.40 | Public refutation claim | 1 |
 | [AT-308](PRIORITY.md#at-308) | Sun 2020-C 2.41 | Public refutation claim | 1 |
-| [AT-309](PRIORITY.md#at-309) | Sun 2021 2.36 | Submitted dependent claim | 0 |
+| [AT-309](PRIORITY.md#at-309) | Sun 2021 2.36 | Conditional proposal in the preprint | 1 |
 | [AT-310](PRIORITY.md#at-310) | Sun 2021 2.37 | Exact discrepancy in a printed clause | 0 |
 | [AT-311](PRIORITY.md#at-311) | Sun 2021 2.38 | Related work, report or candidate | 2 |
 
@@ -337,8 +339,10 @@ Odd diagonal moments of vₙ(x) for p > 4m.
 
 Five cubic moment evaluations for vₙ.
 
-- [2026-09-23 · Y.-T. Li, Z.-H. Sun](https://arxiv.org/abs/2609.28098v1) · partial proof · Cubic clauses. Four of five cubic clauses credited in the later 2612.08013v1 preprint; not full coverage.
-- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08013v1) · full proof claim · Cubic moment clauses. Claims remaining t=-1/2 case plus original clauses and stronger precision; credits Li and Sun.
+- [2026-09-23 · Yu-Tian Li, Zhi-Hong Sun](https://arxiv.org/abs/2609.28098v1) · partial proof · Theorem 3.2 as credited in 2612.08013v1, Theorem 1.4 and §§10–11. Four of five ordinary cubic cases, t = −1/3, −1/4, −1/6, 1/2. Attribution follows the later comparison. *v1, indexed record and cited comparison*
+- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08013v1) · full proof claim · Theorem 1.4 and §§10–11. Includes t = −1/2, the remaining cubic case, and gives a precision refinement. *v1*
+
+[Priority review](PRIORITY_79.md#at-002) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-003
 
@@ -346,8 +350,10 @@ Five cubic moment evaluations for vₙ.
 
 Five quintic moment evaluations for vₙ.
 
-- [2026-09-23 · Y.-T. Li, Z.-H. Sun](https://arxiv.org/abs/2609.28098v1) · partial proof · Quintic clauses. Three of five quintic clauses credited in the later 2612.08013v1 preprint; not full coverage.
-- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08013v1) · full proof claim · Quintic moment clauses. Claims remaining t=±1/2 cases plus original clauses and stronger precision; credits Li and Sun.
+- [2026-09-23 · Yu-Tian Li, Zhi-Hong Sun](https://arxiv.org/abs/2609.28098v1) · partial proof · Theorem 3.3 as credited in 2612.08013v1, Theorem 1.4 and §§10–11. Three of five ordinary quintic cases, t = −1/3, −1/4, −1/6, for p > 7. Attribution follows the later comparison. *v1, indexed record and cited comparison*
+- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08013v1) · full proof claim · Theorem 1.4 and §§10–11. Includes t = ±1/2, the remaining quintic cases, and gives a precision refinement. *v1*
+
+[Priority review](PRIORITY_79.md#at-003) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-004
 
@@ -397,8 +403,10 @@ Liu’s F sequence at np minus its value at n modulo p³ for all n ≥ 1 and p �
 
 Liu 6.2, δ branch for all n modulo p⁴.
 
-- [2025-11-01 · Yan Liu, Guoshuai Mao](https://doi.org/10.1007/s11464-024-0231-1) · partial proof · Three initial congruences, also cited in §4 of HexagonMath 2612.08028v1. The δ branch at n=1, 2, 3 after the normalization change. *Online publication, 2026 issue*
-- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08028v1) · full proof claim · Liu Conjecture 6.2. The δ branch for all n and p≥5. The preprint explains its p⁴ interpretation because the original (6.2) omits the modulus.
+- [2025-11-01 · Yan Liu, Guoshuai Mao](https://doi.org/10.1007/s11464-024-0231-1) · partial proof · Online date, 2026 issue. Normalization compared in §4 of 2612.08028v1. The δ case for n = 1, 2, 3 and p > 5 after changing normalization. *Journal record*
+- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08028v1) · full proof claim · Theorem 1.1 and §4. All n ≥ 1 and p ≥ 5 for the δ branch under the p⁴ reading of (6.2). *v1*
+
+[Priority review](PRIORITY_79.md#at-009) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-010
 
@@ -406,7 +414,9 @@ Liu 6.2, δ branch for all n modulo p⁴.
 
 Liu 6.2, ζ branch for all n modulo p⁴.
 
-- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08028v1) · full proof claim · Liu Conjecture 6.2. The ζ branch for all n and p≥5. The preprint explains its p⁴ interpretation because the original (6.2) omits the modulus.
+- [2026-12-26 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08028v1) · full proof claim · Theorem 1.1. All n ≥ 1 and p ≥ 5 for the ζ branch under the p⁴ reading of (6.2). *v1*
+
+[Priority review](PRIORITY_79.md#at-009) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-011
 
@@ -439,47 +449,74 @@ A′ and Franel f at p−1 modulo p⁴, plus S, a, W and Q modulo p³. The A′ 
 
 ### AT-014
 
-[Sun 2018 / PMD 2020 · 4.3](https://arxiv.org/abs/1803.10051v7) · **Exact discrepancy in a printed clause**
+[Sun 2018 / PMD 2020 · 4.3](https://arxiv.org/abs/1803.10051v7) · **Public clause correction or refutation**
 
 A′_{(p−1)/2} for p ≡ 3 mod 4 modulo p³ and its height-r recursion modulo p^(2r). The binomial evaluation only addresses the first clause. The two-step recursion separately quantifies over every odd m and r ≥ 2.
 
 - [2024-10-15 · Zhi-Hong Sun](https://arxiv.org/abs/2409.06544v2) · partial proof · Theorem 2.1(i). The first congruence for the inert midpoint, including the central binomial factor. *v2 checked, v1 posted 2024-09-10*
 
-[Submission record](TRUNCATED_PERIODS.md#at-014) · Theorem 11.6, p. 100 and §32, p. 286. Initial case for all stated primes. The tower holds for p>3 and fails at p=3, m=1, r=2.
-
 [Exact check](CHECKS.md#at-014) · 4.3, second formula, p=3, m=1, r=2. LHS 36, RHS 9 mod 81. The prime 3 is allowed in the printed tower. Difference has valuation 3, below 4.
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Correction or refutation** · Theorem 11.6, p. 100 and §32, p. 286. Initial case for all stated primes. The tower holds for p>3 and fails at p=3, m=1, r=2.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-014)
 
 ### AT-015
 
-[Sun 2018 / PMD 2020 · 4.4](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.4](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Inert half-index recursions for a, f, S, W and Q modulo p^(2r−1). Each comparison requires the factor p² between heights r and r−2 for all odd m and r ≥ 2. Prime classes are specified separately modulo 6, 8, 4 and 24.
 
-[Submission record](TRUNCATED_PERIODS.md#at-015) · Theorem 11.5, pp. 99–100. Inert two-step tower modulo p^(2r−1) for the five rows, including the W case at 3.
+- [1985-04 · Jan Stienstra, Frits Beukers](https://doi.org/10.1007/BF01455990) · partial proof · §§13–14, as identified in Sun §4 and Osburn–Straub §2. Earlier half-index laws for a and the signed Franel sequence give lower precision at inert primes. *Journal record*
+- [2018-06-13 · Robert Osburn, Armin Straub](https://arxiv.org/abs/1806.05207v2) · partial proof · Theorems 2.1, 2.3 and §2.2. Cases C and E give pʳ laws for a and S. The B midpoint result gives W modulo p. *v2 (2018-09-19)*
+- [2018-07-10 · Alexis Gomez, Dermot McCarthy, Dylan Young](https://arxiv.org/abs/1807.03883) · partial proof · Theorems 1.4, 1.8. At m = 1 the inert a and signed Franel values vanish modulo p. *v1 (2018-07-10)*
+- [2019-01-10 · Matija Kazalicki](https://arxiv.org/abs/1901.03098) · partial proof · Propositions 1–2. The level-24 transfer yields the inert Q recurrence modulo pʳ. The stronger congruence in Proposition 2 is for the transformed coefficients. *v1 (2019-01-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 11.5, pp. 99–100. The target is p^(2r−1) for all five inert rows and odd m. Earlier congruences establish lower powers. Theorem 11.5 also treats W at p = 3.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-015) · [Priority review](PRIORITY_79.md#at-015)
 
 ### AT-016
 
-[Sun 2018 / PMD 2020 · 4.5](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.5](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Split three-term recursions for S, W and Q at (mp^r−1)/2 modulo p^r. Check odd m and all r ≥ 2, including the two Q representations with coefficients 4x²−2p and 8x²−2p and different signs.
 
-[Submission record](TRUNCATED_PERIODS.md#at-016) · Theorem 11.7, pp. 101–104. First four split rows give the three-term law for all odd m and r≥2.
+- [2018-06-13 · Robert Osburn, Armin Straub](https://arxiv.org/abs/1806.05207v2) · partial proof · Theorems 2.1, 2.3 and §2.2. The Verrill transfer in case E gives the pʳ relation for S. Case B gives the W midpoint modulo p. *v2 (2018-09-19)*
+- [2019-01-10 · Matija Kazalicki](https://arxiv.org/abs/1901.03098) · partial proof · Theorem 1 and Propositions 1–2. The Q row uses F(n) = (−1)ⁿQₙ. Differential transfer gives the pʳ recurrence with a twisted level-24 coefficient. The 5 and 11 mod 24 coefficient requires a separate check. *v1 (2019-01-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 11.7, pp. 101–104. Theorem 11.7 reuses earlier work for S and Q. It supplies a separate CM calculation at p ≡ 5, 11 mod 24 and a W argument for arbitrary odd m and r ≥ 2. The extra a row is auxiliary.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-016) · [Priority review](PRIORITY_79.md#at-016)
 
 ### AT-017
 
-[Sun 2018 / PMD 2020 · 4.6](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.6](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Six height-two midpoint products modulo p² for A′, f, S, a, Q and W. The multiplier is (5−c^(p−1))/4 for c = −1, −8, 32, 9, 72, 27 respectively. The target ranges over all odd m and odd p coprime to c.
 
-[Submission record](TRUNCATED_PERIODS.md#at-017) · Theorem 11.2, p. 94. Six height-two products for odd m and odd primes not dividing the row constant.
+- [2015-08-03 · Amita Malik, Armin Straub](https://arxiv.org/abs/1508.00297) · partial proof · Theorem 3.1 and Table 1. Lucas factorization implies the product modulo p for each of the six rows. *v1 (2015-08-03)*
+- [2018-07-10 · Alexis Gomez, Dermot McCarthy, Dylan Young](https://arxiv.org/abs/1807.03883) · partial proof · Theorem 1.9, with the weight-three CM relation. The A′ case m = 1, p ≥ 5 follows by comparing r = 1 and r = 2 modulo p². *v1 (2018-07-10)*
+- [2023-01-28 · Armin Straub](https://arxiv.org/abs/2301.12248) · partial proof · Theorem 1.3 and §5. The two-digit Lucas formula leaves a derivative term. For m > 1 and p dividing the midpoint, Lucas applied to the other factor makes that correction vanish modulo p². *v1 (2023-01-28)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 11.2, p. 94. Putting j = (p−1)/2 in the Lucas law gives the first digit for all six rows. Theorem 11.2 needs the explicit (5−c^(p−1))/4 correction modulo p² for every odd m and p ∤ c.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-017) · [Priority review](PRIORITY_79.md#at-017)
 
 ### AT-018
 
-[Sun 2018 / PMD 2020 · 4.7](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.7](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Split midpoint formulas modulo p² for a, W and Q with bases 9, 27 and 72. The Q evaluation includes the character (3/p) and both forms x²+6y² and 2x²+3y². Results at height two alone do not evaluate the three midpoints.
 
-[Submission record](TRUNCATED_PERIODS.md#at-018) · Corollary 11.9, p. 104. All three split midpoint formulas at precision p².
+- [1985-04 · Jan Stienstra, Frits Beukers](https://doi.org/10.1007/BF01455990) · partial proof · §§13–14, as cited in Sun §4. The a midpoint is known modulo p. *Journal record*
+- [2018-06-13 · Robert Osburn, Armin Straub](https://arxiv.org/abs/1806.05207v2) · partial proof · Theorem 2.1, Tables 1–2. Cases C and B give a and W modulo p after accounting for the sign in B. *v2 (2018-09-19)*
+- [2018-07-10 · Alexis Gomez, Dermot McCarthy, Dylan Young](https://arxiv.org/abs/1807.03883) · partial proof · Theorem 1.4. The r = 1 specialization evaluates the a midpoint modulo p. *v1 (2018-07-10)*
+- [2019-01-10 · Matija Kazalicki](https://arxiv.org/abs/1901.03098) · partial proof · Theorem 1 and Remark 1. Q is identified with a twisted CM coefficient modulo p. Use the explicit x²+6y² branch for residues 1 and 7 mod 24. *v1 (2019-01-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Corollary 11.9, p. 104. Earlier midpoint congruences reach the first digit. Corollary 11.9 uses the split recurrence and height-two product to obtain the required p² correction for a, W and both Q classes.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-018) · [Priority review](PRIORITY_79.md#at-018)
 
 ### AT-019
 
@@ -516,54 +553,79 @@ Central binomial cubes at −64 modulo p³ by p mod 8. The split sign is (−1)^
 
 ### AT-023
 
-[Sun 2018 / PMD 2020 · 4.12](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.12](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Ordinary and alternating Apéry sums modulo p³.
 
-- [2019-10-15 · Chen Wang, Zhi-Wei Sun](https://arxiv.org/abs/1910.06856) · partial proof · Theorem 1.1. Ordinary Apéry evaluation modulo p², also SUN19-055(i). *work first posted on indicated date, scope from cited version or journal remark*
-- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · partial proof · Corollary 1.20. Split Apéry sum at 1 modulo p³ via the squared unit root. *v1 date, v3 checked (2025-06-16)*
-- [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorem 1.29. Alternating Apéry sum for p ≡ 1 mod 3, modulo p³. *v4 checked, v1 posted 2024-08-19*
+- [2011-01-10 · Zhi-Wei Sun](https://arxiv.org/abs/1101.1946v4) · partial proof · Corollary 1.2, (1.9)–(1.10). Ordinary sum modulo p, alternating sum modulo p at split primes and p² at inert primes. *v4 (2014-04-28)*
+- [2019-10-15 · Chen Wang, Zhi-Wei Sun](https://arxiv.org/abs/1910.06856v3) · partial proof · Theorem 1.1, (1.1). Ordinary Apéry sum modulo p² for all odd primes. *v3 (2019-10-21)*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · partial proof · Corollary 1.20. Ordinary Apéry sum modulo p³ for p ≡ 1, 3 mod 8. *v3 (2025-06-16)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorem 1.29. Alternating Apéry sum modulo p³ for p ≡ 1 mod 3. *v4 (2024-09-19)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-023) · Theorem 14.1. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 14.1. Both split evaluations were already stated modulo p³. The distinguishing tests in Theorem 14.1 are the two inert coefficients for the ordinary Apéry sum and the inert coefficient for its alternating companion.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-023) · [Priority review](PRIORITY_79.md#at-023)
 
 ### AT-024
 
-[Sun 2018 / PMD 2020 · 4.13](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.13](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Cubic block at 8 and bₙ at 1 and 81.
 
-- [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.3. Use the m=8 specialization of Theorem 4.1 and Lemma 4.3. Split mod p, inert mod p² for p>3. *online date printed on p. 1572, May 2013 issue*
+- [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.3. Cubic binomial sum at denominator 8 modulo p for split primes and p² for inert primes. *Journal record*
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · partial proof · Theorems 3.4, 5.6. Domb at 8 modulo p. The two Almkvist–Zudilin sums at 1 and 81 are evaluated modulo p for p > 7. *v8 (2015-02-17)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorem 1.26. Domb at 8 modulo p³ for p ≡ 1 mod 8. *v4 (2024-09-19)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-024) · Theorem 14.3. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 14.3. Theorem 14.3 compares four sums modulo p³ outside 2, 3, 13, 47. The prior Domb evaluation at 8 covers just one split class. The inert ratios and the two Almkvist–Zudilin entries must also be checked.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-024) · [Priority review](PRIORITY_79.md#at-024)
 
 ### AT-025
 
-[Sun 2018 / PMD 2020 · 4.14](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.14](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Cubic blocks at −27 and 15³ and Domb comparisons.
 
-- [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.6. Base −27 for classes 1,4 mod 15 at p precision and 11,14 mod 15 at p² precision. *online date printed on p. 1572, May 2013 issue*
-- [2026-10-03 · Kevin Calderon](https://arxiv.org/abs/2610.04772) · partial proof · Theorem 1.1, Eqs. (1.21)–(1.23). Unweighted Domb sum at 1 in the split cases modulo p³ and the inert case modulo p². Does not by itself give the four-component comparison. *work first posted on indicated date, scope from cited version or journal remark*
+- [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.6. Cubic sum at −27 for p ≡ ±1 mod 5, modulo p when split and p² when inert. *Journal record*
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · partial proof · Theorems 3.1, 3.2, 3.6. Domb at 1 and 64 modulo p for p ≡ ±1 mod 5, including the comparison with the 15³ denominator. *v8 (2015-02-17)*
+- [2026-10-03 · Kevin Calderon](https://arxiv.org/abs/2610.04772) · partial proof · Theorem 1.1, (1.21)–(1.23). Unweighted Domb sum for p > 5, both split classes modulo p³ and the inert class modulo p². *v1 (2026-10-03)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-025) · Theorem 14.4. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 14.4. Calderon gives the unweighted Domb component. Sun 4.14 also requires denominator 64, the two cubic sums and the fourth Franel sum, with inert ratios modulo p³. Compare Theorems 6.1 and 14.4 outside 2, 3, 5, 13.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-025) · [Priority review](PRIORITY_79.md#at-025)
 
 ### AT-026
 
-[Sun 2018 / PMD 2020 · 4.15](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.15](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Cubic binomial bases 108 and 1458, Franel −4, Domb −2, 4, 16, −32 and b at −9 modulo p³. The Domb theorem at 4 and 16 covers both prime classes. The other bases, the Franel and Almkvist–Zudilin sums, and the relative factors at inert primes need separate comparisons.
 
-- [2021-12-10 · Guo-Shuai Mao, Yan Liu](https://arxiv.org/abs/2112.00511v3) · partial proof · Theorem 1.1. Domb sums with denominators 4^n and 16^n in both classes modulo 3, for p > 3. *v3 checked, v1 posted 2021-12-01*
+- [2004 · Eric Mortenson](https://doi.org/10.1090/S0002-9939-04-07697-X) · partial proof · Proc. AMS 133 (2005), 321–330, online in 2004. Scope per Zhi-Wei Sun (1.14)–(1.16). The cubic sum at 108 for p ≡ 1 mod 3 modulo p². The squared relation at inert primes alone gives only one digit there. *Journal record*
+- [2010-12-14 · Zhi-Wei Sun](https://arxiv.org/abs/1012.3141v6) · partial proof · Theorem 1.3(i), (1.16) and (1.19). At d = 0 the cubic sum at 108 vanishes modulo p² for p ≡ 5 mod 6. *v6 (2014-04-28)*
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · partial proof · Theorems 3.7 and 5.2. All four Domb entries and the 1458 sum modulo p. Almkvist–Zudilin at −9 modulo p for p > 3. *v8 (2015-02-17)*
+- [2020-02-27 · Zhi-Hong Sun](https://arxiv.org/abs/2002.12072v1) · partial proof · Theorem 5.1. Domb at 4 and 16 modulo p², both classes. *v1 (2020-02-27)*
+- [2021-12-01 · Guo-Shuai Mao, Yan Liu](https://arxiv.org/abs/2112.00511v3) · partial proof · Theorem 1.1 and Conjecture 1.3. Domb at 4 and 16 modulo p³, including the distinct inert values. *v3 (2021-12-10)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorem 1.27. Domb at −2 for p ≡ 1 mod 12 and at −32 for p ≡ 1 mod 24, modulo p³. *v4 (2024-09-19)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-026) · Theorem 7.1, §§7.5–7.8. Domb and Almkvist–Zudilin comparisons and both Franel branches of PMD 4.15.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 7.1, §§7.5–7.8. The Domb pair 4 and 16 already has both p³ branches. Theorem 7.1 and §§7.5–7.8 include the negative bases, the Almkvist–Zudilin sum and both Franel branches in the longer comparison.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-026) · [Priority review](PRIORITY_79.md#at-026)
 
 ### AT-027
 
-[Sun 2018 / PMD 2020 · 4.16](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.16](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 bₙ at −3 and −27 and the quartic block at −12288.
 
-[Submission record](TRUNCATED_PERIODS.md#at-027) · Theorem 14.5. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+- [2010-12-17 · Zhi-Hong Sun](https://arxiv.org/abs/1012.3898v2) · partial proof · Theorem 5.4. Quartic at −12288 modulo p for p ≡ 1 mod 12 and p² for p ≡ 11 mod 12. *v2 (2012-08-03)*
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · partial proof · Theorem 5.5. The two Almkvist–Zudilin values modulo p on p ≡ ±1 mod 12. *v8 (2015-02-17)*
+- [2020-02-27 · Zhi-Hong Sun](https://arxiv.org/abs/2002.12072v1) · partial proof · Theorems 5.2–5.3. Both Almkvist–Zudilin entries modulo p² for all p > 3, including the 2p = x²+9y² case. *v1 (2020-02-27)*
+- [2023-10-19 · Guo-Shuai Mao, Zheng-Kai Zhao](https://www.researchgate.net/publication/369800434_PROOF_OF_SOME_CONGRUENCE_CONJECTURES_OF_Z-H_SUN) · partial proof · Author upload (record dated April 2023), Theorem 1.2. Both Almkvist–Zudilin sums modulo p³ for p ≡ 7, 11 mod 12, including the factor −15. *Author copy (2023-10-19)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorem 1.10. The quartic term at −12288 modulo p³ for p ≡ 1, 5 mod 12. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 14.5. The inert Almkvist–Zudilin pair already has the two p³ values. Sun–Ye evaluate the split quartic. Theorem 14.5 brings in the split Almkvist–Zudilin and inert quartic values to compare all three sums.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-027) · [Priority review](PRIORITY_79.md#at-027)
 
 ### AT-028
 
@@ -571,9 +633,11 @@ bₙ at −3 and −27 and the quartic block at −12288.
 
 Wₙ at −27 and the quartic block at 81.
 
-- [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorems 1.8 and 1.16, cited alongside Theorem 26.1 of the submission. Ordinary factorial evaluations used for part (i). The W terms require another argument. *v4 checked, v1 posted 2024-08-19*
+- [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorems 1.8 and 1.16, cited alongside Theorem 26.1 of the 302-page preprint. Ordinary factorial evaluations used for part (i). The W terms require another argument. *v4 checked, v1 posted 2024-08-19*
 
-[Submission record](TRUNCATED_PERIODS.md#at-028) · Theorem 26.1. Ordinary branch (i), not every original clause.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Partial proposal** · Theorem 26.1. Ordinary branch (i), not every original clause.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-028)
 
 ### AT-029
 
@@ -597,9 +661,11 @@ Quartic −144 and sextic 54000 modulo p³. Both split evaluations use p = x²+3
 
 Sextic comparisons and Wₙ for the discriminant −4 family.
 
-- [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorems 1.7 and 1.13, cited alongside Theorem 26.1 of the submission. Ordinary factorial evaluations used for part (i). The W terms require another argument. *v4 checked, v1 posted 2024-08-19*
+- [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorems 1.7 and 1.13, cited alongside Theorem 26.1 of the 302-page preprint. Ordinary factorial evaluations used for part (i). The W terms require another argument. *v4 checked, v1 posted 2024-08-19*
 
-[Submission record](TRUNCATED_PERIODS.md#at-031) · Theorem 26.1. Ordinary branch (i), not every original clause.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Partial proposal** · Theorem 26.1. Ordinary branch (i), not every original clause.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-031)
 
 ### AT-032
 
@@ -611,9 +677,11 @@ Cubic −192 and sextic −12288000 modulo p³. The sextic split case does not s
 - [2013 · Zhi-Hong Sun](https://doi.org/10.4064/aa159-2-6) · partial proof · Theorem 4.6. Sextic −12288000 through half length. Earlier split digit and inert vanishing, below the third-order target. *journal*
 - [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorem 1.17. The sextic sum for split primes with 4p = x²+27y². *v4 checked, v1 posted 2024-08-19*
 
-[Submission record](TRUNCATED_PERIODS.md#at-032) · Proof of Corollary 15.10, pp. 137–138. Split −192 evaluation only, via H3(−9/16). See also the exceptional inert comparison at p=23.
-
 [Exact check](CHECKS.md#at-032) · 4.21(ii), p=23. LHS 4761, RHS 1058 mod 12167. First comparison. The factor 161 has a prime divisor 23. Difference has valuation 2, below 3.
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Partial proposal** · Proof of Corollary 15.10, pp. 137–138. Split −192 evaluation only, via H3(−9/16). See also the exceptional inert comparison at p=23.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-032)
 
 ### AT-033
 
@@ -636,27 +704,43 @@ Sextic (−96)³ modulo p³ in discriminant −19. The printed inert clauses con
 
 ### AT-035
 
-[Sun 2018 / PMD 2020 · 4.24](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.24](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Cubic at 216, quartic at 48² and associated periods.
 
-[Submission record](TRUNCATED_PERIODS.md#at-035) · Theorem 14.6. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+- [2010-12-17 · Zhi-Hong Sun](https://arxiv.org/abs/1012.3898v2) · partial proof · Theorem 5.7. Quartic at 48² modulo p for 1, 7 mod 24 and p² for 17, 23 mod 24. *v2 (2012-08-03)*
+- [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.5. Cubic sum at 216 modulo p for 1, 7 mod 24 and p² for 17, 23 mod 24. *Journal record*
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · partial proof · Theorems 3.3, 5.3. Domb at −8 and Almkvist–Zudilin at 9 modulo p for p ≡ ±1 mod 8. *v8 (2015-02-17)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · partial proof · Theorems 1.12 (m = 3), 1.28. Quartic at 48² for p ≡ 1, 5, 7, 11 mod 24 and Domb at −8 for p ≡ 1, 5 mod 24, all modulo p³. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 14.6. For the split classes the quartic term is already available at p³ after the (p/3) twist. Theorem 14.6 compares four terms and the inert ratios. The original excludes p = 23, which the manuscript also handles without division by 23.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-035) · [Priority review](PRIORITY_79.md#at-035)
 
 ### AT-036
 
-[Sun 2018 / PMD 2020 · 4.25](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.25](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Binomial block at 63 for p ≡ 3, 5, 6 mod 7.
 
-[Submission record](TRUNCATED_PERIODS.md#at-036) · Theorem 14.9. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+- [2010-12-17 · Zhi-Hong Sun](https://arxiv.org/abs/1012.3898v2) · partial proof · Theorem 2.4. The sum through floor(p/4) vanishes modulo p for the three inert classes. Later terms of the original sum are divisible by p. *v2 (2012-08-03)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 14.9. Vanishing modulo p does not fix the first nonzero digit. Theorem 14.9 supplies the three p² formulas for p > 3 with residues 3, 5, 6 mod 7. The complementary split-prime question is distinct.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-036) · [Priority review](PRIORITY_79.md#at-036)
 
 ### AT-037
 
-[Sun 2018 / PMD 2020 · 4.26](https://arxiv.org/abs/1803.10051v7) · **Submitted proof claim**
+[Sun 2018 / PMD 2020 · 4.26](https://arxiv.org/abs/1803.10051v7) · **Public full-proof claim**
 
 Weighted Wₖ at −9 for p ≡ 1 mod 3.
 
-[Submission record](TRUNCATED_PERIODS.md#at-037) · Theorem 11.1. Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · v7, Theorem 2.1. The unweighted W sums at −9 and −3 are evaluated modulo p. *v7 (2020-05-10)*
+- [2020-02-27 · Zhi-Hong Sun](https://arxiv.org/abs/2002.12072v1) · related · Theorem 5.4. The unweighted W sum at −3 is evaluated modulo p². *v1 (2020-02-27)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 11.1. The target is the first moment at −9 for p ≡ 1 mod 3. Theorem 11.1 derives its vanishing modulo p² from support in degrees divisible by three after a change of variable. The related values have different weights or arguments.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-037) · [Priority review](PRIORITY_79.md#at-037)
 
 ### AT-038
 
@@ -683,7 +767,9 @@ Nine weighted sums, one Franel and eight W.
 - [2014-04-28 · V. J. W. Guo](https://arxiv.org/abs/1404.6978) · partial proof · Weighted Franel congruence. Earlier mod p^3 result at base −16; Mao's later mod p^4 theorem is a stronger claim. *arXiv deposit; journal online 2014-10-08 (https://doi.org/10.1080/10652469.2014.961453)*
 - [2021-11-16 · G.-S. Mao](https://arxiv.org/abs/2111.08778) · partial proof · Theorem 1.1 and Conjecture 1.1. First of nine displays of 4.29. The weighted Franel sum at −16 is proved modulo p⁴. The W sums are separate. *arXiv deposit*
 
-[Submission record](TRUNCATED_PERIODS.md#at-040) · Theorem 27.1. Second of nine displays, the weighted W sum at −27 modulo p⁴. The seven subsequent W sums require separate matches.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Partial proposal** · Theorem 27.1. Second of nine displays, the weighted W sum at −27 modulo p⁴. The seven subsequent W sums require separate matches.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-040)
 
 ### AT-041
 
@@ -717,7 +803,9 @@ Central binomial Gₙ sums at 72 and 576.
 
 - [2026-12-19 · Huimin Zheng](https://hexagonmath.org/2612.03974v1) · full proof claim · Abstract and Sun 2020-A 2.4. All six weighted and unweighted branches modulo p³.
 
-[Submission record](TRUNCATED_PERIODS.md#at-044) · Theorem 4.7 and Corollary 4.8. Source conjecture 2.4.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.7 and Corollary 4.8. Source conjecture 2.4.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-044)
 
 ### AT-045
 
@@ -762,67 +850,95 @@ Vₙ at 8, −16 and 32 modulo p³.
 
 ### AT-050
 
-[Sun 2020-A · 3.3](https://arxiv.org/abs/2004.07172v2) · **Submitted proof claim**
+[Sun 2020-A · 3.3](https://arxiv.org/abs/2004.07172v2) · **Public full-proof claim**
 
 Higher digits of V at indices mpʳ.
 
-[Submission record](TRUNCATED_PERIODS.md#at-050) · Theorem 2.1 for V. Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 2.1 for V. Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-050)
 
 ### AT-051
 
-[Sun 2020-A · 3.4](https://arxiv.org/abs/2004.07172v2) · **Submitted proof claim**
+[Sun 2020-A · 3.4](https://arxiv.org/abs/2004.07172v2) · **Public full-proof claim**
 
 V at indices mpʳ−1 and the factor 256.
 
-[Submission record](TRUNCATED_PERIODS.md#at-051) · Theorem 2.1 for U. Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 2.1 for U. Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-051)
 
 ### AT-052
 
-[Sun 2020-B · 3.1](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 3.1](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 G⁽³⁾ at −27, 3 and 243.
 
-[Submission record](TRUNCATED_PERIODS.md#at-052) · Theorem 15.2. The three bases −27, 3 and 243 in both classes modulo 3.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 3.8. All three G⁽³⁾ sums modulo p for p > 3. At split primes the values are 2x, −L and −L with the prescribed signs. All three vanish at inert primes modulo p. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 15.2. Theorem 15.2 lifts the three unweighted sums to p² in both residue classes modulo 3. The extra weighted statements in the journal version of Conjecture 7.10 require separate comparisons.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-052) · [Priority review](PRIORITY_79.md#at-052)
 
 ### AT-053
 
-[Sun 2020-B · 3.2](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 3.2](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 G⁽⁴⁾ comparisons, including 1 and 4096.
 
-[Submission record](TRUNCATED_PERIODS.md#at-053) · Propositions 15.4, 15.7 and 15.8. The split cases are in 15.4. The two inert calculations complete the original formulas.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 3.9. Signed evaluations modulo p of the seven G⁽⁴⁾ sums at 1, 4096, −8, −512, 16, 256 and −64, on the indicated split and inert classes. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Propositions 15.4, 15.7 and 15.8. Propositions 15.4, 15.7 and 15.8 address the split and inert formulas modulo p². The pair 1 and 4096 uses the discriminant −7 classes. The check at 7 is a separate ramified case.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-053) · [Priority review](PRIORITY_79.md#at-053)
 
 ### AT-054
 
-[Sun 2020-B · 3.3](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 3.3](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 First moment of G⁽³⁾ at 243.
 
-[Submission record](TRUNCATED_PERIODS.md#at-054) · Theorem 15.2. The first moment at 243 vanishes modulo p² for p ≡ 1 mod 3.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · related · Theorem 3.8. The sum at 243 is unweighted and evaluated modulo p. The target has a factor n. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 15.2. Theorem 15.2 addresses the vanishing of the first moment modulo p² for p ≡ 1 modulo 3. The last line of the journal Conjecture 7.10 restates the target. No matching earlier proof was located.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-054) · [Priority review](PRIORITY_79.md#at-054)
 
 ### AT-055
 
-[Sun 2020-B · 3.4](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 3.4](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Binomial transform of G⁽³⁾ at eleven bases.
 
-[Submission record](TRUNCATED_PERIODS.md#at-055) · Theorem 5.1, table 1, e=3. All eleven parameters at primes not dividing m(108−m).
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 3.7. The central-binomial G(3) transformation with complementary base 108 − m and quadratic character of m(m − 108) holds modulo p for all admissible m. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 5.1, table 1, e=3. Theorem 5.1 and Table 1 lift the identity to p² at all 11 listed parameters for p > 3 with p ∤ m(108 − m). An evaluation of the triple-binomial side alone does not establish this transformation.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-055) · [Priority review](PRIORITY_79.md#at-055)
 
 ### AT-056
 
-[Sun 2020-B · 3.5](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 3.5](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Binomial transform of G⁽⁴⁾ at fourteen bases.
 
-[Submission record](TRUNCATED_PERIODS.md#at-056) · Theorem 5.1, table 1, e=4. All fourteen parameters at primes not dividing m(256−m).
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 3.7. The central-binomial G(4) transformation with complementary base 256 − m and quadratic character of m(m − 256) holds modulo p for all admissible m. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 5.1, table 1, e=4. Theorem 5.1 and Table 1 lift the identity to p² at all 14 listed parameters for p > 3 with p ∤ m(256 − m). An evaluation of the triple-binomial side alone does not establish this transformation.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-056) · [Priority review](PRIORITY_79.md#at-056)
 
 ### AT-057
 
-[Sun 2020-B · 3.6](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 3.6](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Binomial transform of G⁽⁶⁾ at eleven bases.
 
-[Submission record](TRUNCATED_PERIODS.md#at-057) · Theorem 5.1, table 1, e=6. All eleven parameters at primes not dividing m(1728−m).
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 3.7. The central-binomial G(6) transformation with complementary base 1728 − m and quadratic character of m(m − 1728) holds modulo p for all admissible m. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 5.1, table 1, e=6. Theorem 5.1 and Table 1 lift the identity to p² at all 11 listed parameters for p > 3 with p ∤ m(1728 − m). An evaluation of the triple-binomial side alone does not establish this transformation.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-057) · [Priority review](PRIORITY_79.md#at-057)
 
 ### AT-058
 
@@ -860,95 +976,132 @@ Turán inequalities for Gₙ(x).
 
 ### AT-063
 
-[Sun 2020-B · 4.1](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.1](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Four V-family values at p modulo p⁴.
 
-- [2024 · Guo-Shuai Mao](https://doi.org/10.1080/10236198.2024.2446458) · related · Published abstract, also cited after the Bernoulli evaluation in §3 of the submission. Results on V at index p modulo p⁴. The exact list of specializations requires comparison. *Online record in 2024, volume 31 (2025)*
+- [2024 · Guo-Shuai Mao](https://doi.org/10.1080/10236198.2024.2446458) · related · Published abstract, also cited after the Bernoulli evaluation in §3 of the 302-page preprint. Results on V at index p modulo p⁴. The exact list of specializations requires comparison. *Online record in 2024, volume 31 (2025)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-063) · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-063)
 
 ### AT-064
 
-[Sun 2020-B · 4.2](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.2](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V⁽³⁾, V⁽⁴⁾ and V⁽⁶⁾ at p−1.
 
-- [2024 · Guo-Shuai Mao](https://doi.org/10.1080/10236198.2024.2446458) · related · Published abstract, also cited after the Bernoulli evaluation in §3 of the submission. Results on V at index p−1 modulo p⁴. The exact list of specializations requires comparison. *Online record in 2024, volume 31 (2025)*
+- [2024 · Guo-Shuai Mao](https://doi.org/10.1080/10236198.2024.2446458) · related · Published abstract, also cited after the Bernoulli evaluation in §3 of the 302-page preprint. Results on V at index p−1 modulo p⁴. The exact list of specializations requires comparison. *Online record in 2024, volume 31 (2025)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-064) · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-064)
 
 ### AT-065
 
-[Sun 2020-B · 4.3](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.3](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V⁽³⁾ at −27.
 
-[Submission record](TRUNCATED_PERIODS.md#at-065) · Theorem 16.3. Explicitly states source 4.3 and 4.9 hold.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 4.7. At −27, Sun obtains 4x² − 2p modulo p² if p = x² + 3y² and zero modulo p if p ≡ 2 modulo 3. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 16.3. Theorem 16.3 supplies the split third digit and the inert term with coefficient 7/4 modulo p³ for p > 3.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-065) · [Priority review](PRIORITY_79.md#at-065)
 
 ### AT-066
 
-[Sun 2020-B · 4.4](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.4](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V⁽³⁾ at 3 and 243.
 
-[Submission record](TRUNCATED_PERIODS.md#at-066) · Corollaries 15.6 and 15.10. Inert and split evaluations at 3 and 243 modulo p³.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorems 4.8 and 3.8. At M = 3 and 243 the square of the G sum gives L² for split primes and zero for inert primes modulo p, subject to p > 3 and M ≢ ±27 modulo p. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Corollaries 15.6 and 15.10. Corollaries 15.6 and 15.10 address both V⁽³⁾ sums modulo p³. The earlier square identity excludes p = 5 at these two bases.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-066) · [Priority review](PRIORITY_79.md#at-066)
 
 ### AT-067
 
-[Sun 2020-B · 4.5](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.5](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V⁽⁴⁾ at 1 and 4096.
 
-[Submission record](TRUNCATED_PERIODS.md#at-067) · Propositions 15.7–15.8 and Corollary 15.10. Inert and split evaluations at 1 and 4096 modulo p³.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorems 4.8 and 3.9. For M = 1 and 4096, Sun’s square identity gives 4x² if p = x² + 7y² and zero on the inert classes modulo p, subject to p > 3 and M ≢ ±64 modulo p. *v2 (2020-06-08)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.8. Split triple-binomial sum at −3969 modulo p³. The 302-page preprint transfers this value to a different V sum in Theorem 15.9 and Corollary 15.10. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Propositions 15.7–15.8 and Corollary 15.10. Proposition 15.8 and Corollary 15.10 give the two V⁽⁴⁾ evaluations at 1 and 4096 modulo p³, with separate inert coefficients. The split and inert classes here exclude p = 7.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-067) · [Priority review](PRIORITY_79.md#at-067)
 
 ### AT-068
 
-[Sun 2020-B · 4.6](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.6](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V⁽⁴⁾ at 16 and 256.
 
-[Submission record](TRUNCATED_PERIODS.md#at-068) · Proposition 15.7 and Corollary 15.10. Inert and split evaluations at 16 and 256 modulo p³.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorems 4.8 and 3.9. For M = 16 and 256, Sun’s square identity gives 4x² if p = x² + 3y² and zero on the inert classes modulo p, subject to p > 3 and M ≢ ±64 modulo p. *v2 (2020-06-08)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.6. Split triple-binomial sum at −144 modulo p³. The 302-page preprint transfers this value to a different V sum in Theorem 15.9 and Corollary 15.10. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Proposition 15.7 and Corollary 15.10. Proposition 15.7 and Corollary 15.10 give the two V⁽⁴⁾ evaluations at 16 and 256 modulo p³, with separate inert coefficients.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-068) · [Priority review](PRIORITY_79.md#at-068)
 
 ### AT-069
 
-[Sun 2020-B · 4.7](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.7](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V⁽⁴⁾ at −8 and −512.
 
-[Submission record](TRUNCATED_PERIODS.md#at-069) · Proposition 15.7 and Corollary 15.10. Inert and split evaluations at −8 and −512 modulo p³.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorems 4.8 and 3.9. For M = −8 and −512, Sun’s square identity gives 4x² if p = x² + 4y² and zero on the inert classes modulo p, subject to p > 3 and M ≢ ±64 modulo p. *v2 (2020-06-08)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.7. Split triple-binomial sum at 648 modulo p³. The 302-page preprint transfers this value to a different V sum in Theorem 15.9 and Corollary 15.10. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Proposition 15.7 and Corollary 15.10. Proposition 15.7 and Corollary 15.10 give the two V⁽⁴⁾ evaluations at −8 and −512 modulo p³, with separate inert coefficients.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-069) · [Priority review](PRIORITY_79.md#at-069)
 
 ### AT-070
 
-[Sun 2020-B · 4.8](https://arxiv.org/abs/2005.02081v2) · **Submitted correction or refutation**
+[Sun 2020-B · 4.8](https://arxiv.org/abs/2005.02081v2) · **Public clause correction or refutation**
 
 Twisted V⁽⁴⁾ sum at −64.
 
-[Submission record](TRUNCATED_PERIODS.md#at-070) · Theorem 16.3. Reports false split sign and corrected formula; not proof of original conjecture.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Correction or refutation** · Theorem 16.3. Reports false split sign and corrected formula; not proof of original conjecture.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-070)
 
 ### AT-071
 
-[Sun 2020-B · 4.9](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.9](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Twisted V⁽⁶⁾ sum at −432.
 
-[Submission record](TRUNCATED_PERIODS.md#at-071) · Theorem 16.3. Explicitly states source 4.3 and 4.9 hold.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 4.7. For V⁽⁶⁾ at −432 Sun proves the signed 4x² − 2p value modulo p² when p = x² + 4y² and zero modulo p when p ≡ 3 modulo 4. *v2 (2020-06-08)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 16.3. Theorem 16.3 retains the sign (−1)^{⌊p/3⌋} and adds the split third digit and the inert coefficient −31/12 after removal of the sign, modulo p³.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-071) · [Priority review](PRIORITY_79.md#at-071)
 
 ### AT-072
 
-[Sun 2020-B · 4.10](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.10](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V-family dilation at indices mpʳ.
 
-[Submission record](TRUNCATED_PERIODS.md#at-072) · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-072)
 
 ### AT-073
 
-[Sun 2020-B · 4.11](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 4.11](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 V-family dilation at indices mpʳ−1.
 
-[Submission record](TRUNCATED_PERIODS.md#at-073) · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 3.1 and the Bernoulli evaluation. Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-073)
 
 ### AT-074
 
@@ -997,41 +1150,54 @@ A, W and Q at 2p−1 modulo p³ with bases 9, 27 and 72. The three coefficients 
 
 ### AT-079
 
-[Sun 2020-B · 5.5](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 5.5](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Qₙ with weights n+3 and n−2 at −8 and −9.
 
 - [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · related · Theorem 3.1. The two unweighted evaluations modulo p² at −8 and −9. The affine weights and p³ precision are additional. Compare AT-212. *Journal release date*
 
-[Submission record](TRUNCATED_PERIODS.md#at-079) · Theorem 8.2, r=1. Source concordance identifies 5.5.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 8.2, r=1. Source concordance identifies 5.5.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-079)
 
 ### AT-080
 
-[Sun 2020-B · 5.6](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 5.6](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Q_n sums at −6 and −12 modulo p² in both classes modulo 3. AIMS 3.2 combines the same split value 2x−p/(2x) with the inert ratio −2 and the same inverse binomial factor.
 
 Compare [AT-213](PRIORITY.md#at-213).
 
-- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · partial proof · Corollary 1.10, end of proof. The split branch at −6 and −12, equivalent to AIMS 3.2(i). *v1 date, v3 checked (2025-06-16)*
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 5.2. Both Q sums at −6 and −12 equal 2x at split primes and zero at inert primes modulo p for p > 3. *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · partial proof · Theorem 3.3. Journal version of the lower-precision result at both bases. The full target is Conjecture 3.2. *Journal record*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · partial proof · Corollary 1.10. Both unweighted Q sums modulo p² for primes p ≡ 1 modulo 3. The inert branch is outside this result. *v3 (2025-06-16)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-080) · §8.1, (X1), pp. 57–59. Beukers covers the split branch. The submission supplies the inert pair at −6, −12. Same target as AT-213.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §8.1, (X1), pp. 57–59. One target with AT-213. Beukers already treats the split pair at the requested precision. Section 8.1 (X1) supplies the inert pair with ratio −2 modulo p².
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-080) · [Priority review](PRIORITY_79.md#at-080)
 
 ### AT-081
 
-[Sun 2020-B · 5.7](https://arxiv.org/abs/2005.02081v2) · **Submitted proof claim**
+[Sun 2020-B · 5.7](https://arxiv.org/abs/2005.02081v2) · **Public full-proof claim**
 
 Central binomial Qₙ at 18 and −36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-081) · §§8 and 10, Theorems 8.10 and 10.1. Manuscript states both split and inert evaluations complete this statement.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 5.4. Both central-binomial Q sums at 18 and −36 are evaluated modulo p for p > 5. The values are 4x² at split primes and zero at inert primes. *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · partial proof · Theorem 3.5. The same two lower-precision evaluations for p > 5. The journal target is Conjecture 3.3. *Journal record*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §§8 and 10, Theorems 8.10 and 10.1. One target with AT-214. Sections 8 and 10, especially Theorems 8.10 and 10.1, address the split values and the inert ratio −2 modulo p³ for p > 3, including 5.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-081) · [Priority review](PRIORITY_79.md#at-081)
 
 ### AT-082
 
-[Sun 2020-B · 5.8](https://arxiv.org/abs/2005.02081v2) · **Submitted scope comparison**
+[Sun 2020-B · 5.8](https://arxiv.org/abs/2005.02081v2) · **Scope comparison with the preprint**
 
 Qₙ and aₙ at −27, −81, −45 and 9.
 
-[Submission record](TRUNCATED_PERIODS.md#at-082) · §9 and §31.2, version comparison. Earlier statement differs from published AIMS 3.4; do not merge.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · §9 and §31.2, version comparison. Earlier statement differs from published AIMS 3.4; do not merge.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-082)
 
 ### AT-083
 
@@ -1219,13 +1385,15 @@ Compare [AT-234](PRIORITY.md#at-234).
 
 ### AT-102
 
-[Sun 2020-C · 2.14](https://arxiv.org/abs/2007.12042v4) · **Conditional deduction in this audit**
+[Sun 2020-C · 2.14](https://arxiv.org/abs/2007.12042v4) · **Conditional deduction by the catalogue**
 
 Cubic at 1458. First and third sums at split primes modulo p³. Second and inert sums modulo p². The third sum has its own character term (−1)^((p−1)/2). Compare both classes modulo 3 and the R3 normalization.
 
 Compare [AT-235](PRIORITY.md#at-235).
 
-[Submission record](TRUNCATED_PERIODS.md#at-102) · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from submitted moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-102)
 
 ### AT-103
 
@@ -1260,13 +1428,15 @@ Compare [AT-238](PRIORITY.md#at-238).
 
 ### AT-106
 
-[Sun 2020-C · 2.18](https://arxiv.org/abs/2007.12042v4) · **Conditional deduction in this audit**
+[Sun 2020-C · 2.18](https://arxiv.org/abs/2007.12042v4) · **Conditional deduction by the catalogue**
 
 Cubic at 8, denominators k+1, (k+1)² and 2k−1, split p², inert p². For p ≡ 5,7 mod 8 check the two normalizations of R2 before comparing the three reciprocal sums. The p=3 endpoint also requires care.
 
 Compare [AT-239](PRIORITY.md#at-239).
 
-[Submission record](TRUNCATED_PERIODS.md#at-106) · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from submitted moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-106)
 
 ### AT-107
 
@@ -1368,7 +1538,9 @@ Compare [AT-248](PRIORITY.md#at-248).
 
 - [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834) · partial proof · Theorem 5.1. Split 1/(k+1) evaluation modulo p³ for quartic at −1024. At unit bases with p>3, the omitted k=p−1 term is −p² modulo p³ before any twist. *November 2026 text, v1 date*
 
-[Submission record](TRUNCATED_PERIODS.md#at-115) · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ −3C/32−3(−1/p)p/8 modulo p². Catalogue comparison only.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ −3C/32−3(−1/p)p/8 modulo p². Catalogue comparison only.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-115)
 
 ### AT-116
 
@@ -1380,215 +1552,325 @@ Compare [AT-249](PRIORITY.md#at-249).
 
 ### AT-117
 
-[Sun 2020-C · 3.1](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.1](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 C(2k,k) S_k at 16, denominators k+1 and 2k−1 modulo p². AIMS 6.1 has both original sums, the same split zero in the second sum and inert −R1, for every odd prime.
 
 Compare [AT-273](PRIORITY.md#at-273).
 
-[Submission record](TRUNCATED_PERIODS.md#at-117) · Theorem 4.9, p. 35. Both weights at base 16 as in AIMS 6.1. Same result as AT-273.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 16 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2022-03 · Guo-Shuai Mao](https://www.researchgate.net/publication/359579007_PROOF_OF_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_BINOMIAL_COEFFICIENTS_AND_APERY-LIKE_NUMBERS) · partial proof · Thm. 1.4 (1.5), Remark 1.5. Both classes modulo 4 for p > 3 with 1/(2k−1). Equation (1.7) is unweighted, so it does not supply the k+1 clause. The record is dated March 2022. The full text checked was uploaded on 23 Dec 2023. *Author copy (2023-12-23)* [Journal version, 5 May 2025](https://doi.org/10.1007/s11464-024-0146-x).
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.9, p. 35. 3.1 and AIMS 6.1 ask for two S sums at 16 modulo p². Mao covers the 2k−1 denominator for p > 3. Theorem 4.9 also gives the k+1 denominator and includes p = 3. The base perturbation is an extra result.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-117) · [Priority review](PRIORITY_79.md#at-117)
 
 ### AT-118
 
-[Sun 2020-C · 3.2](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.2](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at 32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-118) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 32 and 800 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.9 and preprint comparison. 3.2 and AIMS 6.2 require 1/(2k−1) with S at 32, 800 and −768 modulo p² for p > 3, excluding p = 5 at 800. Both split and inert classes modulo 8 matter. The factor 5−4(−1)^((p−1)/2) moves into R₂ in AIMS.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-118) · [Priority review](PRIORITY_79.md#at-118)
 
 ### AT-119
 
-[Sun 2020-C · 3.3](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.3](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at 7.
 
-[Submission record](TRUNCATED_PERIODS.md#at-119) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 7 and 25 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.9 and preprint comparison. 3.3 and AIMS 6.3 concern S at 7 and 25 with 1/(2k−1) modulo p². Check both sets of classes modulo 7, omitting 7 throughout and 5 at 25. AIMS includes p = 3 at 25, where the earlier inert statement required p > 7.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-119) · [Priority review](PRIORITY_79.md#at-119)
 
 ### AT-120
 
-[Sun 2020-C · 3.4](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.4](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at −32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-120) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 64 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.9 and preprint comparison. 3.4 and AIMS 6.4 involve the signed reciprocal S sums at −32 and 64 modulo p² for p > 3. The two split quadratic forms and the two inert pairs modulo 24 are required. The inert comparison uses a k+1 denominator at 216.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-120) · [Priority review](PRIORITY_79.md#at-120)
 
 ### AT-121
 
-[Sun 2020-C · 3.5](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.5](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
-C(2k,k) W_k at −12 with denominator 2k−1 modulo p², p>3. AIMS 6.5 includes the same split zero and the same inert −2(2p+1) times the squared binomial coefficient.
+C(2k,k) W_k at −12 with denominator 2k−1 modulo p², p>3.
 
 Compare [AT-277](PRIORITY.md#at-277).
 
-[Submission record](TRUNCATED_PERIODS.md#at-121) · Theorem 4.9, p. 35. W at −12 with reciprocal 2k−1 for p>3, as in AIMS 6.5. Same result as AT-277.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.1 (10 May 2020). At −12 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2022-03 · Guo-Shuai Mao](https://www.researchgate.net/publication/359579007_PROOF_OF_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_BINOMIAL_COEFFICIENTS_AND_APERY-LIKE_NUMBERS) · full proof claim · Thm. 1.2 (1.3), Remark 1.3. The W sum at −12 with 1/(2k−1) equals 0 for p ≡ 1 modulo 3 and −2(2p+1) times binom(⌊2p/3⌋,⌊p/3⌋)² otherwise, modulo p² for p > 3. The record is dated March 2022. The full text checked was uploaded on 23 Dec 2023. *Author copy (2023-12-23)* [Journal version, 5 May 2025](https://doi.org/10.1007/s11464-024-0146-x).
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.9, p. 35. 3.5 and AIMS 6.5 coincide. Mao gives both residue classes for all p > 3. Theorem 4.9 explicitly credits this earlier solution and gives another derivation. The journal article appeared online on 5 May 2025 (DOI 10.1007/s11464-024-0146-x).
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-121) · [Priority review](PRIORITY_79.md#at-121)
 
 ### AT-122
 
-[Sun 2020-C · 3.6](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.6](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at 54.
 
-[Submission record](TRUNCATED_PERIODS.md#at-122) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [1986 · S. Chowla, B. Dwork, R. J. Evans](https://doi.org/10.1016/0022-314X(86)90102-2) · related · J. Number Theory 24, 188–196. The central binomial evaluation used in §4.5 for the split reference period at 64. It does not contain the reciprocal weight. *Journal record*
+- [2014-03-20 · Ling Long, Ravi Ramakrishna](https://arxiv.org/abs/1403.5232v2) · related · Theorems 3 and 29 as normalized by Beukers, Theorem 1.18. The split central-binomial cube at 64 is the reference value in (N6.9). The transfer to the stated summand is separate. *v2 (2014-09-03)*
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.3 (10 May 2020). At 54 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Theorem 1.18. Credits Long and Ramakrishna for the reference value at 64. This is a normalization of the same result. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7) and preprint comparison. 3.6 and AIMS 6.6 use W at 54, the character (p/3) and 1/(2k−1) modulo p² for p > 3. Both the x²+4y² case and the inert term 2R₁/3−4p/9 are required. Mao’s base −12 is a separate identity.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-122) · [Priority review](PRIORITY_79.md#at-122)
 
 ### AT-123
 
-[Sun 2020-C · 3.7](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.7](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at 8.
 
-[Submission record](TRUNCATED_PERIODS.md#at-123) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.4 (10 May 2020). At 8 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7) and preprint comparison. 3.7 and AIMS 6.7 concern W at 8 with 1/(2k−1) modulo p² for all odd primes, including 3. In the inert classes 5 and 7 modulo 8, AIMS absorbs a sign-dependent factor into R₂.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-123) · [Priority review](PRIORITY_79.md#at-123)
 
 ### AT-124
 
-[Sun 2020-C · 3.8](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.8](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at −27.
 
-[Submission record](TRUNCATED_PERIODS.md#at-124) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.5 (10 May 2020). At −27 and 243 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7) and preprint comparison. 3.8 and AIMS 6.8 require both W bases −27 and 243 with (p/3)/(2k−1) modulo p² for primes other than 2, 3 and 7. The inert auxiliary sum of central-binomial cubes over k+1 can stop at (p−1)/2 because the omitted tail vanishes modulo p².
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-124) · [Priority review](PRIORITY_79.md#at-124)
 
 ### AT-125
 
-[Sun 2020-C · 3.9](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.9](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at −44.
 
-[Submission record](TRUNCATED_PERIODS.md#at-125) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.6 (10 May 2020). At −44 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.18. Split unweighted sextic evaluation at (−32)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7) and preprint comparison. 3.9 and AIMS 6.9 require W at −44 with 1/(2k−1) modulo p² for odd p other than 11, including 3. Compare 4p = x²+11y² and the inert companion sum at 64 with denominator k+1. A result for that companion alone would leave the W identity to prove.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-125) · [Priority review](PRIORITY_79.md#at-125)
 
 ### AT-126
 
-[Sun 2020-C · 3.10](https://arxiv.org/abs/2007.12042v4) · **Versions differ**
+[Sun 2020-C · 3.10](https://arxiv.org/abs/2007.12042v4) · **Different source versions**
 
 Reciprocal weights on binomial Wₖ sums at −108.
 
-[Submission record](TRUNCATED_PERIODS.md#at-126) · Weighted six-sequence table. Altered split formulas excluded from asserted preprint proof; published formula treated separately.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Difference between editions** · Weighted six-sequence table. Altered split formulas excluded from asserted preprint proof; published formula treated separately.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-126)
 
 ### AT-127
 
-[Sun 2020-C · 3.11](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.11](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at −4.
 
-[Submission record](TRUNCATED_PERIODS.md#at-127) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 50 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2025-10-25 · Guo-Shuai Mao](https://www.researchgate.net/publication/396674349_Divisibility_results_on_Apery-like_numbers_and_related_supercongruences) · partial proof · Thm. 1.10, proof in §6. At −4 with 1/(2k−1), the value is 2p−4x² modulo p² for p = x²+3y² ≡ 1 modulo 3, p > 3. This covers one of the four base and residue combinations. *Author copy (2025-10-25)*
+- [2026-10-27 · Oleksiy Babanskyy](https://hexagonmath.org/2610.00578v1) · related · v1 abstract. The companion Franel result at 50 is unweighted. *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10) and preprint comparison. 3.11 and AIMS 6.11 have two Franel bases. Mao covers the split branch at −4. Theorem 4.1 also covers the inert value −8R₃ at −4 and both branches at 50 modulo p² for p > 3, excluding p = 5 at 50.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-127) · [Priority review](PRIORITY_79.md#at-127)
 
 ### AT-128
 
-[Sun 2020-C · 3.12](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.12](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at 96.
 
-[Submission record](TRUNCATED_PERIODS.md#at-128) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 96 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10) and preprint comparison. 3.12 and AIMS 6.12 require the Franel sum at 96 with 1/(2k−1) modulo p² for p > 3. Both classes of the character (−2/p), the (p/3) factors and the opposite p/6 corrections must agree.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-128) · [Priority review](PRIORITY_79.md#at-128)
 
 ### AT-129
 
-[Sun 2020-C · 3.13](https://arxiv.org/abs/2007.12042v4) · **Versions differ**
+[Sun 2020-C · 3.13](https://arxiv.org/abs/2007.12042v4) · **Different source versions**
 
 Reciprocal weights on binomial Franel sums at 16.
 
-[Submission record](TRUNCATED_PERIODS.md#at-129) · Weighted six-sequence table. Altered split formulas excluded from asserted preprint proof; published formula treated separately.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Difference between editions** · Weighted six-sequence table. Altered split formulas excluded from asserted preprint proof; published formula treated separately.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-129)
 
 ### AT-130
 
-[Sun 2020-C · 3.14](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.14](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at 32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-130) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 32 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Thms. 1.15–1.16 and §9.3. General CM result used in §4.7 at 1/216. The reciprocal evaluation needs a separate moment calculation. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7 and preprint comparison. 3.14 and AIMS 6.14 use the Franel sum at 32 with 1/(2k−1) modulo p² for p > 3. Both split forms of discriminant −24 and the inert comparison with the reciprocal sum at 216 enter the claim.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-130) · [Priority review](PRIORITY_79.md#at-130)
 
 ### AT-131
 
-[Sun 2020-C · 3.15](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.15](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at 54.
 
-[Submission record](TRUNCATED_PERIODS.md#at-131) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2026-10-27 · Oleksiy Babanskyy](https://hexagonmath.org/2610.00578v1) · related · v1 abstract. Same a sequence, central binomial factor, sign and base 54, with no reciprocal denominator. The split and inert answer differs from AIMS 6.15. *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10) and preprint comparison. 3.15 and AIMS 6.15 ask for the signed a sum at 54 with 1/(2k−1) modulo p², p > 3, for both residue classes modulo 3. The earlier proposal at the same base concerns AIMS 3.5.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-131) · [Priority review](PRIORITY_79.md#at-131)
 
 ### AT-132
 
-[Sun 2020-C · 3.16](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.16](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at 100.
 
-[Submission record](TRUNCATED_PERIODS.md#at-132) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · related · Theorem 5.6. The unweighted central-binomial sum with aₖ at 100 is evaluated modulo p for p > 7. The reciprocal factor is absent. *v8 (2015-02-17)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10) and preprint comparison. 3.16 and AIMS 6.16 concern a at 100 with 1/(2k−1) modulo p², p > 3 and p ≠ 5. The split x²+2y² value and inert R₂ correction must both include the character (p/3).
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-132) · [Priority review](PRIORITY_79.md#at-132)
 
 ### AT-133
 
-[Sun 2020-C · 3.17](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.17](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at −12.
 
-[Submission record](TRUNCATED_PERIODS.md#at-133) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Thm. 1.10. Unweighted triple-binomial evaluation at −12288 for the split cases, used as an input in §4.7. The target has a different summand. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7 and preprint comparison. 3.17 and AIMS 6.17 at −12 use a with 1/(2k−1) for p > 3. The split classes 1 and 5 modulo 12 require precision p². The two inert classes 7 and 11 require only precision p and have different binomial multipliers.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-133) · [Priority review](PRIORITY_79.md#at-133)
 
 ### AT-134
 
-[Sun 2020-C · 3.18](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.18](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at 36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-134) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Thms. 1.15–1.16 and §9.3. General CM result used in §4.7 at 1/216. The reciprocal evaluation needs a separate moment calculation. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7 and preprint comparison. 3.18 and AIMS 6.18 use a at 36 with 1/(2k−1) modulo p² for p > 3. The two split forms and the inert comparison with the reciprocal base 216 sum, including the −2p/9 term, are distinct from the corresponding Franel result at 32.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-134) · [Priority review](PRIORITY_79.md#at-134)
 
 ### AT-135
 
-[Sun 2020-C · 3.19](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.19](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Gₖ sums at 64.
 
-[Submission record](TRUNCATED_PERIODS.md#at-135) · Proposition 4.4. Original preprint G_n statements, not conflated with journal numbering.
+- [2022-03 · Guo-Shuai Mao](https://www.researchgate.net/publication/359579007_PROOF_OF_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_BINOMIAL_COEFFICIENTS_AND_APERY-LIKE_NUMBERS) · partial proof · Thm. 1.6 (1.17). The reciprocal value is 2(−1)^((p−1)/2)p² modulo p³ for p > 3. Equations (1.15) and (1.16) give other moments, leaving the Catalan weight outside this result. The record is dated March 2022. The full text checked was uploaded on 23 Dec 2023. *Author copy (2023-12-23)* [Journal version, 5 May 2025](https://doi.org/10.1007/s11464-024-0146-x).
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Proposition 4.4. 3.19 asks for both G sums at 64 for every odd prime. Mao covers the 2k−1 denominator modulo p³ for p > 3. Proposition 4.4 also gives the k+1 sum modulo p² and covers p = 3. Sun’s later CMJ 7.4 is a conjectural restatement of the second clause.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-135) · [Priority review](PRIORITY_79.md#at-135)
 
 ### AT-136
 
-[Sun 2020-C · 3.20](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.20](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Gₖ sums at 72.
 
-[Submission record](TRUNCATED_PERIODS.md#at-136) · Theorem 4.5. Original preprint G_n statements, not conflated with journal numbering.
+- [2022-10-31 · Zhi-Hong Sun](https://arxiv.org/abs/2210.17255v4) · related · (2.20)–(2.21), Thms. 2.9–2.10 and 3.8–3.9. Triple-binomial moments at 648 supply inputs for the transformation in Theorem 4.5. They do not directly evaluate the reciprocal G sum. *v4 (2022-11-24)*
+- [2026-12-19 · Huimin Zheng](https://hexagonmath.org/2612.03974v1) · related · v1 abstract, Sun 2020-A 2.4. The pair at 72 and 576 concerns G sums and first moments modulo p². This is a different weight from 1/(2k−1). *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.5. 3.20 requires the reciprocal G sums at 72 and 576 modulo p² for p > 3, split and inert modulo 4. Theorem 4.5 checks p = 7 separately because the input moments exclude it. Sun’s CMJ 7.5 is another conjecture statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-136) · [Priority review](PRIORITY_79.md#at-136)
 
 ### AT-137
 
-[Sun 2020-C · 3.21](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.21](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Gₖ sums at 128.
 
-[Submission record](TRUNCATED_PERIODS.md#at-137) · Theorem 4.5. Original preprint G_n statements, not conflated with journal numbering.
+- [2026-12-19 · Huimin Zheng](https://hexagonmath.org/2612.03974v1) · related · v1 abstract, Sun 2020-A 2.4. The evaluation at 128 modulo p³ concerns the unweighted sum. This is a different weight from 1/(2k−1). *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.5. 3.21 requires G at 128 with 1/(2k−1) modulo p² for all odd primes. Theorem 4.5 includes 3 and accounts for the normalization of R₂ at 5 and 7 modulo 8. Sun’s CMJ 7.6 is another conjecture statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-137) · [Priority review](PRIORITY_79.md#at-137)
 
 ### AT-138
 
-[Sun 2020-C · 3.22](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.22](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Gₖ sums at 48.
 
-[Submission record](TRUNCATED_PERIODS.md#at-138) · Theorem 4.5. Original preprint G_n statements, not conflated with journal numbering.
+- [2022-10-31 · Zhi-Hong Sun](https://arxiv.org/abs/2210.17255v4) · related · (2.20)–(2.21), Thms. 2.9–2.10 and 3.8–3.9. Triple-binomial moments at −144 supply inputs for the transformation in Theorem 4.5. They do not directly evaluate the reciprocal G sum. *v4 (2022-11-24)*
+- [2026-12-19 · Huimin Zheng](https://hexagonmath.org/2612.03974v1) · related · v1 abstract, Sun 2020-A 2.4. The pair at 48 and −192 concerns G sums and first moments modulo p². This is a different weight from 1/(2k−1). *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.5. 3.22 requires G at 48 and −192 with 1/(2k−1) modulo p² for p > 3, both classes modulo 3. Theorem 4.5 treats p = 5 separately because the input moments exclude it. Sun’s CMJ 7.7 is another conjecture statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-138) · [Priority review](PRIORITY_79.md#at-138)
 
 ### AT-139
 
-[Sun 2020-C · 3.23](https://arxiv.org/abs/2007.12042v4) · **Submitted correction or refutation**
+[Sun 2020-C · 3.23](https://arxiv.org/abs/2007.12042v4) · **Public clause correction or refutation**
 
 Reciprocal weights on binomial Gₖ sums at 63.
 
-[Submission record](TRUNCATED_PERIODS.md#at-139) · Corollary 4.6, corrected version. Manuscript reports counterexample and corrected coefficients.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Correction or refutation** · Corollary 4.6, corrected version. Manuscript reports counterexample and corrected coefficients.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-139)
 
 ### AT-140
 
-[Sun 2020-C · 3.24](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.24](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial Qₖ sums at −36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-140) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · related · Theorem 5.4. The central-binomial Q sums at 18 and −36 are unweighted and evaluated modulo p. Neither includes 1/(2k−1). *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · related · Theorem 3.5. Journal version of the unweighted result at the same bases. The reciprocal formulas appear as Conjecture 6.19. *Journal record*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10) and preprint comparison. 3.24 and AIMS 6.19 require Q at −36 and 18 with 1/(2k−1) modulo p², p > 3. Both classes modulo 3 and the sign-dependent corrections at 18 are essential. The unweighted statements at these bases are different problems.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-140) · [Priority review](PRIORITY_79.md#at-140)
 
 ### AT-141
 
-[Sun 2020-C · 3.25](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.25](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial A′ₖ sums at 4.
 
-[Submission record](TRUNCATED_PERIODS.md#at-141) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.18. Split unweighted sextic evaluation at (−32)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7) and preprint comparison. 3.25 and AIMS 6.20 require A′ at 4 with 1/(2k−1) modulo p² for primes other than 2, 3 and 11. The split case is 2p−2y² for 4p = x²+11y². The inert comparison uses the sum at 64 with k+1 and a 3p correction.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-141) · [Priority review](PRIORITY_79.md#at-141)
 
 ### AT-142
 
-[Sun 2020-C · 3.26](https://arxiv.org/abs/2007.12042v4) · **Submitted proof claim**
+[Sun 2020-C · 3.26](https://arxiv.org/abs/2007.12042v4) · **Public full-proof claim**
 
 Reciprocal weights on binomial A′ₖ sums at 36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-142) · Theorem 4.1, table (4.7) and preprint comparison. Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.19. Split unweighted sextic evaluation at (−96)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7) and preprint comparison. 3.26 and AIMS 6.21 concern A′ at 36 with 1/(2k−1) for primes other than 2, 3 and 19. Both ask for p² at split primes. AIMS raises the inert precision from p to p², retaining the companion at (−96)³ and specifying the −1397p/864 correction.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-142) · [Priority review](PRIORITY_79.md#at-142)
 
 ### AT-143
 
@@ -1638,11 +1920,13 @@ Twisted central binomial cube moments at −512.
 
 Quartic binomial sum at 648 with k², k³ and 7k+1, modulo p³, p² and p⁴ as applicable. Theorem 9.7 covers the polynomial clauses. Corollary 9.8 uses the companion comparison for the affine clause. The original exceptions are p = 7 in the inert moments and p = 149 for the displayed affine coefficient.
 
-- [2022-11-24 · Zhi-Hong Sun](https://arxiv.org/abs/2210.17255v4) · partial proof · Theorem 3.9. The two polynomial moments modulo p², including the inert formulas and a lower precision in the split case. *v4 checked, v1 posted 2022-10-31*
-- [2024-09-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.7. Unweighted split sum at 648 modulo p³, an input for the weighted evaluation. *v4 checked, v1 posted 2024-08-19*
-- [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834v1) · related · Theorems 5.3 and 2.2. Split-prime linear and reciprocal evaluations at 648, with a moment reduction. The exact higher-moment coefficients and inert cases require their own comparison.
-- [2026-12-09 · Santiago Pineda Montoya](https://hexagonmath.org/2612.00906v1) · full proof claim · §9.9, Theorem 9.7 and Corollary 9.8. Both polynomial clauses and the affine clause of Conjecture 2.6, using 2612.00907 for the last evaluation.
-- [2026-12-09 · Santiago Pineda Montoya](https://hexagonmath.org/2612.00907v1) · partial proof · Theorem G, Theorem 11.2 and Corollary 11.3. Affine weight 7k+1 with the Euler correction, including its extension to arbitrary multipliers.
+- [2022-10-31 · Zhi-Hong Sun](https://arxiv.org/abs/2210.17255v4) · partial proof · Theorem 3.9. Both moments modulo p². This is the requested inert precision and one digit short at split primes. *v4 (2022-11-24)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.7. Unweighted split evaluation at 648 modulo p³. The weighted formulas need separate arguments. *v4 (2024-09-19)*
+- [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834v1) · related · Theorems 5.3 and 2.2. Split linear and reciprocal evaluations and a reduction for the moments. The p⁴ affine clause is a separate requirement. *v1, indexed record and cited comparison*
+- [2026-12-09 · Santiago Pineda Montoya](https://hexagonmath.org/2612.00906v1) · full proof claim · §9.9, Theorem 9.7 and Corollary 9.8. Both polynomial clauses and the affine clause of Conjecture 2.6, using 2612.00907 for the last evaluation. *v1*
+- [2026-12-09 · Santiago Pineda Montoya](https://hexagonmath.org/2612.00907v1) · partial proof · Theorem G, Theorem 11.2 and Corollary 11.3. Affine weight 7k+1 with the Euler correction, including its extension to arbitrary multipliers. *v1*
+
+[Priority review](PRIORITY_79.md#at-148) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-149
 
@@ -1710,11 +1994,13 @@ Sextic binomial sum at 54000, weights k² and k³ modulo p³ at split primes and
 
 ### AT-156
 
-[Sun 2021 · 2.14](https://arxiv.org/abs/2111.04538v2) · **Submitted dependent claim**
+[Sun 2021 · 2.14](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
 
 Cubic binomial moments at 1458.
 
-[Submission record](TRUNCATED_PERIODS.md#at-156) · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-156)
 
 ### AT-157
 
@@ -1745,11 +2031,13 @@ Quartic binomial sum at 28⁴, weights k² and k³ modulo p³ at split primes an
 
 ### AT-160
 
-[Sun 2021 · 2.18](https://arxiv.org/abs/2111.04538v2) · **Submitted dependent claim**
+[Sun 2021 · 2.18](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
 
 Cubic binomial moments at 8.
 
-[Submission record](TRUNCATED_PERIODS.md#at-160) · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-160)
 
 ### AT-161
 
@@ -1766,10 +2054,14 @@ Sextic binomial sum at 20³, weights k² and k³ modulo p³ at split primes and 
 
 [Sun 2021 · 2.20](https://arxiv.org/abs/2111.04538v2) · **Public full-proof claim**
 
-Central binomial cube moments at 1.
+Central binomial cube moments at 1. The preprint expressly disclaims novelty for the inert row at base 1. Combine the vanishing of the zeroth moment with the 21k+8 sum to get 21 S₁ ≡ 8p modulo p². Sun’s identities recover the higher moments, with p = 5 checked separately in §7. The split cases were already given by Sun. No single earlier full announcement is assigned.
 
-- [2026-11 · Z.-H. Sun](https://arxiv.org/abs/2611.16834v1) · partial proof · Theorem 3.1. Earlier split-prime p^3 evaluation.
-- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00907v1) · full proof claim · Sun 2021 Conjectures 2.20 and 2.21. Claims original scope with new inert evaluations; credits earlier split work.
+- [2010-01-25 · Zhi-Wei Sun](https://arxiv.org/abs/1001.4453v20) · related · Theorem 1.3. At height one the 21k+8 sum gives 8p modulo p². Together with the inert zeroth moment this determines the first moment. *v20 (2011-11-03)*
+- [2010-12-17 · Zhi-Hong Sun](https://arxiv.org/abs/1012.3898v2) · related · Theorem 3.2. At bases 1 and 4096 the unweighted half sums vanish modulo p² for inert p. The omitted central-binomial cubes have valuation at least three. *v2 (2012-08-03)*
+- [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834v1) · partial proof · Theorems 3.1 and 2.2, credited in 2612.00907v1, §1.3 and Corollary D. Split moments modulo p³ at both bases. The finite-difference identities also reduce the inert moments to unweighted and linear sums. *v1, indexed record and cited comparison*
+- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00907v1) · full proof claim · §1.3, Theorem B, Corollary D and §7. Unified proof, with the inert row explicitly credited to earlier inputs. The case p = 5 is checked in §7. *v1*
+
+[Priority review](PRIORITY_79.md#at-162) · The full preprint combines earlier inputs and a small-prime check. No claim to priority for the entire result.
 
 ### AT-163
 
@@ -1777,8 +2069,11 @@ Central binomial cube moments at 1.
 
 Half-length central binomial cube moments at 4096.
 
-- [2026-11 · Z.-H. Sun](https://arxiv.org/abs/2611.16834v1) · partial proof · Theorem 3.1. Earlier split-prime p^3 evaluation.
-- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00907v1) · full proof claim · Sun 2021 Conjectures 2.20 and 2.21. Claims original scope with new inert evaluations; credits earlier split work.
+- [2010-12-17 · Zhi-Hong Sun](https://arxiv.org/abs/1012.3898v2) · related · Theorem 3.2. At bases 1 and 4096 the unweighted half sums vanish modulo p² for inert p. The omitted central-binomial cubes have valuation at least three. *v2 (2012-08-03)*
+- [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834v1) · partial proof · Theorems 3.1 and 2.2, credited in 2612.00907v1, §1.3 and Corollary D. Split moments modulo p³ at both bases. The finite-difference identities also reduce the inert moments to unweighted and linear sums. *v1, indexed record and cited comparison*
+- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00907v1) · full proof claim · §1.3, Theorem B, Corollary D and §7. Inert moments at 4096 together with the earlier split evaluation, including a separate check at 5. *v1*
+
+[Priority review](PRIORITY_79.md#at-163) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-164
 
@@ -1795,8 +2090,12 @@ Quartic moments at 81.
 
 Quartic moments at −3969.
 
-- [2013 · B. Chisholm, A. Deines, L. Long, G. Nebe, H. Swisher](https://doi.org/10.3390/math1010009) · partial proof · 2013 hypergeometric supercongruences. Inert mod p^2 antecedent credited; not full height-one scope. *Mathematics 1(1)*
-- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00906v1) · full proof claim · Sun 2021 Conjectures 2.23 and 2.24. Claims original height-one scope and stronger inert affine precision.
+- [2013-03-13 · S. Chisholm, A. Deines, L. Long, G. Nebe, H. Swisher](https://doi.org/10.3390/math1010009) · partial proof · Theorem 1. Inert affine congruence modulo p². The higher moments and the extra affine digit have separate requirements. *Journal record*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.8. Unweighted split evaluation at −3969 modulo p³. The weighted formulas need separate arguments. *v4 (2024-09-19)*
+- [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834v1) · partial proof · Theorems 2.2 and 5.6, as applied in 2612.00906v1, §9.3. Split formulas with the finite-difference reduction. Credit for this branch precedes the inert evaluation. *v1, indexed record and cited comparison*
+- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00906v1) · full proof claim · Theorem E and §9.3. Both inert moments at −3969 and stronger affine precision, together with previous split evaluations. *v1*
+
+[Priority review](PRIORITY_79.md#at-165) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-166
 
@@ -1804,16 +2103,23 @@ Quartic moments at −3969.
 
 Twisted sextic moments at (−15)³.
 
-- [2013 · B. Chisholm, A. Deines, L. Long, G. Nebe, H. Swisher](https://doi.org/10.3390/math1010009) · partial proof · 2013 hypergeometric supercongruences. Inert mod p^2 antecedent credited; not full height-one scope. *Mathematics 1(1)*
-- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00906v1) · full proof claim · Sun 2021 Conjectures 2.23 and 2.24. Claims original height-one scope and stronger inert affine precision.
+- [2010-12-20 · Zhi-Hong Sun](https://arxiv.org/abs/1012.4234v4) · related · Theorem 4.8. The unweighted sextic sum at (−15)³ vanishes at inert primes modulo p². This input by itself does not evaluate the weighted moments. *v4 (2012-10-25)*
+- [2013-03-13 · S. Chisholm, A. Deines, L. Long, G. Nebe, H. Swisher](https://doi.org/10.3390/math1010009) · partial proof · Theorem 1. Inert affine congruence modulo p². The higher moments and the extra affine digit have separate requirements. *Journal record*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.16. Unweighted split evaluation at (−15)³ modulo p³. The weighted formulas need separate arguments. *v4 (2024-09-19)*
+- [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834v1) · partial proof · Theorems 2.2 and 4.10, as applied in 2612.00906v1, §9.3. Split formulas with the finite-difference reduction. Credit for this branch precedes the inert evaluation. *v1, indexed record and cited comparison*
+- [2026-12-09 · S. Pineda Montoya](https://hexagonmath.org/2612.00906v1) · full proof claim · Theorem E and §9.3. Both inert moments at (−15)³ and stronger affine precision, together with previous split evaluations. *v1*
+
+[Priority review](PRIORITY_79.md#at-166) · Earliest located record of the work. Consult the version and scope before assigning clause priority.
 
 ### AT-167
 
-[Sun 2021 · 2.25](https://arxiv.org/abs/2111.04538v2) · **Submitted dependent claim**
+[Sun 2021 · 2.25](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
 
 Cubic binomial moments at 64.
 
-[Submission record](TRUNCATED_PERIODS.md#at-167) · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-167)
 
 ### AT-168
 
@@ -1869,11 +2175,13 @@ Quartic binomial sum at 48², weights k² and k³ modulo p³ at split primes and
 
 ### AT-174
 
-[Sun 2021 · 2.32](https://arxiv.org/abs/2111.04538v2) · **Submitted dependent claim**
+[Sun 2021 · 2.32](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
 
 Cubic binomial moments at −27.
 
-[Submission record](TRUNCATED_PERIODS.md#at-174) · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-174)
 
 ### AT-175
 
@@ -1894,11 +2202,13 @@ Quartic binomial sum at 12⁴, weights k² and k³ modulo p³ at split primes an
 
 ### AT-177
 
-[Sun 2021 · 2.35](https://arxiv.org/abs/2111.04538v2) · **Submitted dependent claim**
+[Sun 2021 · 2.35](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
 
 Cubic binomial moments at −8640.
 
-[Submission record](TRUNCATED_PERIODS.md#at-177) · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-177)
 
 ### AT-178
 
@@ -1910,27 +2220,43 @@ Apéry A sum at 1, weights n² and n³ modulo p³ at split primes and p² at ine
 
 ### AT-179
 
-[Sun 2021 · 3.2](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.2](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Alternating Apéry moments.
 
-[Submission record](TRUNCATED_PERIODS.md#at-179) · Theorem 14.2. The moment concordance identifies this entry; check entire original scope.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.2. The moment concordance identifies this entry; check entire original scope.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-179)
 
 ### AT-180
 
-[Sun 2021 · 3.3](https://arxiv.org/abs/2111.04538v2) · **Submitted proof claim**
+[Sun 2021 · 3.3](https://arxiv.org/abs/2111.04538v2) · **Public full-proof claim**
 
 Domb sum at −2, weights n² and n³ modulo p³ at split primes and p² at inert primes. Both weights include a correction depending on (−1/p). Compare R₃ in the inert class. Domb results at 4 and 16 have different bases.
 
-[Submission record](TRUNCATED_PERIODS.md#at-180) · §7.5, pp. 51–52. Domb at −2, both moments on both prime classes, including 5.
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · related · Theorem 3.7. Includes the unweighted Domb sum at −2 modulo p. *v8 (2015-02-17)*
+- [2020-08-06 · Ji-Cai Liu](https://arxiv.org/abs/2008.02647v2) · related · Theorem 1.2. Same denominator −2, affine weight 3k + 2 modulo p⁴. *v2 (2020-08-15)*
+- [2021-12-01 · Guo-Shuai Mao, Yan Liu](https://arxiv.org/abs/2112.00511v3) · related · Theorem 1.3. Quadratic Domb moments use the positive denominators 4 and 16. *v3 (2021-12-10)*
+- [2021-12-23 · Guo-Shuai Mao, Michael J. Schlosser](https://arxiv.org/abs/2112.12732) · related · Theorem 1.1. Cubic Domb moments also use 4 and 16. These results concern the neighboring conjectures 3.5 and 3.6. *v1 (2021-12-23)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §7.5, pp. 51–52. Section 7.5 treats both quadratic and cubic Domb moments at −2 for p > 3, modulo p³ at split primes and p² at inert primes including 5. The earlier results below change the moment or the denominator. No earlier exact match was located.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-180) · [Priority review](PRIORITY_79.md#at-180)
 
 ### AT-181
 
-[Sun 2021 · 3.4](https://arxiv.org/abs/2111.04538v2) · **Submitted proof claim**
+[Sun 2021 · 3.4](https://arxiv.org/abs/2111.04538v2) · **Public full-proof claim**
 
 Domb sum at −32, weights n² and n³ modulo p³ at split primes and p² at inert primes. The coefficients of x², p and p²/x² differ from the −2 evaluation. The signed inert corrections require a separate calculation.
 
-[Submission record](TRUNCATED_PERIODS.md#at-181) · §7.5, pp. 51–52. Domb at −32, both moments on both prime classes, including 5.
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · related · Theorem 3.7. Includes the unweighted Domb sum at −32 modulo p. *v8 (2015-02-17)*
+- [2020-08-06 · Ji-Cai Liu](https://arxiv.org/abs/2008.02647v2) · related · Theorem 1.1. Same denominator −32, affine weight 3k + 1 modulo p⁴. *v2 (2020-08-15)*
+- [2021-12-01 · Guo-Shuai Mao, Yan Liu](https://arxiv.org/abs/2112.00511v3) · related · Theorem 1.3. Quadratic Domb moments use the positive denominators 4 and 16. *v3 (2021-12-10)*
+- [2021-12-23 · Guo-Shuai Mao, Michael J. Schlosser](https://arxiv.org/abs/2112.12732) · related · Theorem 1.1. Cubic Domb moments also use 4 and 16. These results concern the neighboring conjectures 3.5 and 3.6. *v1 (2021-12-23)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §7.5, pp. 51–52. Section 7.5 treats both quadratic and cubic Domb moments at −32 for p > 3, modulo p³ at split primes and p² at inert primes including 5. The earlier results below change the moment or the denominator. No earlier exact match was located.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-181) · [Priority review](PRIORITY_79.md#at-181)
 
 ### AT-182
 
@@ -1960,67 +2286,85 @@ Domb sum at 8, weights n² and n³ modulo p³ at split primes and p² at inert p
 
 ### AT-185
 
-[Sun 2021 · 3.8](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.8](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Domb moments at 1.
 
-[Submission record](TRUNCATED_PERIODS.md#at-185) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-185)
 
 ### AT-186
 
-[Sun 2021 · 3.9](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.9](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Domb moments at 64.
 
-[Submission record](TRUNCATED_PERIODS.md#at-186) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-186)
 
 ### AT-187
 
-[Sun 2021 · 3.10](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.10](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Domb moments at −8.
 
-[Submission record](TRUNCATED_PERIODS.md#at-187) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-187)
 
 ### AT-188
 
-[Sun 2021 · 3.11](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.11](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Almkvist–Zudilin bₙ moments at 1.
 
-[Submission record](TRUNCATED_PERIODS.md#at-188) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-188)
 
 ### AT-189
 
-[Sun 2021 · 3.12](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.12](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Almkvist–Zudilin bₙ moments at 81.
 
-[Submission record](TRUNCATED_PERIODS.md#at-189) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-189)
 
 ### AT-190
 
-[Sun 2021 · 3.13](https://arxiv.org/abs/2111.04538v2) · **Submitted proof claim**
+[Sun 2021 · 3.13](https://arxiv.org/abs/2111.04538v2) · **Public full-proof claim**
 
 Almkvist–Zudilin b sum at −9, weights n² and n³ modulo p³ at split primes and p² at inert primes. The split quadratic term begins −p/2+p²/(8x²). The two inert R₃ evaluations have different prime restrictions, with 5 excluded for the cubic weight.
 
-[Submission record](TRUNCATED_PERIODS.md#at-190) · §7.6, (D12), pp. 52–54. Almkvist–Zudilin at −9, both moments. Four remaining cases are tabulated.
+- [2020-08-15 · Ji-Cai Liu](https://arxiv.org/abs/2008.06675) · related · Theorem 1.3. At the same denominator −9 the weight is 2k + 1 modulo p³. This does not evaluate either higher moment. *v1 (2020-08-15)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §7.6, (D12), pp. 52–54. Section 7.6 (D12) treats the quadratic and cubic Almkvist–Zudilin moments at −9, modulo p³ at split primes and p² at inert primes. The source excludes p = 5 only for the cubic moment. No earlier exact match was located.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-190) · [Priority review](PRIORITY_79.md#at-190)
 
 ### AT-191
 
-[Sun 2021 · 3.14](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.14](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Almkvist–Zudilin bₙ moments at −3.
 
-[Submission record](TRUNCATED_PERIODS.md#at-191) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-191)
 
 ### AT-192
 
-[Sun 2021 · 3.15](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.15](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Almkvist–Zudilin bₙ moments at −27.
 
-[Submission record](TRUNCATED_PERIODS.md#at-192) · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.7. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-192)
 
 ### AT-193
 
@@ -2032,151 +2376,187 @@ Almkvist–Zudilin b sum at 9, weights n² and n³ modulo p³ at split primes an
 
 ### AT-194
 
-[Sun 2021 · 3.17](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.17](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Tₙ moments at 1.
 
-[Submission record](TRUNCATED_PERIODS.md#at-194) · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-194)
 
 ### AT-195
 
-[Sun 2021 · 3.18](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.18](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Tₙ moments at 16.
 
-[Submission record](TRUNCATED_PERIODS.md#at-195) · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-195)
 
 ### AT-196
 
-[Sun 2021 · 3.19](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.19](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Tₙ moments at 4.
 
-[Submission record](TRUNCATED_PERIODS.md#at-196) · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-196)
 
 ### AT-197
 
-[Sun 2021 · 3.20](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.20](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Tₙ moments at −4.
 
-[Submission record](TRUNCATED_PERIODS.md#at-197) · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 14.8. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-197)
 
 ### AT-198
 
-[Sun 2021 · 3.21](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.21](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Vₙ moments at 8.
 
-[Submission record](TRUNCATED_PERIODS.md#at-198) · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-198)
 
 ### AT-199
 
-[Sun 2021 · 3.22](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.22](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Vₙ moments at −16.
 
-[Submission record](TRUNCATED_PERIODS.md#at-199) · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-199)
 
 ### AT-200
 
-[Sun 2021 · 3.23](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.23](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 Vₙ moments at 32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-200) · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-200)
 
 ### AT-201
 
-[Sun 2021 · 3.24](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.24](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽³⁾ moments at 3.
 
-[Submission record](TRUNCATED_PERIODS.md#at-201) · Proposition 15.11 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Proposition 15.11 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-201)
 
 ### AT-202
 
-[Sun 2021 · 3.25](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.25](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽³⁾ moments at 243.
 
-[Submission record](TRUNCATED_PERIODS.md#at-202) · Proposition 15.11 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Proposition 15.11 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-202)
 
 ### AT-203
 
-[Sun 2021 · 3.26](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.26](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽³⁾ moments at −27.
 
-[Submission record](TRUNCATED_PERIODS.md#at-203) · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-203)
 
 ### AT-204
 
-[Sun 2021 · 3.27](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.27](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at 1.
 
-[Submission record](TRUNCATED_PERIODS.md#at-204) · Theorem 15.13. Includes affine part; full original scope to be matched.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 15.13. Includes affine part; full original scope to be matched.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-204)
 
 ### AT-205
 
-[Sun 2021 · 3.28](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.28](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at 4096.
 
-[Submission record](TRUNCATED_PERIODS.md#at-205) · Theorem 15.13. Includes affine part; full original scope to be matched.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 15.13. Includes affine part; full original scope to be matched.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-205)
 
 ### AT-206
 
-[Sun 2021 · 3.29](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.29](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at 16.
 
-[Submission record](TRUNCATED_PERIODS.md#at-206) · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-206)
 
 ### AT-207
 
-[Sun 2021 · 3.30](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.30](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at 256.
 
-[Submission record](TRUNCATED_PERIODS.md#at-207) · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-207)
 
 ### AT-208
 
-[Sun 2021 · 3.31](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.31](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at −8.
 
-[Submission record](TRUNCATED_PERIODS.md#at-208) · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-208)
 
 ### AT-209
 
-[Sun 2021 · 3.32](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.32](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at −512.
 
-[Submission record](TRUNCATED_PERIODS.md#at-209) · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Proposition 15.12 and Theorems 15.13, 17.1. Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-209)
 
 ### AT-210
 
-[Sun 2021 · 3.33](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.33](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁴⁾ moments at −64.
 
-[Submission record](TRUNCATED_PERIODS.md#at-210) · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-210)
 
 ### AT-211
 
-[Sun 2021 · 3.34](https://arxiv.org/abs/2111.04538v2) · **Submitted scope comparison**
+[Sun 2021 · 3.34](https://arxiv.org/abs/2111.04538v2) · **Scope comparison with the preprint**
 
 V⁽⁶⁾ moments at −432.
 
-[Submission record](TRUNCATED_PERIODS.md#at-211) · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · Theorem 16.4. Second and third moments explicitly mapped; all-clause audit not asserted.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-211)
 
 ### AT-212
 
-[Sun 2022 / AIMS · 3.1](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 3.1](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Q_n at −8 and −9 with weights n+3 and n−2 modulo p³, p>3. Check both weighted evaluations to third order. Neither ordinary Q_n values nor a first-order congruence supplies these sums.
 
@@ -2184,36 +2564,51 @@ Compare [AT-079](PRIORITY.md#at-079).
 
 - [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · related · Theorem 3.1. The two unweighted evaluations modulo p² at −8 and −9. The affine weights and p³ precision are additional. *Journal release date*
 
-[Submission record](TRUNCATED_PERIODS.md#at-212) · Theorem 8.2, p. 66. Set r=1 to recover both Q sums, equivalent to AT-079.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 8.2, p. 66. Set r=1 to recover both Q sums, equivalent to AT-079.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-212)
 
 ### AT-213
 
-[Sun 2022 / AIMS · 3.2](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 3.2](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
-Q_n at −6 and −12 modulo p², p>3. The split case is identified explicitly by Beukers. The inert −2 ratio and binomial denominator modulo p² still need a match.
+Q_n at −6 and −12 modulo p², p>3.
 
 Compare [AT-080](PRIORITY.md#at-080).
 
-- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · partial proof · Theorem 3.3. Both bases and both classes modulo 3 at the lower precision p. *Journal release date*
-- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301) · partial proof · Corollary 1.10, concluding sentence of proof, and §8.10. Proves part (i) for both −6 and −12 modulo p² by the twisted Zagier F series. The formula for p ≡ 2 mod 3 in part (ii) is separate. *v1 date, v3 text checked, exact version introducing this corollary unverified*
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 5.2. Both Q sums at −6 and −12 equal 2x at split primes and zero at inert primes modulo p for p > 3. *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · partial proof · Theorem 3.3. Journal version of the lower-precision result at both bases. The full target is Conjecture 3.2. *Journal record*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · partial proof · Corollary 1.10. Both unweighted Q sums modulo p² for primes p ≡ 1 modulo 3. The inert branch is outside this result. *v3 (2025-06-16)*
 
-[Submission record](TRUNCATED_PERIODS.md#at-213) · §8.1, (X1), pp. 57–59. Split contribution credited to Beukers. The inert pair completes the two displayed sums, equivalent to AT-080.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §8.1, (X1), pp. 57–59. One target with AT-213. Beukers already treats the split pair at the requested precision. Section 8.1 (X1) supplies the inert pair with ratio −2 modulo p².
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-213) · [Priority review](PRIORITY_79.md#at-080)
 
 ### AT-214
 
-[Sun 2022 / AIMS · 3.3](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 3.3](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Central binomial Qₙ at 18 and −36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-214) · §§8 and 10, Theorems 8.10 and 10.1. Split and inert third digits; manuscript distinguishes 2020-B versions.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 5.4. Both central-binomial Q sums at 18 and −36 are evaluated modulo p for p > 5. The values are 4x² at split primes and zero at inert primes. *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · partial proof · Theorem 3.5. The same two lower-precision evaluations for p > 5. The journal target is Conjecture 3.3. *Journal record*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · §§8 and 10, Theorems 8.10 and 10.1. One target with AT-214. Sections 8 and 10, especially Theorems 8.10 and 10.1, address the split values and the inert ratio −2 modulo p³ for p > 3, including 5.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-214) · [Priority review](PRIORITY_79.md#at-081)
 
 ### AT-215
 
-[Sun 2022 / AIMS · 3.4](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 3.4](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Qₙ and aₙ comparisons and third digit at 9.
 
-[Submission record](TRUNCATED_PERIODS.md#at-215) · (X8) and Theorems 9.1, 9.2 and 9.5. Split and inert third digits; manuscript distinguishes 2020-B versions.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · partial proof · Theorem 5.5. The two central-binomial Q sums at −27 and −81 and the a sums at −45 and 9 reduce to 4x² modulo p for p ≡ 1, 19 modulo 30. In these classes the character (p/3) equals 1. *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · partial proof · Theorem 3.6. Reprises the reduction modulo p on two of the eight residue classes in the journal conjecture. *Journal record*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · (X8) and Theorems 9.1, 9.2 and 9.5. The four-way comparison (X8) is modulo p² for p > 5. Theorems 9.1, 9.2 and 9.5 address the signed a sum at 9 modulo p³ in all stated classes. Only that last sum carries the third-digit claim in AIMS Conjecture 3.4.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-215) · [Priority review](PRIORITY_79.md#at-215)
 
 ### AT-216
 
@@ -2395,13 +2790,15 @@ Compare [AT-101](PRIORITY.md#at-101).
 
 ### AT-235
 
-[Sun 2022 / AIMS · 5.14](https://doi.org/10.3934/math.2022153) · **Conditional deduction in this audit**
+[Sun 2022 / AIMS · 5.14](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
 
 Cubic at 1458, denominators k+1, (k+1)² and 2k−1, split p³, p², p³, inert p². The third sum has its own character term (−1)^((p−1)/2). Compare both classes modulo 3 and the R3 normalization.
 
 Compare [AT-102](PRIORITY.md#at-102).
 
-[Submission record](TRUNCATED_PERIODS.md#at-235) · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from submitted moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-235)
 
 ### AT-236
 
@@ -2433,13 +2830,15 @@ Compare [AT-105](PRIORITY.md#at-105).
 
 ### AT-239
 
-[Sun 2022 / AIMS · 5.18](https://doi.org/10.3934/math.2022153) · **Conditional deduction in this audit**
+[Sun 2022 / AIMS · 5.18](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
 
 Cubic at 8, denominators k+1, (k+1)² and 2k−1, split p³, p², p³, inert p². For p ≡ 5,7 mod 8 check the two normalizations of R2 before comparing the three reciprocal sums. The p=3 endpoint also requires care.
 
 Compare [AT-106](PRIORITY.md#at-106).
 
-[Submission record](TRUNCATED_PERIODS.md#at-239) · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from submitted moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-239)
 
 ### AT-240
 
@@ -2533,7 +2932,9 @@ Compare [AT-115](PRIORITY.md#at-115).
 
 - [2026-11-12 · Zhi-Hong Sun](https://arxiv.org/abs/2611.16834) · partial proof · Theorem 5.1. Split 1/(k+1) evaluation modulo p³ for quartic at −1024. At unit bases with p>3, the omitted k=p−1 term is −p² modulo p³ before any twist. *November 2026 text, v1 date*
 
-[Submission record](TRUNCATED_PERIODS.md#at-248) · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ −3C/32−3(−1/p)p/8 modulo p². Catalogue comparison only.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ −3C/32−3(−1/p)p/8 modulo p². Catalogue comparison only.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-248)
 
 ### AT-249
 
@@ -2545,13 +2946,15 @@ Compare [AT-116](PRIORITY.md#at-116).
 
 ### AT-250
 
-[Sun 2022 / AIMS · 5.29](https://doi.org/10.3934/math.2022153) · **Submitted scope comparison**
+[Sun 2022 / AIMS · 5.29](https://doi.org/10.3934/math.2022153) · **Scope comparison with the preprint**
 
 Cubic at 216, denominators k+1, (k+1)² and 2k−1, split p³, p², p³, inert p², plus a table modulo p. The R24 table is an additional requirement modulo p. For (−6/p)=−1 compare both affine relations to the first reciprocal sum.
 
 Compare [AT-296](PRIORITY.md#at-296).
 
-[Submission record](TRUNCATED_PERIODS.md#at-250) · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ 2C/9−(p/3)p/6 modulo p². Catalogue comparison only.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ 2C/9−(p/3)p/6 modulo p². Catalogue comparison only.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-250)
 
 ### AT-251
 
@@ -2637,23 +3040,27 @@ Inference across publications. No single first solver assigned.
 
 ### AT-259
 
-[Sun 2022 / AIMS · 5.38](https://doi.org/10.3934/math.2022153) · **Conditional deduction in this audit**
+[Sun 2022 / AIMS · 5.38](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
 
 Cubic at −8640, split weights 1, 1/(k+1), 1/(k+1)², 1/(2k−1) at p³, p³, p², p³ and inert product modulo p³. The two split representations, the square denominator, the 2k−1 pole and the inert product for (−3/p)=−1 must be checked separately.
 
 - [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.7. Earlier unweighted congruence modulo p for p>5. The journal conjecture asks for higher precision and additional weights. *online date printed on p. 1572*
 
-[Submission record](TRUNCATED_PERIODS.md#at-259) · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from submitted moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-259)
 
 ### AT-260
 
-[Sun 2022 / AIMS · 5.39](https://doi.org/10.3934/math.2022153) · **Conditional deduction in this audit**
+[Sun 2022 / AIMS · 5.39](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
 
 Cubic at (−12)³, split weights 1, 1/(k+1), 1/(k+1)², 1/(2k−1) at p³, p³, p², p³ and inert product modulo p³. The two split representations, the square denominator, the 2k−1 pole and the inert product for (−51/p)=−1 must be checked separately.
 
 - [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.8. Earlier unweighted congruence modulo p for p>5. The journal conjecture asks for higher precision and additional weights. *online date printed on p. 1572*
 
-[Submission record](TRUNCATED_PERIODS.md#at-260) · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from submitted moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-260)
 
 ### AT-261
 
@@ -2765,179 +3172,281 @@ Compare [AT-308](PRIORITY.md#at-308).
 
 ### AT-273
 
-[Sun 2022 / AIMS · 6.1](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.1](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at 16.
 
-[Submission record](TRUNCATED_PERIODS.md#at-273) · Theorem 4.9, p. 35. Theorem 4.9 covers the original journal row at 16, both weights.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 16 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2022-03 · Guo-Shuai Mao](https://www.researchgate.net/publication/359579007_PROOF_OF_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_BINOMIAL_COEFFICIENTS_AND_APERY-LIKE_NUMBERS) · partial proof · Thm. 1.4 (1.5), Remark 1.5. Both classes modulo 4 for p > 3 with 1/(2k−1). Equation (1.7) is unweighted, so it does not supply the k+1 clause. The record is dated March 2022. The full text checked was uploaded on 23 Dec 2023. *Author copy (2023-12-23)* [Journal version, 5 May 2025](https://doi.org/10.1007/s11464-024-0146-x).
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.9, p. 35. 3.1 and AIMS 6.1 ask for two S sums at 16 modulo p². Mao covers the 2k−1 denominator for p > 3. Theorem 4.9 also gives the k+1 denominator and includes p = 3. The base perturbation is an extra result.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-273) · [Priority review](PRIORITY_79.md#at-117)
 
 ### AT-274
 
-[Sun 2022 / AIMS · 6.2](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.2](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at 32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-274) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 32 and 800 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.9. 3.2 and AIMS 6.2 require 1/(2k−1) with S at 32, 800 and −768 modulo p² for p > 3, excluding p = 5 at 800. Both split and inert classes modulo 8 matter. The factor 5−4(−1)^((p−1)/2) moves into R₂ in AIMS.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-274) · [Priority review](PRIORITY_79.md#at-118)
 
 ### AT-275
 
-[Sun 2022 / AIMS · 6.3](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.3](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at 7.
 
-[Submission record](TRUNCATED_PERIODS.md#at-275) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 7 and 25 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.9. 3.3 and AIMS 6.3 concern S at 7 and 25 with 1/(2k−1) modulo p². Check both sets of classes modulo 7, omitting 7 throughout and 5 at 25. AIMS includes p = 3 at 25, where the earlier inert statement required p > 7.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-275) · [Priority review](PRIORITY_79.md#at-119)
 
 ### AT-276
 
-[Sun 2022 / AIMS · 6.4](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.4](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Sₖ sums at −32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-276) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for S at 64 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.9. 3.4 and AIMS 6.4 involve the signed reciprocal S sums at −32 and 64 modulo p² for p > 3. The two split quadratic forms and the two inert pairs modulo 24 are required. The inert comparison uses a k+1 denominator at 216.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-276) · [Priority review](PRIORITY_79.md#at-120)
 
 ### AT-277
 
-[Sun 2022 / AIMS · 6.5](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.5](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
-Reciprocal weights on binomial Wₖ sums at −12.
+Reciprocal weights on binomial Wₖ sums at −12
 
-[Submission record](TRUNCATED_PERIODS.md#at-277) · Theorem 4.9, p. 35. Theorem 4.9 covers the original journal row at −12 for p>3.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.1 (10 May 2020). At −12 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2022-03 · Guo-Shuai Mao](https://www.researchgate.net/publication/359579007_PROOF_OF_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_BINOMIAL_COEFFICIENTS_AND_APERY-LIKE_NUMBERS) · full proof claim · Thm. 1.2 (1.3), Remark 1.3. The W sum at −12 with 1/(2k−1) equals 0 for p ≡ 1 modulo 3 and −2(2p+1) times binom(⌊2p/3⌋,⌊p/3⌋)² otherwise, modulo p² for p > 3. The record is dated March 2022. The full text checked was uploaded on 23 Dec 2023. *Author copy (2023-12-23)* [Journal version, 5 May 2025](https://doi.org/10.1007/s11464-024-0146-x).
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.9, p. 35. 3.5 and AIMS 6.5 coincide. Mao gives both residue classes for all p > 3. Theorem 4.9 explicitly credits this earlier solution and gives another derivation. The journal article appeared online on 5 May 2025 (DOI 10.1007/s11464-024-0146-x).
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-277) · [Priority review](PRIORITY_79.md#at-121)
 
 ### AT-278
 
-[Sun 2022 / AIMS · 6.6](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.6](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at 54.
 
-[Submission record](TRUNCATED_PERIODS.md#at-278) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [1986 · S. Chowla, B. Dwork, R. J. Evans](https://doi.org/10.1016/0022-314X(86)90102-2) · related · J. Number Theory 24, 188–196. The central binomial evaluation used in §4.5 for the split reference period at 64. It does not contain the reciprocal weight. *Journal record*
+- [2014-03-20 · Ling Long, Ravi Ramakrishna](https://arxiv.org/abs/1403.5232v2) · related · Theorems 3 and 29 as normalized by Beukers, Theorem 1.18. The split central-binomial cube at 64 is the reference value in (N6.9). The transfer to the stated summand is separate. *v2 (2014-09-03)*
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.3 (10 May 2020). At 54 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Theorem 1.18. Credits Long and Ramakrishna for the reference value at 64. This is a normalization of the same result. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). 3.6 and AIMS 6.6 use W at 54, the character (p/3) and 1/(2k−1) modulo p² for p > 3. Both the x²+4y² case and the inert term 2R₁/3−4p/9 are required. Mao’s base −12 is a separate identity.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-278) · [Priority review](PRIORITY_79.md#at-122)
 
 ### AT-279
 
-[Sun 2022 / AIMS · 6.7](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.7](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at 8.
 
-[Submission record](TRUNCATED_PERIODS.md#at-279) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.4 (10 May 2020). At 8 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). 3.7 and AIMS 6.7 concern W at 8 with 1/(2k−1) modulo p² for all odd primes, including 3. In the inert classes 5 and 7 modulo 8, AIMS absorbs a sign-dependent factor into R₂.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-279) · [Priority review](PRIORITY_79.md#at-123)
 
 ### AT-280
 
-[Sun 2022 / AIMS · 6.8](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.8](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at −27.
 
-[Submission record](TRUNCATED_PERIODS.md#at-280) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.5 (10 May 2020). At −27 and 243 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). 3.8 and AIMS 6.8 require both W bases −27 and 243 with (p/3)/(2k−1) modulo p² for primes other than 2, 3 and 7. The inert auxiliary sum of central-binomial cubes over k+1 can stop at (p−1)/2 because the omitted tail vanishes modulo p².
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-280) · [Priority review](PRIORITY_79.md#at-124)
 
 ### AT-281
 
-[Sun 2022 / AIMS · 6.9](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.9](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at −44.
 
-[Submission record](TRUNCATED_PERIODS.md#at-281) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.6 (10 May 2020). At −44 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.18. Split unweighted sextic evaluation at (−32)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). 3.9 and AIMS 6.9 require W at −44 with 1/(2k−1) modulo p² for odd p other than 11, including 3. Compare 4p = x²+11y² and the inert companion sum at 64 with denominator k+1. A result for that companion alone would leave the W identity to prove.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-281) · [Priority review](PRIORITY_79.md#at-125)
 
 ### AT-282
 
-[Sun 2022 / AIMS · 6.10](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.10](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Wₖ sums at −108.
 
-[Submission record](TRUNCATED_PERIODS.md#at-282) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2018-03-27 · Zhi-Hong Sun](https://arxiv.org/abs/1803.10051v7) · related · Thm. 2.7 (10 May 2020). At −108 the W sum with the central binomial factor is evaluated modulo p. It lacks the factor 1/(2k−1) required here. *v7 (2020-05-10)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.19. Split unweighted sextic evaluation at (−96)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). AIMS 6.10 uses W at −108 and (p/3)/(2k−1) modulo p² for primes other than 2, 3 and 19. The split value 100y²/9−4p/3 for 4p = x²+19y² differs from 2020-C 3.10. The inert branch uses the companion at (−96)³. Keep the journal result separate.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-282) · [Priority review](PRIORITY_79.md#at-282)
 
 ### AT-283
 
-[Sun 2022 / AIMS · 6.11](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.11](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at −4.
 
-[Submission record](TRUNCATED_PERIODS.md#at-283) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 50 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2025-10-25 · Guo-Shuai Mao](https://www.researchgate.net/publication/396674349_Divisibility_results_on_Apery-like_numbers_and_related_supercongruences) · partial proof · Thm. 1.10, proof in §6. At −4 with 1/(2k−1), the value is 2p−4x² modulo p² for p = x²+3y² ≡ 1 modulo 3, p > 3. This covers one of the four base and residue combinations. *Author copy (2025-10-25)*
+- [2026-10-27 · Oleksiy Babanskyy](https://hexagonmath.org/2610.00578v1) · related · v1 abstract. The companion Franel result at 50 is unweighted. *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10). 3.11 and AIMS 6.11 have two Franel bases. Mao covers the split branch at −4. Theorem 4.1 also covers the inert value −8R₃ at −4 and both branches at 50 modulo p² for p > 3, excluding p = 5 at 50.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-283) · [Priority review](PRIORITY_79.md#at-127)
 
 ### AT-284
 
-[Sun 2022 / AIMS · 6.12](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.12](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at 96.
 
-[Submission record](TRUNCATED_PERIODS.md#at-284) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 96 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10). 3.12 and AIMS 6.12 require the Franel sum at 96 with 1/(2k−1) modulo p² for p > 3. Both classes of the character (−2/p), the (p/3) factors and the opposite p/6 corrections must agree.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-284) · [Priority review](PRIORITY_79.md#at-128)
 
 ### AT-285
 
-[Sun 2022 / AIMS · 6.13](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.13](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at 16.
 
-[Submission record](TRUNCATED_PERIODS.md#at-285) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 16 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Thm. 1.11. Unweighted triple-binomial evaluation at −1024 for the split cases, used as an input in §4.7. The target has a different summand. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7. AIMS 6.13 covers the Franel sum at 16 with 1/(2k−1) modulo p² for odd p ≠ 5. In the split case 2p = x²+5y² the journal gives −7x²/10+9p/10, unlike 2020-C 3.13. The other split form and the inert comparison at −1024 are also required.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-285) · [Priority review](PRIORITY_79.md#at-285)
 
 ### AT-286
 
-[Sun 2022 / AIMS · 6.14](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.14](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Franel sums at 32.
 
-[Submission record](TRUNCATED_PERIODS.md#at-286) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2015-02-09 · Zhi-Hong Sun](https://arxiv.org/abs/1502.02499v3) · related · abstract (4 May 2015). Unweighted central-binomial sum for Franel numbers at 32 modulo p for p > 5. The reciprocal weight changes the summand. *v3 (2015-05-04)*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Thms. 1.15–1.16 and §9.3. General CM result used in §4.7 at 1/216. The reciprocal evaluation needs a separate moment calculation. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7. 3.14 and AIMS 6.14 use the Franel sum at 32 with 1/(2k−1) modulo p² for p > 3. Both split forms of discriminant −24 and the inert comparison with the reciprocal sum at 216 enter the claim.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-286) · [Priority review](PRIORITY_79.md#at-130)
 
 ### AT-287
 
-[Sun 2022 / AIMS · 6.15](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.15](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at 54.
 
-[Submission record](TRUNCATED_PERIODS.md#at-287) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2026-10-27 · Oleksiy Babanskyy](https://hexagonmath.org/2610.00578v1) · related · v1 abstract. Same a sequence, central binomial factor, sign and base 54, with no reciprocal denominator. The split and inert answer differs from AIMS 6.15. *v1*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10). 3.15 and AIMS 6.15 ask for the signed a sum at 54 with 1/(2k−1) modulo p², p > 3, for both residue classes modulo 3. The earlier proposal at the same base concerns AIMS 3.5.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-287) · [Priority review](PRIORITY_79.md#at-131)
 
 ### AT-288
 
-[Sun 2022 / AIMS · 6.16](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.16](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at 100.
 
-[Submission record](TRUNCATED_PERIODS.md#at-288) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2013-02-07 · Zhi-Hong Sun](https://arxiv.org/abs/1302.1715v8) · related · Theorem 5.6. The unweighted central-binomial sum with aₖ at 100 is evaluated modulo p for p > 7. The reciprocal factor is absent. *v8 (2015-02-17)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10). 3.16 and AIMS 6.16 concern a at 100 with 1/(2k−1) modulo p², p > 3 and p ≠ 5. The split x²+2y² value and inert R₂ correction must both include the character (p/3).
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-288) · [Priority review](PRIORITY_79.md#at-132)
 
 ### AT-289
 
-[Sun 2022 / AIMS · 6.17](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.17](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at −12.
 
-[Submission record](TRUNCATED_PERIODS.md#at-289) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Thm. 1.10. Unweighted triple-binomial evaluation at −12288 for the split cases, used as an input in §4.7. The target has a different summand. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7. 3.17 and AIMS 6.17 at −12 use a with 1/(2k−1) for p > 3. The split classes 1 and 5 modulo 12 require precision p². The two inert classes 7 and 11 require only precision p and have different binomial multipliers.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-289) · [Priority review](PRIORITY_79.md#at-133)
 
 ### AT-290
 
-[Sun 2022 / AIMS · 6.18](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.18](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial aₖ sums at 36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-290) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Thms. 1.15–1.16 and §9.3. General CM result used in §4.7 at 1/216. The reciprocal evaluation needs a separate moment calculation. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.7. 3.18 and AIMS 6.18 use a at 36 with 1/(2k−1) modulo p² for p > 3. The two split forms and the inert comparison with the reciprocal base 216 sum, including the −2p/9 term, are distinct from the corresponding Franel result at 32.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-290) · [Priority review](PRIORITY_79.md#at-134)
 
 ### AT-291
 
-[Sun 2022 / AIMS · 6.19](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.19](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial Qₖ sums at −36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-291) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2020-05-05 · Zhi-Hong Sun](https://arxiv.org/abs/2005.02081v2) · related · Theorem 5.4. The central-binomial Q sums at 18 and −36 are unweighted and evaluated modulo p. Neither includes 1/(2k−1). *v2 (2020-06-08)*
+- [2021-11-18 · Zhi-Hong Sun](https://doi.org/10.3934/math.2022153) · related · Theorem 3.5. Journal version of the unweighted result at the same bases. The reciprocal formulas appear as Conjecture 6.19. *Journal record*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.6, (N6.10). 3.24 and AIMS 6.19 require Q at −36 and 18 with 1/(2k−1) modulo p², p > 3. Both classes modulo 3 and the sign-dependent corrections at 18 are essential. The unweighted statements at these bases are different problems.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-291) · [Priority review](PRIORITY_79.md#at-140)
 
 ### AT-292
 
-[Sun 2022 / AIMS · 6.20](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.20](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial A′ₖ sums at 4.
 
-[Submission record](TRUNCATED_PERIODS.md#at-292) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.18. Split unweighted sextic evaluation at (−32)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). 3.25 and AIMS 6.20 require A′ at 4 with 1/(2k−1) modulo p² for primes other than 2, 3 and 11. The split case is 2p−2y² for 4p = x²+11y². The inert comparison uses the sum at 64 with k+1 and a 3p correction.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-292) · [Priority review](PRIORITY_79.md#at-141)
 
 ### AT-293
 
-[Sun 2022 / AIMS · 6.21](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.21](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial A′ₖ sums at 36.
 
-[Submission record](TRUNCATED_PERIODS.md#at-293) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [2024-08-19 · Zhi-Hong Sun, Dongxi Ye](https://arxiv.org/abs/2408.09776v4) · related · Theorem 1.19. Split unweighted sextic evaluation at (−96)³ used in §4.13. Transferring this evaluation to the reciprocal sum is a separate step. *v4 (2024-09-19)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). 3.26 and AIMS 6.21 concern A′ at 36 with 1/(2k−1) for primes other than 2, 3 and 19. Both ask for p² at split primes. AIMS raises the inert precision from p to p², retaining the companion at (−96)³ and specifying the −1397p/864 correction.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-293) · [Priority review](PRIORITY_79.md#at-142)
 
 ### AT-294
 
-[Sun 2022 / AIMS · 6.22](https://doi.org/10.3934/math.2022153) · **Submitted proof claim**
+[Sun 2022 / AIMS · 6.22](https://doi.org/10.3934/math.2022153) · **Public full-proof claim**
 
 Reciprocal weights on binomial A′ₖ sums at 18.
 
-[Submission record](TRUNCATED_PERIODS.md#at-294) · Theorem 4.1. 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+- [1986 · S. Chowla, B. Dwork, R. J. Evans](https://doi.org/10.1016/0022-314X(86)90102-2) · related · J. Number Theory 24, 188–196. The central binomial evaluation used in §4.5 for the split reference period at 64. It does not contain the reciprocal weight. *Journal record*
+- [2014-03-20 · Ling Long, Ravi Ramakrishna](https://arxiv.org/abs/1403.5232v2) · related · Theorems 3 and 29 as normalized by Beukers, Theorem 1.18. The split central-binomial cube at 64 is the reference value in (N6.9). The transfer to the stated summand is separate. *v2 (2014-09-03)*
+- [2024-03-05 · Frits Beukers](https://arxiv.org/abs/2403.03301v3) · related · Theorem 1.18. Credits Long and Ramakrishna for the reference value at 64. This is a normalization of the same result. *v3 (2025-06-16)*
+
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Complete proposal** · Theorem 4.1, §4.13, table (4.7). AIMS 6.22 adds A′ at 18 with 1/(2k−1) modulo p² for p > 3. Check the split value −4x²/3+26p/27 for p = x²+4y² and the inert value 8p/27−10R₁/9. There is no corresponding item in the 2020-C list.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-294) · [Priority review](PRIORITY_79.md#at-294)
 
 ### AT-295
 
@@ -2949,13 +3458,15 @@ Weighted sum of Sₙ at 8 modulo p³.
 
 ### AT-296
 
-[Sun 2020-C · 2.29](https://arxiv.org/pdf/2007.12042v4#page=18) · **Submitted scope comparison**
+[Sun 2020-C · 2.29](https://arxiv.org/pdf/2007.12042v4#page=18) · **Scope comparison with the preprint**
 
 Cubic at 216, denominators k+1, (k+1)² and 2k−1, split p², inert p², plus a table modulo p. The R24 table is an additional requirement modulo p. For (−6/p)=−1 compare both affine relations to the first reciprocal sum.
 
 Compare [AT-250](PRIORITY.md#at-250).
 
-[Submission record](TRUNCATED_PERIODS.md#at-296) · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ 2C/9−(p/3)p/6 modulo p². Catalogue comparison only.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Scope comparison** · §§4.7–4.9, (N6.12) and (N6.15). Only the last inert weight comparison at p>23. With C for 1/(k+1) and V for 1/(2k−1), V ≡ 2C/9−(p/3)p/6 modulo p². Catalogue comparison only.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-296)
 
 ### AT-297
 
@@ -3073,11 +3584,13 @@ Compare [AT-272](PRIORITY.md#at-272).
 
 ### AT-309
 
-[Sun 2021 · 2.36](https://arxiv.org/pdf/2111.04538v2#page=25) · **Submitted dependent claim**
+[Sun 2021 · 2.36](https://arxiv.org/pdf/2111.04538v2#page=25) · **Conditional proposal in the preprint**
 
 Cubic binomial moments at −1728.
 
-[Submission record](TRUNCATED_PERIODS.md#at-309) · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+
+[Preprint concordance](TRUNCATED_PERIODS.md#at-309)
 
 ### AT-310
 

@@ -2,7 +2,7 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, checked 26 December 2026. A public preprint is not a peer-reviewed certification.
 
-## Supercongruences and related Apéry-like arithmetic (13 public preprints)
+## Supercongruences and related Apéry-like arithmetic (14 public preprints)
 
 | Authors (in publication order) | Preprint | Pages | Main topic | Code/data DOI cited by authors |
 | --- | --- | ---: | --- | --- |
@@ -16,7 +16,8 @@ This selected bibliography records each preprint individually, in the author ord
 | S. Pineda Montoya, V. Menđušić | [2612.08046v1](https://hexagonmath.org/2612.08046v1) | 29 | Almkvist–Zudilin equality; unconditional restrictions; unrestricted uniqueness open in paper | [25642275](https://doi.org/10.5281/zenodo.25642275) |
 | S. Pineda Montoya, V. Menđušić | [2612.08050v1](https://hexagonmath.org/2612.08050v1) | 19 | Supersingular primes and CM detectors | [25642275](https://doi.org/10.5281/zenodo.25642275) |
 | S. Pineda Montoya, V. Menđušić | [2612.08051v1](https://hexagonmath.org/2612.08051v1) | 10 | Frobenius predictors, density gap and corrections | [25642275](https://doi.org/10.5281/zenodo.25642275) |
-| | **HexagonMath subtotal** | **504** | Eight joint papers (317 pages) and two solo papers (187 pages). | |
+| S. Pineda Montoya, V. Menđušić | [2612.08173v1](https://hexagonmath.org/2612.08173v1) | 302 | [Supercongruences for Apéry-like sequences and truncated periods](../docs/TRUNCATED_PERIODS.md) | [25647404](https://doi.org/10.5281/zenodo.25647404) |
+| | **HexagonMath subtotal** | **806** | Nine joint papers (619 pages) and two solo papers (187 pages). | |
 
 ### Additional arXiv preprints
 
@@ -26,15 +27,7 @@ This selected bibliography records each preprint individually, in the author ord
 | S. Pineda Montoya | [2612.16252v1](https://arxiv.org/abs/2612.16252v1) | 140 | 2026-12-10 | Higher Gessel–Lucas congruences and logarithmic columns for the fifteen sporadic Apéry-like sequences · [code](https://doi.org/10.5281/zenodo.25034836) |
 | V. Menđušić, S. Pineda Montoya | [2612.30971v1](https://arxiv.org/abs/2612.30971v1) | 54 | 2026-12-18 | Integral difference quotients and cubic Fricke supercongruences |
 
-The 13 core preprints total **736 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes the ten companion papers and the submitted manuscript. See [sources and limits](../docs/AUDIT.md).
-
-## Submitted manuscript awaiting public release
-
-| Authors (manuscript order) | Title and submission status | Pages | Reproducibility DOI cited |
-|---|---|---:|---|
-| S. Pineda Montoya, V. Menđušić | [Supercongruences for Apéry-like sequences and truncated periods](../docs/TRUNCATED_PERIODS.md) — reported submitted to HexagonMath 26 December 2026; public article record not yet verified | 302 | [25647404](https://doi.org/10.5281/zenodo.25647404) |
-
-The 302 pages are not included in the 736 publicly released core pages. The related code DOI is not an article identifier and its download access has not been verified. [Statement-by-statement coverage and priority notes](../docs/TRUNCATED_PERIODS.md).
+The 14 core preprints total **1,038 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes ten companion papers. See the [priority review](../docs/PRIORITY_79.md) and [scope notes](../docs/AUDIT.md).
 
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 
@@ -52,7 +45,7 @@ These papers concern real/complex period evaluations rather than being counted a
 | V. Menđušić, S. Pineda Montoya | [2612.07958v1](https://hexagonmath.org/2612.07958v1) | 30 | Binomial translation and modular certificates |
 | V. Menđušić, S. Pineda Montoya | [2612.07959v1](https://hexagonmath.org/2612.07959v1) | 27 | Thirty-six modular-correspondence evaluations |
 | V. Menđušić, S. Pineda Montoya | [2612.07960v1](https://hexagonmath.org/2612.07960v1) | 17 | Type VIII series, level-30 modular forms and companion identities |
-| | **Total** | **225** | Related period work; not counted among the 736 core pages. |
+| | **Total** | **225** | Related period work; not counted among the 1,038 core pages. |
 
 For the nine double sums, the public paper specifically acknowledges Jandhyala's four earlier evaluations and Park's formalizations of all nine; its contribution is alternative methods and extensions, not first priority for the nine values.
 

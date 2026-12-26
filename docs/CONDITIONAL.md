@@ -1,6 +1,6 @@
 # Four conditional deductions for reciprocal binomial sums
 
-These are deductions made for the catalogue. Their hypotheses include the moment evaluations in a submitted manuscript. No individual source is credited with announcing the complete deductions below. The four families account for six catalogue entries because two appear in two editions.
+These are deductions made for the catalogue. Their hypotheses include the moment evaluations in a public preprint. No individual source is credited with announcing the complete deductions below. The four families account for six catalogue entries because two appear in two editions.
 
 | Denominator base | [Z.-H. Sun, 2020, v4](https://arxiv.org/abs/2007.12042v4) | [Z.-H. Sun, AIMS Math. 7 (2022)](https://doi.org/10.3934/math.2022153) | Prime domain |
 |---|---|---|---|
@@ -11,7 +11,7 @@ These are deductions made for the catalogue. Their hypotheses include the moment
 
 ## Assumptions and scope
 
-The source for the assumed moment values is S. Pineda Montoya and V. Menđušić, *Supercongruences for Apéry-like sequences and truncated periods*, 302-page submitted manuscript dated 25 December 2026, §12, pp. 105–109. See the table in §12.1, (M4), (M5) and §12.5. Theorem 12.1 there addresses polynomial moments from [Sun, 2021](https://arxiv.org/abs/2111.04538v2), a different list from the two in this table. We state the exact inputs below so the reductions can be checked without the manuscript.
+The source for the assumed moment values is S. Pineda Montoya and V. Menđušić, *Supercongruences for Apéry-like sequences and truncated periods*, [HexagonMath 2612.08173v1](https://hexagonmath.org/2612.08173v1), 26 December 2026, §12, pp. 105–109. See the table in §12.1, (M4), (M5) and §12.5. Theorem 12.1 there addresses polynomial moments from [Sun, 2021](https://arxiv.org/abs/2111.04538v2), a different list from the two in this table. We state the exact inputs below so the reductions can be checked without the manuscript.
 
 The manuscript makes its results subject to the transfer results of [Pineda Montoya, 2612.00906v1](https://hexagonmath.org/2612.00906v1) and [Pineda Montoya, 2612.00907v1](https://hexagonmath.org/2612.00907v1), references [16] and [17] there. This note takes the displayed moment inputs as hypotheses. The two inert product deductions also assume the specialization $a=-1/3$ following Theorem 2.1 in [Z.-H. Sun, *Congruences involving the products of three binomial coefficients II*](https://arxiv.org/abs/2611.16834). The product identity is stated below. Verification of the hypotheses remains separate.
 

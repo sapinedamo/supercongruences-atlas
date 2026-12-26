@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="title desc">
+<title id="title">Priority review of 79 grouped proposals</title><desc id="desc">Earlier result for part of the target 29. Earlier result at lower precision only 19. Related work only 28. Earlier full proof located 1. Covered by earlier results together 1. Extension introduced in the preprint 1</desc>
+<rect width="960" height="410" fill="#f5f8fb" rx="15"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="28" y="40" text-anchor="start" font-weight="700" font-size="27" fill="#142e43">What earlier work covered</text>
+<text x="930" y="38" text-anchor="end" font-weight="700" font-size="16" fill="#445e70">79 GROUPS</text>
+<text x="28" y="73" text-anchor="start" font-weight="400" font-size="17" fill="#142e43">Bars show group counts on the same scale. The two colours track the original lists.</text>
+<rect x="32" y="97" width="14.00" height="14" rx="4" fill="#146c73"/>
+<text x="55" y="110" text-anchor="start" font-weight="700" font-size="16" fill="#125962">61 initially without a known predecessor</text>
+<rect x="492" y="97" width="14.00" height="14" rx="4" fill="#5863ab"/>
+<text x="515" y="110" text-anchor="start" font-weight="700" font-size="16" fill="#414d93">18 initially classified as completions</text>
+<text x="727" y="148" text-anchor="middle" font-weight="700" font-size="15" fill="#425969">From 61</text>
+<text x="818" y="148" text-anchor="middle" font-weight="700" font-size="15" fill="#425969">From 18</text>
+<text x="908" y="148" text-anchor="middle" font-weight="700" font-size="15" fill="#425969">Total</text>
+<rect x="14" y="153" width="932.00" height="35" rx="5" fill="#e9eff5"/>
+<text x="29" y="176" text-anchor="start" font-weight="500" font-size="16" fill="#142e43">Earlier result for part of the target</text>
+<rect x="373" y="163" width="122.40" height="14" rx="2" fill="#146c73"/>
+<rect x="495.4" y="163" width="173.40" height="14" rx="2" fill="#5863ab"/>
+<text x="727" y="176" text-anchor="middle" font-weight="700" font-size="18" fill="#125962">12</text>
+<text x="818" y="176" text-anchor="middle" font-weight="700" font-size="18" fill="#414d93">17</text>
+<text x="908" y="176" text-anchor="middle" font-weight="700" font-size="18" fill="#142e43">29</text>
+<text x="29" y="214" text-anchor="start" font-weight="500" font-size="16" fill="#142e43">Earlier result at lower precision only</text>
+<rect x="373" y="201" width="193.80" height="14" rx="2" fill="#146c73"/>
+<text x="727" y="214" text-anchor="middle" font-weight="700" font-size="18" fill="#125962">19</text>
+<text x="818" y="214" text-anchor="middle" font-weight="700" font-size="18" fill="#414d93">0</text>
+<text x="908" y="214" text-anchor="middle" font-weight="700" font-size="18" fill="#142e43">19</text>
+<rect x="14" y="229" width="932.00" height="35" rx="5" fill="#e9eff5"/>
+<text x="29" y="252" text-anchor="start" font-weight="500" font-size="16" fill="#142e43">Related work only</text>
+<rect x="373" y="239" width="285.60" height="14" rx="2" fill="#146c73"/>
+<text x="727" y="252" text-anchor="middle" font-weight="700" font-size="18" fill="#125962">28</text>
+<text x="818" y="252" text-anchor="middle" font-weight="700" font-size="18" fill="#414d93">0</text>
+<text x="908" y="252" text-anchor="middle" font-weight="700" font-size="18" fill="#142e43">28</text>
+<text x="29" y="290" text-anchor="start" font-weight="500" font-size="16" fill="#142e43">Earlier full proof located</text>
+<rect x="373" y="277" width="10.20" height="14" rx="2" fill="#146c73"/>
+<text x="727" y="290" text-anchor="middle" font-weight="700" font-size="18" fill="#125962">1</text>
+<text x="818" y="290" text-anchor="middle" font-weight="700" font-size="18" fill="#414d93">0</text>
+<text x="908" y="290" text-anchor="middle" font-weight="700" font-size="18" fill="#142e43">1</text>
+<rect x="14" y="305" width="932.00" height="35" rx="5" fill="#e9eff5"/>
+<text x="29" y="328" text-anchor="start" font-weight="500" font-size="16" fill="#142e43">Covered by earlier results together</text>
+<rect x="373.0" y="315" width="10.20" height="14" rx="2" fill="#5863ab"/>
+<text x="727" y="328" text-anchor="middle" font-weight="700" font-size="18" fill="#125962">0</text>
+<text x="818" y="328" text-anchor="middle" font-weight="700" font-size="18" fill="#414d93">1</text>
+<text x="908" y="328" text-anchor="middle" font-weight="700" font-size="18" fill="#142e43">1</text>
+<text x="29" y="366" text-anchor="start" font-weight="500" font-size="16" fill="#142e43">Extension introduced in the preprint</text>
+<rect x="373" y="353" width="10.20" height="14" rx="2" fill="#146c73"/>
+<text x="727" y="366" text-anchor="middle" font-weight="700" font-size="18" fill="#125962">1</text>
+<text x="818" y="366" text-anchor="middle" font-weight="700" font-size="18" fill="#414d93">0</text>
+<text x="908" y="366" text-anchor="middle" font-weight="700" font-size="18" fill="#142e43">1</text>
+<text x="29" y="398" text-anchor="start" font-weight="400" font-size="15" fill="#455c70">Related work alone leaves priority open. MS denotes HexagonMath 2612.08173v1.</text>
+</g>
+</svg>

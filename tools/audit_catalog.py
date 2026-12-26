@@ -46,7 +46,10 @@ def main():
     assert set(left) <= set(pending)
     assert all((ROOT / w['script']).is_file() for w in witnesses.values())
     papers = set(re.findall(r'\[(2612\.\d+v\d+)\]', (ROOT / 'papers/README.md').read_text(encoding='utf8')))
-    assert len(papers) == 23
+    assert len(papers) == 24
+    pid_ms = '2612.08173v1'
+    assert pid_ms in papers
+    assert all(r['article_url'] == 'https://hexagonmath.org/' + pid_ms for r in submitted.values())
     history = defaultdict(list)
     for file, group in [('public_proof_history', atlas), ('sun2019_proof_history', sun)]:
         for row in read(file):
@@ -64,6 +67,7 @@ def main():
         for subset in (pending, reviewed, left):
             if i in subset:
                 assert all(row[k] == v for k, v in subset[i].items()), i
+        assert sum(e['url'].endswith(pid_ms) for e in history[i]) == int(i in submitted)
         dates = [e['date'] for e in history[i]]
         assert dates == sorted(dates) and int(row['history_record_count']) == len(dates), i
         assert bool(dates) == (row['public_status'] != 'no-confirmed-match'), i
@@ -74,8 +78,8 @@ def main():
         else:
             assert not row['earliest_full_claim_url'], i
         if i in sun:
-            assert set(matrix[i]) == papers | {'id', 'topic', 'R26'}
-            assert matrix[i]['R26'].startswith('submitted-') == (i in submitted)
+            assert set(matrix[i]) == papers | {'id', 'topic'}
+            assert (bool(matrix[i][pid_ms]) and not matrix[i][pid_ms].startswith('Context only')) == (i in submitted)
             for e in history[i]:
                 pid = e['url'].split('/')[-1]
                 if pid in papers:
@@ -90,6 +94,10 @@ def main():
     print('History records', sum(map(len, history.values())))
     print('Previously unmatched entries with new evidence', len(pending) - len(left))
     print('No linked evidence', len(left))
+    import priority_review
+    for path, body in priority_review.outputs().items():
+        assert (ROOT / path).read_text(encoding='utf8') == body, path
+    print('Validated the 79-group review, its evidence, and both figures.')
     print('All catalogue consistency checks passed.')
 
 
