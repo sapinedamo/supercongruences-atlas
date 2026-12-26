@@ -168,3 +168,57 @@ $$
 Here $c_0$ is odd and $p<2c_0<2p$. Hence $Z_p\equiv0\bmod p$. This proves (7) at height two. By (10) the remaining condition for (iii) at this prime is precisely $Z_p\equiv0\bmod p^2$.
 
 For clarity, the [height argument](TOWERS_81.md#sun19-021-and-the-two-thirds-cutoff) propagates (7) as well. In the split case the difference between consecutive cutoffs after multiplying the preceding one by $p$ lies in $p^{3a}\mathbb Z_p$, enough for $a\ge2$. In the other case the height-two input in (4) of that argument now lies in $p^5\mathbb Z_p$, which still puts the braces in $p^2\mathbb Z_p$ after removing $p^3$. The same digit and carry calculation therefore gives $L_{2r}-p^2 L_{2r-2}\in p^{3r+2}\mathbb Z_p$ for $r\ge2$. Since $3r+2\ge2r+3$, induction proves (7). The stronger height argument applies unchanged if the displayed conditions on $Y_l,Z_p$ are met.
+
+### Reducing the inert obstruction to short sums
+
+Put $c=c_0=2l+1$ and
+$$
+T_l=\sum_{i=0}^l\frac{\binom li^2}{(i-c)^2},\qquad
+K_c=\tfrac12\binom{2c}c.
+$$
+Then
+$$
+Z_p\equiv Y_l+ K_c T_l\pmod{p^2}. \tag{11}
+$$
+This leaves just $l$ and $l+1$ terms at a prime $p\equiv2\bmod3$. To prove it use the factorial expansion, for $0\le a,b<p$,
+$$
+\frac{(pa+b)!}{p^a}\equiv a!(p-1)!^a b!(1+paH_b)\pmod{p^2}.
+$$
+Indeed, each full block of units divided by $(p-1)!$ is 1 modulo $p^2$ by $H_{p-1}\equiv0\bmod p$, and the final block gives the displayed correction. Applying it to $m,m+pt,m-pt$ shows $w_m(pt)\equiv w_l(t)\bmod p^2$, since the three lower digits are equal. Also $C/p\equiv-1/(c!l!)\bmod p$, whose square is one since $c+l=p-1$.
+
+In the double sum only the previous rectangle contributes, since all omitted binomials are squared. For $m+k=pj+i$ there the summand before multiplication by $p^2/C^2$ is congruent modulo $p^2$ to
+$$
+\binom cj^2\frac{\binom li^2}{(i-c)^2}
+\left(1+2p\left[cH_l-jH_i-(c-j)H_{l-i}-\frac{j-l}{i-c}\right]\right).
+$$
+The symmetry $i\leftrightarrow l-i$ preserves the factor outside the parentheses modulo $p$ because $l-2c=-p$. The last term in brackets therefore cancels under summation modulo $p$. The two terms involving $H_i,H_{l-i}$ combine into a sum independent of $j$ after the factor $\binom cj^2$ is removed. As $\sum_{j=l+1}^c\binom cj^2=K_c\equiv0\bmod p$, all linear corrections drop out and (11) follows. The remaining precision for $Y_l+K_c T_l$ is an open step in this argument.
+
+### A common transformation at both types of odd prime
+
+Write $B_n=\binom{2n}{n}$, and extend $w_n(k)$ by zero when $|k|>n$. For every $l\ge1$ the following identity holds over the rationals.
+$$
+2Y_l=\sum_{n=1}^{l}\frac{1+B_{l+n}/(B_l B_n)}{n^2}. \tag{12}
+$$
+Indeed, $w_n(k)-w_{n-1}(k)=k^2w_n(k)/n^2$ for $n\ge1$. Multiply by $w_l(k)/k^2$ and sum over $n=1,\ldots,l$ and $k=1,\ldots,l$. The left side telescopes, and the sum on the right uses
+$$
+1+2\sum_{k=1}^l w_l(k)w_n(k)=\frac{B_{l+n}}{B_lB_n}
+$$
+by Vandermonde convolution. This proves (12), including $k=n$. Both binomial denominators are units at $p>3$ for $l=\lfloor p/3\rfloor$.
+
+Thus the precise last digit reduces to the vanishing modulo $p^2$ of the right side of (12) for $p\equiv1\bmod3$. For $p\equiv2\bmod3$ one must add $\binom{2c}c T_l$ to that same right side. In the latter case a further **experimental** identity is
+$$
+c B_l^2 T_l\equiv1\pmod p .
+$$
+It would eliminate $T_l$ from this test since $p\mid\binom{2c}c$. It is unnecessary for (11) or (12). A proof of the last digit is still missing in both classes.
+
+### Checking the last digit
+
+The [CUDA kernel](../tools/heights82.cu), [driver](../tools/heights82.py) and [run record](../catalog/heights82.json) test the two targets and the experimental identity. On 26 December 2026 all 5,131 primes from 5 through 49,999 passed, including 2,575 primes congruent to 2 modulo 3. A GeForce RTX 3050 6GB Laptop GPU ran one thread per prime. Each modular multiplication uses inputs below $p^2<2^{32}$, with products fitting in unsigned 64 bits. The measured kernel time was 240.75777 ms. The [sieve and verification conventions](PERIODS_82.md) are the same as in the five-base run. The CPU independently computed all four entries by integer binomial coefficients and checked (12) through 251. It compared (11) with the original long expression through 61.
+
+Run from the repository root with Python 3.10+ and assertions enabled. Only the final command requires the PrimeLabCUDA 2.0.0 Python interface. The kernel reads a whitespace-separated prime list and emits its timing followed by one row per prime. The digest covers LF-terminated ASCII lines consisting of $p,Y_l,T_l,B_l,\binom{2c}c$ separated by single spaces. The moduli of the last four fields are $p^2,p,p,p^2$. When $p\equiv1\bmod3$ the last three fields are the placeholders 0, 1, 1.
+
+~~~sh
+python -B tools/heights82.py
+nvcc -O3 -arch=sm_86 -std=c++17 tools/heights82.cu -o heights82
+python -B tools/heights82.py --cuda ./heights82
+~~~
