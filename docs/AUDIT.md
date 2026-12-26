@@ -81,6 +81,10 @@ This is the expression in [Sun–Ye, Theorem 1.5](https://arxiv.org/abs/2408.097
 
 ### Other source editions
 
+[AT-040](PRIORITY.md#at-040) is the nine-sum [Conjecture 4.29](https://arxiv.org/abs/1803.10051v7). [Guo](https://arxiv.org/abs/1404.6978) and [Mao](https://arxiv.org/abs/2111.08778) address the first Franel sum with increasing precision. The earlier [Conjecture 4.23](https://arxiv.org/abs/1103.5384v5) only asks for that sum modulo p². [Submitted Theorem 27.1](TRUNCATED_PERIODS.md#at-040) addresses the second sum. Seven further W sums remain unmatched in this comparison.
+
+For [Sun 2020 B](https://arxiv.org/abs/2005.02081v2), the manuscript comparison covers all specified bases and prime classes of [3.1–3.6](TRUNCATED_PERIODS.md#at-052) and [4.4–4.7](TRUNCATED_PERIODS.md#at-066). These ten entries count as complete proposals in the submitted manuscript. Each record gives its section 15 result and scope.
+
 [AT-008](PRIORITY.md#at-008) follows from [Mao, Theorem 1.4](https://doi.org/10.13140/RG.2.2.23378.73922) by $F_n=(-1)^nQ_n$. The signs for odd primes cancel, and $U_n=10n^2 F_{n-1}$ is integral and independent of the prime. Its first three values are 10, 240 and 3780.
 
 [AT-258](PRIORITY.md#at-258) concerns only the split classes in AIMS 5.37. Use [Sun–Ye, Theorem 1.22](https://arxiv.org/abs/2408.09776v4) for the unweighted evaluation and [Zhi-Hong Sun, Theorem 4.5](https://arxiv.org/abs/2611.16834) for the reciprocal weight. For the endpoint $k=p-1$, the coefficient $(6k)!/((3k)!(k!)^3)$ has valuation $5-2=3$. Removing factors of $p$ from the two factorials $(6p-6)!$ and $(3p-3)!$ leaves residues $(-1)^5 5!(p-6)!$ and $2!(p-3)!$, both $-1$ by Wilson. The factor $((p-1)!)^3$ contributes $-1$. The base raised to $p-1$ is 1 modulo $p$ on this domain. After division by $k+1=p$ the missing term is therefore $-p^2$ modulo $p^3$ before the character twist. This restores exactly the endpoint in the original second display.

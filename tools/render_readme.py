@@ -1,0 +1,399 @@
+"""Generate the GitHub source index. Run with --check to compare without writing."""
+import argparse
+import csv
+import html
+import re
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read(name):
+    with (ROOT / 'catalog' / (name + '.csv')).open(encoding='utf8', newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+main = read('combined_progress')
+extra = read('supplementary_sources')
+submitted = {r['catalogue_id']: r for r in read('submitted_truncated_periods')}
+checks = {r['id']: r for r in read('clause_checks')}
+history = defaultdict(list)
+for record in read('public_proof_history') + read('sun2019_proof_history') + read('supplementary_history'):
+    history[record['id']].append(record)
+for records in history.values():
+    records.sort(key=lambda e: e['date'])
+
+
+def safe(s):
+    return (html.escape(str(s), quote=False).replace('|', '&#124;')
+            .replace('[', '&#91;').replace(']', '&#93;').replace('*', '&#42;')
+            .replace('_', '&#95;').replace('~', '&#126;').replace('\n', ' '))
+
+
+def link(text, url):
+    address = url.replace('(', '%28').replace(')', '%29').replace(' ', '%20')
+    return f'[{safe(text)}]({address})'
+
+
+def table(header, rows):
+    def line(cells):
+        return '| ' + ' | '.join(map(str, cells)) + ' |'
+    return '\n'.join([line(header), line(['---'] * len(header)), *map(line, rows)])
+
+
+# Each heading has a stable, ASCII-only anchor. Titles identify the exact source.
+sources = {
+ 'Z.-W. Sun 2019': ('Sun 2019', 'Zhi-Wei Sun', 'Open Conjectures on Congruences', '[Author copy](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences)'),
+ 'Sun 2018 / PMD 2020': ('Sun 2018', 'Zhi-Hong Sun', 'Congruences involving binomial coefficients and Apéry-like numbers', '[Journal article, 2020](https://doi.org/10.5486/PMD.2020.8577)'),
+ 'Sun 2020-A': ('Sun 2020 A', 'Zhi-Hong Sun', 'New congruences involving Apéry-like numbers', ''),
+ 'Sun 2020-B': ('Sun 2020 B', 'Zhi-Hong Sun', 'Congruences for two types of Apéry-like sequences', ''),
+ 'Sun 2020-C': ('Sun 2020 C', 'Zhi-Hong Sun', 'Conjectures on congruences involving binomial coefficients and Apéry-like numbers', ''),
+ 'Sun 2021': ('Sun 2021', 'Zhi-Hong Sun', 'New conjectures involving binomial coefficients and Apéry-like numbers', ''),
+ 'Sun 2022 / AIMS': ('Sun 2022 AIMS', 'Zhi-Hong Sun', 'Supercongruences involving Apéry-like numbers and binomial coefficients', '[Journal text](https://www.aimspress.com/article/doi/10.3934/math.2022153)'),
+ 'Liu 2024': ('Liu 2024', 'Ji-Cai Liu', 'Supercongruences involving Apéry-like numbers and Bernoulli numbers', ''),
+ 'Cui–Sun 2026': ('Cui and Sun 2026', 'Cui and Sun', 'Curious identities involving Legendre polynomials and Apéry-like numbers', ''),
+ 'Sun 2026': ('Sun 2026', 'Zhi-Hong Sun', 'Generalizations of the Christoffel–Darboux formula and congruences involving Apéry-like numbers', ''),
+ 'Z.-W. Sun, Open Conjectures (2011 v59)': ('Sun 2011 v59', 'Zhi-Wei Sun', 'Open Conjectures on Congruences, v59', 'The numbering differs from the 2019 journal edition.'),
+ 'Z.-H. Sun, earlier collections': ('Earlier Sun papers', 'Zhi-Hong Sun', 'Some conjectures on congruences, v5', '[Super congruences for two Apéry-like sequences](https://doi.org/10.1080/10236198.2018.1515930)'),
+ 'Z.-H. Sun 2015': ('Domb and Almkvist Zudilin', 'Zhi-Hong Sun', 'Congruences for Domb and Almkvist–Zudilin numbers, v8', '[Journal article](https://doi.org/10.1080/10652469.2015.1034122)'),
+ 'Z.-W. Sun, dual sequences': ('Dual sequences', 'Zhi-Wei Sun', 'Supercongruences involving dual sequences, v5', ''),
+ 'H. Swisher 2015': ('Swisher 2015', 'Holly Swisher', 'On the supercongruence conjectures of van Hamme', '[Journal article](https://doi.org/10.1186/s40687-015-0037-6)'),
+ 'Swisher extension': ('Swisher extensions', 'Background', 'Swisher’s original cutoffs', 'The two extensions below are questions in the submitted manuscript. The source link gives the original setting.'),
+ 'Cui–Gu–Tang 2024': ('Cui Gu Tang 2024', 'Cui, Gu and Tang', 'Some congruences for 12-coloured generalized Frobenius partitions', ''),
+ 'Beckwith et al. 2022/2023': ('Beckwith and coauthors', 'Beckwith et al.', 'Theta-type congruences for colored partitions, v1', '[Journal article, 2023](https://doi.org/10.1016/j.jnt.2023.06.007)'),
+ 'Almkvist–Zudilin equality': ('Almkvist Zudilin equality', 'IV-C', 'Almkvist–Zudilin equality, Conjecture 1.1', ''),
+}
+roles = {
+ 'full-proof-claim':'Complete', 'partial-proof':'Partial', 'refutation-claim':'Refutation',
+ 'clause-refutation-claim':'Clause refuted', 'related':'Related', 'scope-candidate':'Possible match',
+ 'candidate-partial-proof':'Partial candidate', 'reported-proof':'Reported proof',
+ 'reported-announcement':'Announcement',
+}
+ms_roles = {
+ 'submitted-proof-claim':'Complete', 'submitted-combined-coverage':'Complete with checks',
+ 'submitted-partial-proof':'Partial', 'submitted-correction-refutation-claim':'Correction',
+ 'submitted-conditional-input':'Conditional input', 'submitted-dependent-proof-claim':'Conditional',
+ 'submitted-scope-match':'Scope comparison', 'submitted-version-difference':'Different version',
+ 'submitted-partial-open':'Partial',
+}
+labels = {
+ 'public-full-proof-claim':'Complete proposal in public work',
+ 'public-combined-coverage':'Complete by combining public results',
+ 'public-refutation-claim':'Public refutation',
+ 'public-clause-refutation-claim':'Public refutation of one clause',
+ 'exact-clause-mismatch':'Discrepancy in a printed clause',
+ 'submission-proof-claim':'Complete proposal in the submission',
+ 'submission-combined-coverage':'Submission and finite checks',
+ 'submission-correction-refutation':'Correction in the submission',
+ 'submission-conditional-input':'Conditional deduction by the catalogue',
+ 'public-partial-proof':'Partial public result',
+ 'public-scope-related-candidate':'Related work, report or possible match',
+ 'submission-partial-proof':'Partial result in the submission',
+ 'submission-dependent-proof-claim':'Conditional proposal in the submission',
+ 'submission-version-difference':'Different source versions',
+ 'submission-scope-match':'Scope comparison with the submission',
+ 'no-public-or-submission-match':'No linked evidence',
+}
+short = {
+ 'SUN19-002':'Multinomial sums and p-adic integrality',
+ 'SUN19-003':'Prime dilations of central binomial sums and a quadratic character',
+ 'SUN19-004':'Binomial transforms at 8 and 16 with odd half-length cutoffs',
+ 'SUN19-005':'Fractional cutoffs of central binomial sums and 3-adic quotients',
+ 'SUN19-006':'Central binomial terms divided by k·2ᵏ and a harmonic correction',
+ 'SUN19-007':'Inverse cubes, central binomial sums and a harmonic correction modulo p⁴',
+ 'SUN19-008':'Inverse odd cubes and central binomial sums at 16',
+ 'SUN19-009':'Inverse squares, ternary binomials and Euler numbers',
+ 'SUN19-010':'Prime dilation of binomial sums with rational parameters',
+ 'SUN19-011':'Half-length sum of central binomial squares at 16',
+ 'SUN19-012':'Central and ternary binomial factors with weight 2k+1 at 27',
+ 'SUN19-013':'Ternary binomial sums with weight (4k+1)/(2k+1)',
+ 'SUN19-014':'Tail of central binomial squares at 16 and inverse binomials',
+ 'SUN19-015':'Reciprocal central binomial squares at 8 and harmonic sums',
+ 'SUN19-016':'Double binomial sum at 24',
+ 'SUN19-017':'Binomial coefficients C(4k,2k+1) at 48',
+ 'SUN19-018':'Squared binomial transform at 2',
+ 'SUN19-019':'Truncated binomial squares with rational parameters',
+ 'SUN19-023':'Weighted quartic blocks at 648, −1024 and −82944',
+ 'SUN19-024':'Triple binomial products at −192',
+ 'SUN19-026':'Triple binomial products at 8',
+ 'SUN19-027':'Triple binomial products at −27',
+ 'SUN19-028':'Triple binomial products at 64',
+ 'SUN19-029':'Triple binomial products at 81',
+ 'SUN19-030':'Fifth powers at −64 with weight 28k²+18k+3',
+ 'SUN19-031':'Fifth powers of central binomial coefficients at −256',
+ 'SUN19-032':'Seventh powers of central binomial coefficients at 256',
+ 'SUN19-033':'Double sums of binomial transforms',
+ 'SUN19-034':'Hankel determinants at −1/4 and −3/4',
+ 'SUN19-035':'Integer-valued weighted polynomial sums',
+ 'SUN19-036':'Fourth-power convolution at −1/6 and −5/6',
+ 'SUN19-037':'Cubic convolution with quarter parameters',
+ 'SUN19-038':'Catalan–Larcombe–French sums at 576',
+ 'SUN19-039':'Double sums at 2160 and −324',
+ 'SUN19-040':'Fleck–Weisman valuations',
+ 'AT-231':'Reciprocal powers of k+1 and 2k−1 with twisted binomial cubes at 256',
+}
+notes = {
+ 'AT-001':'The announced result predates the preprint. Counterexamples for m ≥ 2 and p > 4m leave the m = 1 case intact.',
+ 'AT-002':'Li and Sun cover four clauses. The later preprint adds t = −1/2 and stronger precision.',
+ 'AT-003':'Li and Sun cover three clauses. The later preprint adds both t = ±1/2 cases.',
+ 'AT-004':'Five first-moment values. The source calls this a remark.',
+ 'AT-006':'Two full claims. The formal record lacks a day and month, so priority between them is unresolved.',
+ 'AT-009':'Liu and Mao give n = 1, 2, 3. The later preprint covers all n, taking the omitted modulus to be p⁴.',
+ 'AT-010':'All n for p ≥ 5, interpreting the omitted modulus in (6.2) as p⁴.',
+ 'AT-011':'Formal proof record and later classification. The recorded change date need not be the first announcement.',
+ 'AT-040':'Guo gives p³ and Mao gives p⁴ for the first sum. Submitted Theorem 27.1 gives the second. The other seven sums require separate matches.',
+ 'AT-044':'Zheng gives all six branches. See also the submitted Theorem 4.7 and Corollary 4.8.',
+ 'AT-070':'The split sign in this version fails. The submitted Theorem 16.3 gives the correction.',
+ 'AT-082':'The displayed comparison differs from AIMS 3.4. Only the matching terms transfer.',
+ 'AT-126':'The split formula differs from AIMS 6.10. The journal version has a proposed proof.',
+ 'AT-129':'The second split branch differs from AIMS 6.13. The journal version has a proposed proof.',
+ 'AT-139':'The submission gives a counterexample and the corrected pair in Corollary 4.6.',
+ 'AT-164':'One split clause has a corrected denominator. Other clauses require separate checks.',
+ 'AT-258':'Complete by combination for the stated split primes. Restore the omitted final term before applying the character.',
+ 'SUN19-010':'Mortenson handles first-level parameters. Higher dilations and exact precision require separate arguments.',
+ 'SUN19-020':'The last equality of (ii) fails at 11. The earlier CM evaluations concern specific bases.',
+ 'SUN19-021':'Theorem F covers (i) and (ii). The two-thirds cutoff in (iii) is separate.',
+ 'SUN19-022':'Partial. Most early results are at n = 1. The four-equation candidate does not settle all twelve displays.',
+ 'SUN19-023':'The 648 block is covered for all n. The other two all-index formulas require separate proofs.',
+ 'SUN19-024':'The public inert case and submitted split value cover (i). The weighted sum and denominator remain separate.',
+ 'SUN19-025':'Only (iv) matches A26 after changing the overall sign. Parts (i)–(iii) have other parameters.',
+ 'SUN19-026':'Part (i) uses Theorem 14.3 and checks at 3, 13, 47. The weighted (2.27) is separate.',
+ 'SUN19-027':'Part (i) uses Theorem 14.4 and a check at 13. The multiplier (2.28) is separate.',
+ 'SUN19-029':'Complete by combination. Sun and Sun–Ye cover (i). Theorem E covers (ii).',
+ 'SUN19-055':'Complete by combination. Wang–Sun give (i). Beukers and Sun–Ye give both comparisons of (ii).',
+ 'SUN19-066':'The first two contributions are special cases. Theorem 1, equation (4), covers all multipliers.',
+ 'SUN19-076':'Calderon explicitly cites 76. The second base could not be checked in his displayed corollary. Submitted Theorem 14.4 plus checks at 5 and 13 give both sums.',
+ 'EARLY-04':'The displayed split formula fails at 19. See the same expression in Sun 2019, 99(i).',
+}
+
+
+def primary_url(r):
+    url = r['original_url']
+    if url.endswith('1803.10051'):
+        return url + 'v7'
+    return url
+
+
+def by_number(r):
+    return [int(num) for num in re.findall(r'\d+', r['original_number'])]
+
+
+def row_link(i):
+    if i.startswith('AT-'):
+        return 'docs/PRIORITY.md#' + i.lower()
+    if i.startswith('SUN19-'):
+        return 'docs/SUN2019.md#' + i.lower()
+    if i.startswith('EXT-'):
+        return 'docs/TRUNCATED_PERIODS.md#' + i.lower()
+    return 'docs/EXTENDED_CATALOG.md'
+
+
+def reference(e):
+    authors = e['authors'].replace('; ', ', ')
+    role = roles[e['role']]
+    if e.get('kind') == 'original remark attribution':
+        role = 'Partial, cited by Sun' if e['role'] == 'partial-proof' else 'Reported by Sun'
+    if e['id'] == 'AT-006':
+        role += ' · order uncertain'
+    text = link(authors + ' (' + e['date'] + ')', e['url']) + ' · ' + role
+    if e['id'] == 'SUN19-010' and e['authors'] == 'Eric Mortenson':
+        text += ' · ' + link('Companion paper', 'https://doi.org/10.1016/S0022-314X(02)00052-5')
+    if e['id'] == 'SUN19-022':
+        parts = re.findall(r'\(2\.\d+\)', e['scope'])
+        if parts:
+            text += ' ' + ', '.join(dict.fromkeys(parts))
+        elif 'n=1' in e['scope']:
+            text += ' at n = 1'
+    return text
+
+
+def citations(i):
+    refs = [reference(e) for e in history[i]]
+    if i in submitted:
+        ms = submitted[i]
+        role = ms_roles[ms['submitted_result_type']]
+        href = 'docs/TRUNCATED_PERIODS.md#' + i.lower()
+        if ms['submitted_result_type'] == 'submitted-conditional-input':
+            refs.append(link('Catalogue deduction', 'docs/CONDITIONAL.md') + ' · ' +
+                        link('MS input', href))
+        else:
+            refs.append(link('Pineda Montoya & Menđušić (MS)', href) + ' · ' + role)
+    if not refs:
+        return 'No proposal located'
+    if not (i in submitted or any(e['role'] not in ('related','scope-candidate') for e in history[i])):
+        refs.insert(0, 'No confirmed proposal')
+    return '<br>'.join(refs)
+
+
+def comment(row):
+    i = row['id']
+    ms = submitted.get(i)
+    events = history[i]
+    st = row.get('combined_evidence_status')
+    if i in notes:
+        note = notes[i]
+    elif i in {'EXT-R26-12','EXT-R26-13','EXT-R26-14','EXT-R26-15'}:
+        theorem = 7 + int(i[-2:])
+        note = (f'Sun and Ye, Theorem 1.{theorem} in v4, cover the unweighted split case. '
+                'Submitted Theorem 28.1 and §28.7 treat weighted congruences and exact denominators '
+                'under the stated comparison hypotheses.')
+    elif i in checks:
+        note = checks[i]['scope']
+    elif st == 'submission-conditional-input':
+        note = 'Conditional on the submitted moment evaluations. The full deduction belongs to this catalogue.'
+    elif st == 'public-refutation-claim':
+        note = next(e['scope'] for e in events if e['role'] == 'refutation-claim')
+    elif st == 'public-full-proof-claim':
+        note = next(e['scope'] for e in events if e['role'] == 'full-proof-claim')
+    elif ms and ms['submitted_result_type'] == 'submitted-proof-claim':
+        loc = ms['manuscript_locator']
+        scope = ms['claimed_scope']
+        if i.startswith('AT-') and 273 <= int(i[-3:]) <= 294:
+            note = loc + ' covers this journal statement on its original domain.'
+        elif i in {'AT-023','AT-024','AT-025','AT-027','AT-035','AT-036','AT-037'}:
+            note = loc + ' gives the submitted evaluation for this source number.'
+        elif scope.startswith('Manuscript states same formulas'):
+            note = 'Submitted proof via the journal formulas and the preprint comparison.'
+            if i == 'AT-119':
+                note += ' The source has a restricted prime domain.'
+            if i == 'AT-142':
+                note += ' The original inert claim asks only for precision p.'
+        else:
+            note = (loc + '. ' if loc.startswith(('§','Theorem','Proposition','Coroll','(')) and loc.split(',')[0] not in scope else '') + scope
+    elif ms and (not events or ms['submitted_result_type'] in ('submitted-dependent-proof-claim','submitted-correction-refutation-claim')):
+        loc = ms['manuscript_locator']
+        if ms['submitted_result_type'] == 'submitted-scope-match':
+            note = loc + '. ' + ('A comparison of inert weights only.' if 'Only the last' in ms['claimed_scope']
+                                 else 'Moment coverage documented. Full coverage of all clauses remains unconfirmed.')
+        else:
+            note = (loc + '. ' if loc.startswith(('§','Theorem','Proposition','Coroll')) else '') + ms['claimed_scope']
+    elif i.startswith('SUN19-') and row['statement_comparison']:
+        note = row['statement_comparison']
+    elif events:
+        proof = next((e for e in reversed(events) if e['role'] == 'partial-proof'), events[-1])
+        note = proof['scope']
+        if i.startswith('EARLY-') or i.startswith('DUAL-'):
+            note = ' '.join(e['scope'] for e in events)
+    else:
+        note = row.get('statement_comparison') or 'No matching proof recorded for this source number.'
+    note = re.sub(r';\s+([a-z])', lambda m: '. ' + m[1].upper(), note).replace('; ', '. ')
+    result = safe(note)
+    if i in checks or i == 'EARLY-04':
+        w = checks.get(i, checks['SUN19-099'])
+        at = 'docs/CHECKS.md#' + w['id'].lower()
+        label = 'Domain issue' if w['scope'].startswith('Domain issue') else 'Clause discrepancy'
+        result = link(label + ' · ' + w['parameters'], at) + ' · ' + result
+    if st == 'public-combined-coverage':
+        result += ' ' + link('Derivation', 'docs/AUDIT.md')
+    if i == 'SUN19-076':
+        result += ' ' + link('Checks', 'tools/verify_sun2019.py')
+    return result
+
+
+def entry(row):
+    i = row['id']
+    label = row['original_number']
+    if i.startswith('SUN19-'):
+        label = 'No. ' + label
+    if row.get('entry_type') == 'Extension':
+        label += ' (background)'
+    if i == 'AT-004':
+        label = 'Remark 4.3'
+    head = '**' + link(label, primary_url(row)) + '** · ' + link(i, row_link(i))
+    title = short.get(i, row['topic']).rstrip('.')
+    return [head + '<br>' + safe(title), citations(i), comment(row)]
+
+
+def group_link(source):
+    title = sources[source][0]
+    return link(title, '#' + title.lower().replace(' ', '-'))
+
+
+def make_index():
+    all_rows = main + extra
+    ids = {row['id'] for row in all_rows}
+    assert len(ids) == len(all_rows) and set(history) <= ids and set(submitted) <= ids
+    groups = defaultdict(list)
+    for row in all_rows:
+        groups[row['original_source']].append(row)
+    assert set(sources) == set(groups)
+    primary = set(r['original_source'] for r in main)
+    in_main = [r['id'] for r in main]
+    a = sum(bool(history[i]) for i in in_main)
+    b = sum(i in submitted for i in in_main)
+    both = sum(bool(history[i]) and i in submitted for i in in_main)
+    sections = ['# Supercongruences Atlas',
+        '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
+        'Choose a source below. **The original number opens the paper.** The catalogue ID opens the detailed notes. Each author link leads to a proposed solution or its documented source.',
+        '[Sun’s 100 conjectures](#sun-2019) · [Other collections](#source-index) · [Progress](#progress) · [Supplementary records](#supplementary-records) · [Full data](catalog/combined_progress.csv)',
+        '## Source index']
+    index = []
+    for source in sources:
+        if source not in primary:
+            continue
+        g = groups[source]
+        index.append([group_link(source), len(g), sum(r['baseline_209']=='yes' for r in g),
+                      sum(r['combined_evidence_status']=='no-public-or-submission-match' for r in g),
+                      sum(r['id'] in submitted for r in g)])
+    sections += [table(['Jump to collection','Entries','Previously unmatched','Still unlinked','With MS comparison'], index),
+        '## How to read the proposals',
+        '**Solución propuesta** means a proposed solution. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
+        'Contributions follow the earliest public dates located for each scope. A first deposit can precede the version checked. Equal or incomplete dates leave the relative order unresolved. A link to a remark gives the attribution there when a primary text could not be located. An empty search result does not establish that the problem is open.',
+        '**MS** refers to S. Pineda Montoya and V. Menđušić, [*Supercongruences for Apéry-like sequences and truncated periods*](docs/TRUNCATED_PERIODS.md), 302 pages, reported submitted to HexagonMath on 26 December 2026. The MS links open a statement-level concordance. A public article URL has yet to be verified. The [code deposit](https://doi.org/10.5281/zenodo.25647404) is separate. MS entries follow the dated literature and confer no public priority.',
+        '[Methods and combined proofs](docs/AUDIT.md) · [Exact calculations](docs/CHECKS.md) · [History for Sun 2019](catalog/sun2019_proof_history.csv) · [Other public contributions](catalog/public_proof_history.csv) · [Preprints and code](papers/README.md)']
+    for collection in [True,False]:
+        if not collection:
+            sections.extend(['## Supplementary records',
+                'These records include earlier editions, individual clauses, a remark and two extensions. They are outside the main count. Statements can overlap across editions.',
+                ' · '.join(group_link(s) for s in sources if s not in primary),
+                '[Source list](catalog/supplementary_sources.csv) · [Public contributions](catalog/supplementary_history.csv) · [Extended catalogue](docs/EXTENDED_CATALOG.md)'])
+        for source,(title,author,paper,details) in sources.items():
+            if (source in primary) != collection:
+                continue
+            items = sorted(groups[source], key=by_number)
+            header = author + ' · ' + link(paper, primary_url(items[0]))
+            if details:
+                header += ' · ' + details
+            parts = [items]
+            if source == 'Z.-W. Sun 2019':
+                parts = [items[j:j+25] for j in range(0,len(items),25)]
+                header += '\n\n' + ' · '.join(link(f'{j+1}–{j+25}', f'#sun-2019-{j+1}-to-{j+25}') for j in range(0,len(items),25))
+            sections.extend(['## '+title,header])
+            for j,part in enumerate(parts):
+                if len(parts)>1:
+                    sections.append(f'### Sun 2019 {j*25+1} to {j*25+25}')
+                sections.append(table(['Conjecture and original paper','Solución propuesta / Proposed solution','Scope and comments'], [entry(row) for row in part]))
+                sections.append('[Back to the source index](#source-index) · [Supplementary records](#supplementary-records)')
+    original = [r for r in main if r['baseline_209']=='yes']
+    sun = [r for r in main if r['id'].startswith('SUN19-')]
+    counts = [Counter(r['combined_evidence_status'] for r in g) for g in (main,sun,original)]
+    assert set(counts[0]) <= set(labels)
+    missing = counts[0]['no-public-or-submission-match']
+    cols = [[name,*[cnt[k] for cnt in counts]] for k,name in labels.items()]
+    cols.append(['**Total**',len(main),len(sun),len(original)])
+    nms = sum(i in submitted and submitted[i]['submitted_result_type']=='submitted-proof-claim' for i in in_main)
+    sections.extend(['## Progress',
+        f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} remaining entries, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently.',
+        table(['Evidence displayed in the dashboard','Main entries','Sun 2019','Previously unmatched'],cols),
+        f'The main catalogue includes {a} entries with public records and {b} manuscript comparisons, with {both} entries in both groups. Of the {len(main)-a-b+both} with neither, {len(main)-a-b+both-missing} have an exact check as their only evidence. The {nms} complete proposals attributed to the MS include overlaps with public work. The table above applies one status per row.',
+        'The [2019 paper matrix](catalog/sun2019_papers.csv) compares the 100 numbers with 24 manuscripts. The [230-entry review](catalog/review_230.csv) includes all [209 previously unmatched entries](catalog/pending_209.csv), of which 79 are in the 2019 edition.',
+        '[Unlinked entries](catalog/unlinked.csv) · [Original editions](catalog/public_sources.csv) · [2019 data](catalog/sun2019_progress.csv) · [Other 311 entries](catalog/public_progress.csv) · [Submitted comparisons](catalog/submitted_truncated_periods.csv) · [Partial and conditional deductions](docs/CONDITIONAL.md)',
+        '[Selected public literature](docs/PUBLIC_PROOFS.md) · [27 exact witnesses](catalog/clause_checks.csv) · [Verification scripts](tools/) · [Back to the source index](#source-index)',
+        'To regenerate the tables from the catalogue, run ~python3 tools/render_readme.py~. Use ~--check~ to detect an out-of-date README. Run ~python3 tools/audit_catalog.py~ to verify the underlying register.'.replace('~',chr(96))])
+    return '\n\n'.join(sections)+'\n'
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check',action='store_true')
+    args = parser.parse_args()
+    target = ROOT / 'README.md'
+    result = make_index()
+    if args.check:
+        if target.read_text(encoding='utf8') != result:
+            raise SystemExit('README.md differs from the generated catalogue.')
+    else:
+        target.write_text(result,encoding='utf8')
+    print(f'{len(main)} primary rows, {len(extra)} supplementary records.')
+

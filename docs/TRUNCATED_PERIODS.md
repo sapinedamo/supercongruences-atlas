@@ -15,11 +15,11 @@ Of 411 source entries, 144 have a comparison here. These include 138 in the AT r
 | Combined coverage | 0 | 1 | 0 |
 | Conditional input | 6 | 0 | 0 |
 | Correction refutation claim | 3 | 0 | 0 |
-| Dependent proof claim | 6 | 0 | 6 |
+| Dependent proof claim | 6 | 0 | 7 |
 | Partial open | 0 | 0 | 3 |
-| Partial proof | 5 | 4 | 2 |
-| Proof claim | 76 | 0 | 5 |
-| Scope match | 40 | 1 | 8 |
+| Partial proof | 4 | 4 | 0 |
+| Proof claim | 86 | 0 | 14 |
+| Scope match | 31 | 1 | 0 |
 | Version difference | 2 | 0 | 0 |
 
 The six conditional entries are consequences derived in [this audit](CONDITIONAL.md) using manuscript inputs. The sole combined entry uses the manuscript and two [finite checks](CHECKS.md). Scope comparisons can cover less than the target. The cited code deposit confers no priority for an article.
@@ -114,7 +114,7 @@ See [AT-026](PRIORITY.md#at-026) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.16](https://arxiv.org/abs/1803.10051) · **submitted proof claim**
 
-Debrecen midpoint and cubic symmetry theorems; integral-transfer appendix · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+Theorem 14.5 · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
 
 See [AT-027](PRIORITY.md#at-027) for the public chronology and any arithmetic qualifications.
 
@@ -122,7 +122,7 @@ See [AT-027](PRIORITY.md#at-027) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.17](https://arxiv.org/abs/1803.10051) · **submitted partial proof**
 
-Hesse and weighted W theorems · Ordinary branch (i), not every original clause.
+Theorem 26.1 · Ordinary branch (i), not every original clause.
 
 See [AT-028](PRIORITY.md#at-028) for the public chronology and any arithmetic qualifications.
 
@@ -130,7 +130,7 @@ See [AT-028](PRIORITY.md#at-028) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.20](https://arxiv.org/abs/1803.10051) · **submitted partial proof**
 
-Hesse and weighted W theorems · Ordinary branch (i), not every original clause.
+Theorem 26.1 · Ordinary branch (i), not every original clause.
 
 See [AT-031](PRIORITY.md#at-031) for the public chronology and any arithmetic qualifications.
 
@@ -146,7 +146,7 @@ See [AT-032](PRIORITY.md#at-032) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.24](https://arxiv.org/abs/1803.10051) · **submitted proof claim**
 
-Debrecen midpoint and cubic symmetry theorems; integral-transfer appendix · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+Theorem 14.6 · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
 
 See [AT-035](PRIORITY.md#at-035) for the public chronology and any arithmetic qualifications.
 
@@ -154,7 +154,7 @@ See [AT-035](PRIORITY.md#at-035) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.25](https://arxiv.org/abs/1803.10051) · **submitted proof claim**
 
-Debrecen midpoint and cubic symmetry theorems; integral-transfer appendix · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+Theorem 14.9 · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
 
 See [AT-036](PRIORITY.md#at-036) for the public chronology and any arithmetic qualifications.
 
@@ -162,7 +162,7 @@ See [AT-036](PRIORITY.md#at-036) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.26](https://arxiv.org/abs/1803.10051) · **submitted proof claim**
 
-Debrecen midpoint and cubic symmetry theorems; integral-transfer appendix · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
+Theorem 11.1 · Source concordance identifies these seven items; exact domain and precision remain those in the manuscript.
 
 See [AT-037](PRIORITY.md#at-037) for the public chronology and any arithmetic qualifications.
 
@@ -170,7 +170,7 @@ See [AT-037](PRIORITY.md#at-037) for the public chronology and any arithmetic qu
 
 [Sun 2018 / PMD 2020 · 4.29](https://arxiv.org/abs/1803.10051) · **submitted partial proof**
 
-Weighted W theorem · Second sum; earlier weighted Franel result remains separately credited.
+Theorem 27.1 · Second of nine displays, the weighted W sum at −27 modulo p⁴. The seven subsequent W sums require separate matches.
 
 See [AT-040](PRIORITY.md#at-040) for the public chronology and any arithmetic qualifications.
 
@@ -178,7 +178,7 @@ See [AT-040](PRIORITY.md#at-040) for the public chronology and any arithmetic qu
 
 [Sun 2020-A · 2.4](https://arxiv.org/abs/2004.07172v2) · **submitted proof claim**
 
-Midpoint and universal half-index results · Source conjecture 2.4.
+Theorem 4.7 and Corollary 4.8 · Source conjecture 2.4.
 
 See [AT-044](PRIORITY.md#at-044) for the public chronology and any arithmetic qualifications.
 
@@ -186,7 +186,7 @@ See [AT-044](PRIORITY.md#at-044) for the public chronology and any arithmetic qu
 
 [Sun 2020-A · 3.3](https://arxiv.org/abs/2004.07172v2) · **submitted proof claim**
 
-Central convolution theorem · Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
+Theorem 2.1 for V · Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
 
 See [AT-050](PRIORITY.md#at-050) for the public chronology and any arithmetic qualifications.
 
@@ -194,55 +194,55 @@ See [AT-050](PRIORITY.md#at-050) for the public chronology and any arithmetic qu
 
 [Sun 2020-A · 3.4](https://arxiv.org/abs/2004.07172v2) · **submitted proof claim**
 
-Central convolution theorem · Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
+Theorem 2.1 for U · Cubic divisibility at odd primes, extra digit at p≥5; not a claim of first proof.
 
 See [AT-051](PRIORITY.md#at-051) for the public chronology and any arithmetic qualifications.
 
 ### AT-052
 
-[Sun 2020-B · 3.1](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 3.1](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Cubic point and transfer results · Listed in manuscript concordance; compare all original branches.
+Theorem 15.2 · The three bases −27, 3 and 243 in both classes modulo 3.
 
 See [AT-052](PRIORITY.md#at-052) for the public chronology and any arithmetic qualifications.
 
 ### AT-053
 
-[Sun 2020-B · 3.2](https://arxiv.org/abs/2005.02081v2) · **submitted partial proof**
+[Sun 2020-B · 3.2](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Ordinary split evaluations · Explicitly all split evaluations; other branches not assigned full coverage here.
+Propositions 15.4, 15.7 and 15.8 · The split cases are in 15.4. The two inert calculations complete the original formulas.
 
 See [AT-053](PRIORITY.md#at-053) for the public chronology and any arithmetic qualifications.
 
 ### AT-054
 
-[Sun 2020-B · 3.3](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 3.3](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-CM transfer and complementary evaluation propositions · Source concordance maps these numbers; hypotheses, domains and clause-level coverage to be verified.
+Theorem 15.2 · The first moment at 243 vanishes modulo p² for p ≡ 1 mod 3.
 
 See [AT-054](PRIORITY.md#at-054) for the public chronology and any arithmetic qualifications.
 
 ### AT-055
 
-[Sun 2020-B · 3.4](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 3.4](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-CM transfer and complementary evaluation propositions · Source concordance maps these numbers; hypotheses, domains and clause-level coverage to be verified.
+Theorem 5.1, table 1, e=3 · All eleven parameters at primes not dividing m(108−m).
 
 See [AT-055](PRIORITY.md#at-055) for the public chronology and any arithmetic qualifications.
 
 ### AT-056
 
-[Sun 2020-B · 3.5](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 3.5](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-CM transfer and complementary evaluation propositions · Source concordance maps these numbers; hypotheses, domains and clause-level coverage to be verified.
+Theorem 5.1, table 1, e=4 · All fourteen parameters at primes not dividing m(256−m).
 
 See [AT-056](PRIORITY.md#at-056) for the public chronology and any arithmetic qualifications.
 
 ### AT-057
 
-[Sun 2020-B · 3.6](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 3.6](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-CM transfer and complementary evaluation propositions · Source concordance maps these numbers; hypotheses, domains and clause-level coverage to be verified.
+Theorem 5.1, table 1, e=6 · All eleven parameters at primes not dividing m(1728−m).
 
 See [AT-057](PRIORITY.md#at-057) for the public chronology and any arithmetic qualifications.
 
@@ -250,7 +250,7 @@ See [AT-057](PRIORITY.md#at-057) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.1](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Four complementary parameters · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+Theorem 3.1 and the Bernoulli evaluation · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
 
 See [AT-063](PRIORITY.md#at-063) for the public chronology and any arithmetic qualifications.
 
@@ -258,7 +258,7 @@ See [AT-063](PRIORITY.md#at-063) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.2](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Four complementary parameters · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+Theorem 3.1 and the Bernoulli evaluation · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
 
 See [AT-064](PRIORITY.md#at-064) for the public chronology and any arithmetic qualifications.
 
@@ -266,39 +266,39 @@ See [AT-064](PRIORITY.md#at-064) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.3](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-V_n table modulo p³ · Explicitly states source 4.3 and 4.9 hold.
+Theorem 16.3 · Explicitly states source 4.3 and 4.9 hold.
 
 See [AT-065](PRIORITY.md#at-065) for the public chronology and any arithmetic qualifications.
 
 ### AT-066
 
-[Sun 2020-B · 4.4](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 4.4](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Inert and CM corollaries, fourth and seventh evaluations · Source concordance; check each original clause rather than assert complete coverage.
+Corollaries 15.6 and 15.10 · Inert and split evaluations at 3 and 243 modulo p³.
 
 See [AT-066](PRIORITY.md#at-066) for the public chronology and any arithmetic qualifications.
 
 ### AT-067
 
-[Sun 2020-B · 4.5](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 4.5](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Inert and CM corollaries, fourth and seventh evaluations · Source concordance; check each original clause rather than assert complete coverage.
+Propositions 15.7–15.8 and Corollary 15.10 · Inert and split evaluations at 1 and 4096 modulo p³.
 
 See [AT-067](PRIORITY.md#at-067) for the public chronology and any arithmetic qualifications.
 
 ### AT-068
 
-[Sun 2020-B · 4.6](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 4.6](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Inert and CM corollaries, fourth and seventh evaluations · Source concordance; check each original clause rather than assert complete coverage.
+Proposition 15.7 and Corollary 15.10 · Inert and split evaluations at 16 and 256 modulo p³.
 
 See [AT-068](PRIORITY.md#at-068) for the public chronology and any arithmetic qualifications.
 
 ### AT-069
 
-[Sun 2020-B · 4.7](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
+[Sun 2020-B · 4.7](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Inert and CM corollaries, fourth and seventh evaluations · Source concordance; check each original clause rather than assert complete coverage.
+Proposition 15.7 and Corollary 15.10 · Inert and split evaluations at −8 and −512 modulo p³.
 
 See [AT-069](PRIORITY.md#at-069) for the public chronology and any arithmetic qualifications.
 
@@ -306,7 +306,7 @@ See [AT-069](PRIORITY.md#at-069) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.8](https://arxiv.org/abs/2005.02081v2) · **submitted correction refutation claim**
 
-V_n table; original split sign · Reports false split sign and corrected formula; not proof of original conjecture.
+Theorem 16.3 · Reports false split sign and corrected formula; not proof of original conjecture.
 
 See [AT-070](PRIORITY.md#at-070) for the public chronology and any arithmetic qualifications.
 
@@ -314,7 +314,7 @@ See [AT-070](PRIORITY.md#at-070) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.9](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-V_n table modulo p³ · Explicitly states source 4.3 and 4.9 hold.
+Theorem 16.3 · Explicitly states source 4.3 and 4.9 hold.
 
 See [AT-071](PRIORITY.md#at-071) for the public chronology and any arithmetic qualifications.
 
@@ -322,7 +322,7 @@ See [AT-071](PRIORITY.md#at-071) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.10](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Four complementary parameters · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+Theorem 3.1 and the Bernoulli evaluation · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
 
 See [AT-072](PRIORITY.md#at-072) for the public chronology and any arithmetic qualifications.
 
@@ -330,7 +330,7 @@ See [AT-072](PRIORITY.md#at-072) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 4.11](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Four complementary parameters · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
+Theorem 3.1 and the Bernoulli evaluation · Cubic digit at every height where stated; first multipliers specialize to source conjectures; prior work credited.
 
 See [AT-073](PRIORITY.md#at-073) for the public chronology and any arithmetic qualifications.
 
@@ -354,7 +354,7 @@ See [AT-080](PRIORITY.md#at-080) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 5.7](https://arxiv.org/abs/2005.02081v2) · **submitted proof claim**
 
-Catalan third digits and split evaluations at 18 and −36 · Manuscript states both split and inert evaluations complete this statement.
+§§8 and 10, Theorems 8.10 and 10.1 · Manuscript states both split and inert evaluations complete this statement.
 
 See [AT-081](PRIORITY.md#at-081) for the public chronology and any arithmetic qualifications.
 
@@ -362,7 +362,7 @@ See [AT-081](PRIORITY.md#at-081) for the public chronology and any arithmetic qu
 
 [Sun 2020-B · 5.8](https://arxiv.org/abs/2005.02081v2) · **submitted scope match**
 
-Base 9, split and inert third-digit results · Earlier statement differs from published AIMS 3.4; do not merge.
+§9 and §31.2, version comparison · Earlier statement differs from published AIMS 3.4; do not merge.
 
 See [AT-082](PRIORITY.md#at-082) for the public chronology and any arithmetic qualifications.
 
@@ -402,7 +402,7 @@ See [AT-117](PRIORITY.md#at-117) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.2](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-118](PRIORITY.md#at-118) for the public chronology and any arithmetic qualifications.
 
@@ -410,7 +410,7 @@ See [AT-118](PRIORITY.md#at-118) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.3](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-119](PRIORITY.md#at-119) for the public chronology and any arithmetic qualifications.
 
@@ -418,7 +418,7 @@ See [AT-119](PRIORITY.md#at-119) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.4](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-120](PRIORITY.md#at-120) for the public chronology and any arithmetic qualifications.
 
@@ -434,7 +434,7 @@ See [AT-121](PRIORITY.md#at-121) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.6](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-122](PRIORITY.md#at-122) for the public chronology and any arithmetic qualifications.
 
@@ -442,7 +442,7 @@ See [AT-122](PRIORITY.md#at-122) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.7](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-123](PRIORITY.md#at-123) for the public chronology and any arithmetic qualifications.
 
@@ -450,7 +450,7 @@ See [AT-123](PRIORITY.md#at-123) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.8](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-124](PRIORITY.md#at-124) for the public chronology and any arithmetic qualifications.
 
@@ -458,7 +458,7 @@ See [AT-124](PRIORITY.md#at-124) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.9](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-125](PRIORITY.md#at-125) for the public chronology and any arithmetic qualifications.
 
@@ -474,7 +474,7 @@ See [AT-126](PRIORITY.md#at-126) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.11](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-127](PRIORITY.md#at-127) for the public chronology and any arithmetic qualifications.
 
@@ -482,7 +482,7 @@ See [AT-127](PRIORITY.md#at-127) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.12](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-128](PRIORITY.md#at-128) for the public chronology and any arithmetic qualifications.
 
@@ -498,7 +498,7 @@ See [AT-129](PRIORITY.md#at-129) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.14](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-130](PRIORITY.md#at-130) for the public chronology and any arithmetic qualifications.
 
@@ -506,7 +506,7 @@ See [AT-130](PRIORITY.md#at-130) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.15](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-131](PRIORITY.md#at-131) for the public chronology and any arithmetic qualifications.
 
@@ -514,7 +514,7 @@ See [AT-131](PRIORITY.md#at-131) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.16](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-132](PRIORITY.md#at-132) for the public chronology and any arithmetic qualifications.
 
@@ -522,7 +522,7 @@ See [AT-132](PRIORITY.md#at-132) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.17](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-133](PRIORITY.md#at-133) for the public chronology and any arithmetic qualifications.
 
@@ -530,7 +530,7 @@ See [AT-133](PRIORITY.md#at-133) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.18](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-134](PRIORITY.md#at-134) for the public chronology and any arithmetic qualifications.
 
@@ -538,7 +538,7 @@ See [AT-134](PRIORITY.md#at-134) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.19](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-G_n propositions and theorem · Original preprint G_n statements, not conflated with journal numbering.
+Proposition 4.4 · Original preprint G_n statements, not conflated with journal numbering.
 
 See [AT-135](PRIORITY.md#at-135) for the public chronology and any arithmetic qualifications.
 
@@ -546,7 +546,7 @@ See [AT-135](PRIORITY.md#at-135) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.20](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-G_n propositions and theorem · Original preprint G_n statements, not conflated with journal numbering.
+Theorem 4.5 · Original preprint G_n statements, not conflated with journal numbering.
 
 See [AT-136](PRIORITY.md#at-136) for the public chronology and any arithmetic qualifications.
 
@@ -554,7 +554,7 @@ See [AT-136](PRIORITY.md#at-136) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.21](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-G_n propositions and theorem · Original preprint G_n statements, not conflated with journal numbering.
+Theorem 4.5 · Original preprint G_n statements, not conflated with journal numbering.
 
 See [AT-137](PRIORITY.md#at-137) for the public chronology and any arithmetic qualifications.
 
@@ -562,7 +562,7 @@ See [AT-137](PRIORITY.md#at-137) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.22](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-G_n propositions and theorem · Original preprint G_n statements, not conflated with journal numbering.
+Theorem 4.5 · Original preprint G_n statements, not conflated with journal numbering.
 
 See [AT-138](PRIORITY.md#at-138) for the public chronology and any arithmetic qualifications.
 
@@ -570,7 +570,7 @@ See [AT-138](PRIORITY.md#at-138) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.23](https://arxiv.org/abs/2007.12042v4) · **submitted correction refutation claim**
 
-Corrected G_n corollary · Manuscript reports counterexample and corrected coefficients.
+Corollary 4.6, corrected version · Manuscript reports counterexample and corrected coefficients.
 
 See [AT-139](PRIORITY.md#at-139) for the public chronology and any arithmetic qualifications.
 
@@ -578,7 +578,7 @@ See [AT-139](PRIORITY.md#at-139) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.24](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-140](PRIORITY.md#at-140) for the public chronology and any arithmetic qualifications.
 
@@ -586,7 +586,7 @@ See [AT-140](PRIORITY.md#at-140) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.25](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-141](PRIORITY.md#at-141) for the public chronology and any arithmetic qualifications.
 
@@ -594,7 +594,7 @@ See [AT-141](PRIORITY.md#at-141) for the public chronology and any arithmetic qu
 
 [Sun 2020-C · 3.26](https://arxiv.org/abs/2007.12042v4) · **submitted proof claim**
 
-Weighted six-sequence table, preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
+Theorem 4.1, table (4.7) and preprint comparison · Manuscript states same formulas imply these source versions; 3.3 restricted domain and 3.26 inert assertion reduced to original modulus p.
 
 See [AT-142](PRIORITY.md#at-142) for the public chronology and any arithmetic qualifications.
 
@@ -642,7 +642,7 @@ See [AT-177](PRIORITY.md#at-177) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.2](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Apéry moment theorem · The moment concordance identifies this entry; check entire original scope.
+Theorem 14.2 · The moment concordance identifies this entry; check entire original scope.
 
 See [AT-179](PRIORITY.md#at-179) for the public chronology and any arithmetic qualifications.
 
@@ -666,7 +666,7 @@ See [AT-181](PRIORITY.md#at-181) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.8](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-185](PRIORITY.md#at-185) for the public chronology and any arithmetic qualifications.
 
@@ -674,7 +674,7 @@ See [AT-185](PRIORITY.md#at-185) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.9](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-186](PRIORITY.md#at-186) for the public chronology and any arithmetic qualifications.
 
@@ -682,7 +682,7 @@ See [AT-186](PRIORITY.md#at-186) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.10](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-187](PRIORITY.md#at-187) for the public chronology and any arithmetic qualifications.
 
@@ -690,7 +690,7 @@ See [AT-187](PRIORITY.md#at-187) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.11](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-188](PRIORITY.md#at-188) for the public chronology and any arithmetic qualifications.
 
@@ -698,7 +698,7 @@ See [AT-188](PRIORITY.md#at-188) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.12](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-189](PRIORITY.md#at-189) for the public chronology and any arithmetic qualifications.
 
@@ -714,7 +714,7 @@ See [AT-190](PRIORITY.md#at-190) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.14](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-191](PRIORITY.md#at-191) for the public chronology and any arithmetic qualifications.
 
@@ -722,7 +722,7 @@ See [AT-191](PRIORITY.md#at-191) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.15](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Debrecen moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.7 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-192](PRIORITY.md#at-192) for the public chronology and any arithmetic qualifications.
 
@@ -730,7 +730,7 @@ See [AT-192](PRIORITY.md#at-192) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.17](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-T moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.8 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-194](PRIORITY.md#at-194) for the public chronology and any arithmetic qualifications.
 
@@ -738,7 +738,7 @@ See [AT-194](PRIORITY.md#at-194) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.18](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-T moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.8 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-195](PRIORITY.md#at-195) for the public chronology and any arithmetic qualifications.
 
@@ -746,7 +746,7 @@ See [AT-195](PRIORITY.md#at-195) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.19](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-T moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.8 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-196](PRIORITY.md#at-196) for the public chronology and any arithmetic qualifications.
 
@@ -754,7 +754,7 @@ See [AT-196](PRIORITY.md#at-196) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.20](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-T moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 14.8 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-197](PRIORITY.md#at-197) for the public chronology and any arithmetic qualifications.
 
@@ -762,7 +762,7 @@ See [AT-197](PRIORITY.md#at-197) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.21](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-V moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 16.4 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-198](PRIORITY.md#at-198) for the public chronology and any arithmetic qualifications.
 
@@ -770,7 +770,7 @@ See [AT-198](PRIORITY.md#at-198) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.22](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-V moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 16.4 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-199](PRIORITY.md#at-199) for the public chronology and any arithmetic qualifications.
 
@@ -778,7 +778,7 @@ See [AT-199](PRIORITY.md#at-199) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.23](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-V moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 16.4 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-200](PRIORITY.md#at-200) for the public chronology and any arithmetic qualifications.
 
@@ -786,7 +786,7 @@ See [AT-200](PRIORITY.md#at-200) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.24](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moments and fourth-digit theorem · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+Proposition 15.11 and Theorems 15.13, 17.1 · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
 
 See [AT-201](PRIORITY.md#at-201) for the public chronology and any arithmetic qualifications.
 
@@ -794,7 +794,7 @@ See [AT-201](PRIORITY.md#at-201) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.25](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moments and fourth-digit theorem · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+Proposition 15.11 and Theorems 15.13, 17.1 · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
 
 See [AT-202](PRIORITY.md#at-202) for the public chronology and any arithmetic qualifications.
 
@@ -802,7 +802,7 @@ See [AT-202](PRIORITY.md#at-202) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.26](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-V moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 16.4 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-203](PRIORITY.md#at-203) for the public chronology and any arithmetic qualifications.
 
@@ -810,7 +810,7 @@ See [AT-203](PRIORITY.md#at-203) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.27](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moment theorem · Includes affine part; full original scope to be matched.
+Theorem 15.13 · Includes affine part; full original scope to be matched.
 
 See [AT-204](PRIORITY.md#at-204) for the public chronology and any arithmetic qualifications.
 
@@ -818,7 +818,7 @@ See [AT-204](PRIORITY.md#at-204) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.28](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moment theorem · Includes affine part; full original scope to be matched.
+Theorem 15.13 · Includes affine part; full original scope to be matched.
 
 See [AT-205](PRIORITY.md#at-205) for the public chronology and any arithmetic qualifications.
 
@@ -826,7 +826,7 @@ See [AT-205](PRIORITY.md#at-205) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.29](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moments and fourth-digit theorem · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+Proposition 15.12 and Theorems 15.13, 17.1 · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
 
 See [AT-206](PRIORITY.md#at-206) for the public chronology and any arithmetic qualifications.
 
@@ -834,7 +834,7 @@ See [AT-206](PRIORITY.md#at-206) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.30](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moments and fourth-digit theorem · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+Proposition 15.12 and Theorems 15.13, 17.1 · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
 
 See [AT-207](PRIORITY.md#at-207) for the public chronology and any arithmetic qualifications.
 
@@ -842,7 +842,7 @@ See [AT-207](PRIORITY.md#at-207) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.31](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moments and fourth-digit theorem · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+Proposition 15.12 and Theorems 15.13, 17.1 · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
 
 See [AT-208](PRIORITY.md#at-208) for the public chronology and any arithmetic qualifications.
 
@@ -850,7 +850,7 @@ See [AT-208](PRIORITY.md#at-208) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.32](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-Paired moments and fourth-digit theorem · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
+Proposition 15.12 and Theorems 15.13, 17.1 · Second/third moments and affine p⁴ claims explicitly mapped; verify each complete original statement.
 
 See [AT-209](PRIORITY.md#at-209) for the public chronology and any arithmetic qualifications.
 
@@ -858,7 +858,7 @@ See [AT-209](PRIORITY.md#at-209) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.33](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-V moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 16.4 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-210](PRIORITY.md#at-210) for the public chronology and any arithmetic qualifications.
 
@@ -866,7 +866,7 @@ See [AT-210](PRIORITY.md#at-210) for the public chronology and any arithmetic qu
 
 [Sun 2021 · 3.34](https://arxiv.org/abs/2111.04538v2) · **submitted scope match**
 
-V moment theorem · Second and third moments explicitly mapped; all-clause audit not asserted.
+Theorem 16.4 · Second and third moments explicitly mapped; all-clause audit not asserted.
 
 See [AT-211](PRIORITY.md#at-211) for the public chronology and any arithmetic qualifications.
 
@@ -890,7 +890,7 @@ See [AT-213](PRIORITY.md#at-213) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 3.3](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Catalan-weighted and unweighted evaluations at 9,18,−36 · Split and inert third digits; manuscript distinguishes 2020-B versions.
+§§8 and 10, Theorems 8.10 and 10.1 · Split and inert third digits; manuscript distinguishes 2020-B versions.
 
 See [AT-214](PRIORITY.md#at-214) for the public chronology and any arithmetic qualifications.
 
@@ -898,7 +898,7 @@ See [AT-214](PRIORITY.md#at-214) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 3.4](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Catalan-weighted and unweighted evaluations at 9,18,−36 · Split and inert third digits; manuscript distinguishes 2020-B versions.
+(X8) and Theorems 9.1, 9.2 and 9.5 · Split and inert third digits; manuscript distinguishes 2020-B versions.
 
 See [AT-215](PRIORITY.md#at-215) for the public chronology and any arithmetic qualifications.
 
@@ -954,7 +954,7 @@ See [AT-260](PRIORITY.md#at-260) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.1](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Theorem 4.9, p. 35 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.9, p. 35 · Theorem 4.9 covers the original journal row at 16, both weights.
 
 See [AT-273](PRIORITY.md#at-273) for the public chronology and any arithmetic qualifications.
 
@@ -962,7 +962,7 @@ See [AT-273](PRIORITY.md#at-273) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.2](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-274](PRIORITY.md#at-274) for the public chronology and any arithmetic qualifications.
 
@@ -970,7 +970,7 @@ See [AT-274](PRIORITY.md#at-274) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.3](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-275](PRIORITY.md#at-275) for the public chronology and any arithmetic qualifications.
 
@@ -978,7 +978,7 @@ See [AT-275](PRIORITY.md#at-275) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.4](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-276](PRIORITY.md#at-276) for the public chronology and any arithmetic qualifications.
 
@@ -986,7 +986,7 @@ See [AT-276](PRIORITY.md#at-276) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.5](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Theorem 4.9, p. 35 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.9, p. 35 · Theorem 4.9 covers the original journal row at −12 for p>3.
 
 See [AT-277](PRIORITY.md#at-277) for the public chronology and any arithmetic qualifications.
 
@@ -994,7 +994,7 @@ See [AT-277](PRIORITY.md#at-277) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.6](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-278](PRIORITY.md#at-278) for the public chronology and any arithmetic qualifications.
 
@@ -1002,7 +1002,7 @@ See [AT-278](PRIORITY.md#at-278) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.7](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-279](PRIORITY.md#at-279) for the public chronology and any arithmetic qualifications.
 
@@ -1010,7 +1010,7 @@ See [AT-279](PRIORITY.md#at-279) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.8](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-280](PRIORITY.md#at-280) for the public chronology and any arithmetic qualifications.
 
@@ -1018,7 +1018,7 @@ See [AT-280](PRIORITY.md#at-280) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.9](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-281](PRIORITY.md#at-281) for the public chronology and any arithmetic qualifications.
 
@@ -1026,7 +1026,7 @@ See [AT-281](PRIORITY.md#at-281) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.10](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-282](PRIORITY.md#at-282) for the public chronology and any arithmetic qualifications.
 
@@ -1034,7 +1034,7 @@ See [AT-282](PRIORITY.md#at-282) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.11](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-283](PRIORITY.md#at-283) for the public chronology and any arithmetic qualifications.
 
@@ -1042,7 +1042,7 @@ See [AT-283](PRIORITY.md#at-283) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.12](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-284](PRIORITY.md#at-284) for the public chronology and any arithmetic qualifications.
 
@@ -1050,7 +1050,7 @@ See [AT-284](PRIORITY.md#at-284) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.13](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-285](PRIORITY.md#at-285) for the public chronology and any arithmetic qualifications.
 
@@ -1058,7 +1058,7 @@ See [AT-285](PRIORITY.md#at-285) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.14](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-286](PRIORITY.md#at-286) for the public chronology and any arithmetic qualifications.
 
@@ -1066,7 +1066,7 @@ See [AT-286](PRIORITY.md#at-286) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.15](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-287](PRIORITY.md#at-287) for the public chronology and any arithmetic qualifications.
 
@@ -1074,7 +1074,7 @@ See [AT-287](PRIORITY.md#at-287) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.16](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-288](PRIORITY.md#at-288) for the public chronology and any arithmetic qualifications.
 
@@ -1082,7 +1082,7 @@ See [AT-288](PRIORITY.md#at-288) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.17](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-289](PRIORITY.md#at-289) for the public chronology and any arithmetic qualifications.
 
@@ -1090,7 +1090,7 @@ See [AT-289](PRIORITY.md#at-289) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.18](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-290](PRIORITY.md#at-290) for the public chronology and any arithmetic qualifications.
 
@@ -1098,7 +1098,7 @@ See [AT-290](PRIORITY.md#at-290) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.19](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-291](PRIORITY.md#at-291) for the public chronology and any arithmetic qualifications.
 
@@ -1106,7 +1106,7 @@ See [AT-291](PRIORITY.md#at-291) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.20](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-292](PRIORITY.md#at-292) for the public chronology and any arithmetic qualifications.
 
@@ -1114,7 +1114,7 @@ See [AT-292](PRIORITY.md#at-292) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.21](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-293](PRIORITY.md#at-293) for the public chronology and any arithmetic qualifications.
 
@@ -1122,7 +1122,7 @@ See [AT-293](PRIORITY.md#at-293) for the public chronology and any arithmetic qu
 
 [Sun 2022 / AIMS · 6.22](https://doi.org/10.3934/math.2022153) · **submitted proof claim**
 
-Weighted six-sequence theorems · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
+Theorem 4.1 · 6.2–6.4,6.6–6.22 stated on original domains and precisions; 6.1 and 6.5 separate theorem; journal version.
 
 See [AT-294](PRIORITY.md#at-294) for the public chronology and any arithmetic qualifications.
 
@@ -1195,69 +1195,71 @@ See [SUN19-076](SUN2019.md#sun19-076) for the public chronology and any arithmet
 
 ### EXT-R26-01
 
-[Z.-H. Sun 2015 · 6.1](https://arxiv.org/abs/1302.1715v8) · **submitted partial proof**
+[Z.-H. Sun 2015 · 6.1](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Ordinary Domb comparisons · Ordinary comparisons at specified moduli; not classified as complete original scope.
+§28.13 · All ordinary classes specified in 6.1 at bases 1, 64 and −27, modulo p³.
 
 ### EXT-R26-02
 
-[Z.-H. Sun 2015 · 6.2](https://arxiv.org/abs/1302.1715v8) · **submitted partial proof**
+[Z.-H. Sun 2015 · 6.2](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Ordinary Domb comparisons · Ordinary comparisons at specified moduli; not classified as complete original scope.
+§28.13 · Both specified ordinary comparisons at Domb bases −8 and 8, modulo p³.
 
 ### EXT-R26-03
 
-[Z.-H. Sun 2015 · 6.3](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.3](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Domb trace · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+Theorem 7.1 and (D2) · The trace identity, split evaluations and (D2) supply the Domb comparisons.
 
 ### EXT-R26-04
 
-[Z.-H. Sun 2015 · 6.4](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.4](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Level-six fibres · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+§28.14 · All specified representations and the zero classes for the pair at 36 and 9.
 
 ### EXT-R26-05
 
-[Z.-H. Sun 2015 · 6.5](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.5](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Level-six fibres · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+§28.14 · The three sums at 100, 1 and 81, with direct checks at 13 and 47.
 
 ### EXT-R26-06
 
-[Z.-H. Sun 2015 · 6.6](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.6](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Level-six fibres · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+§28.14 · The three sums at −12, −3 and −27 on the two split classes and the zero classes.
 
 ### EXT-R26-07
 
-[Z.-H. Sun 2015 · 6.7](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.7](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Level-six fibres · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+§28.14 · The evaluation of b at −9 in both classes modulo 3.
 
 ### EXT-R26-08
 
-[Z.-H. Sun 2015 · 6.8](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.8](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Six linear weights · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+§28.15 · Six linear weights modulo p³, using five earlier evaluations and an additional argument at 9.
+
+J.-C. Liu, 2020, bases 81, 1 and −9 https://arxiv.org/abs/2008.06675 and G.-S. Mao and Z.-K. Zhao, 2025, bases −27 and −3 https://doi.org/10.1007/s11464-024-0111-8
 
 ### EXT-R26-09
 
-[Z.-H. Sun 2015 · 6.9](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.9](https://arxiv.org/abs/1302.1715v8) · **submitted dependent proof claim**
 
-Cubic corollary · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+Corollary 28.4 · Vanishing at 1458 for p ≡ 5 mod 6, subject to the cited transfer comparison.
 
 ### EXT-R26-10
 
-[Z.-H. Sun 2015 · 6.10](https://arxiv.org/abs/1302.1715v8) · **submitted scope match**
+[Z.-H. Sun 2015 · 6.10](https://arxiv.org/abs/1302.1715v8) · **submitted proof claim**
 
-Franel fourth-digit theorem · The manuscript gives a numbered concordance; compare exact hypotheses and branches.
+Theorem 6.1 · The fourth Franel numbers and the −27 cubic comparison for p>3, including 5.
 
 ### EXT-R26-11
 
 [Z.-H. Sun 2015 · 6.11](https://arxiv.org/abs/1302.1715v8) · **submitted dependent proof claim**
 
-Sextic CM block theorem · Six sextic parameter rows; assumes cited transfer and crystalline comparisons.
+Theorem 28.1, rows 1–6 · Six sextic parameter rows; assumes cited transfer and crystalline comparisons.
 
 Z.-H. Sun, 2026, split rows: https://arxiv.org/abs/2611.16834v1
 
@@ -1265,7 +1267,7 @@ Z.-H. Sun, 2026, split rows: https://arxiv.org/abs/2611.16834v1
 
 [Z.-W. Sun, Open Conjectures (2011 v59) · A9](https://arxiv.org/abs/0911.5665v59) · **submitted dependent proof claim**
 
-Sextic CM block theorem and denominator calculations · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
 
 Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
@@ -1273,7 +1275,7 @@ Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
 [Z.-W. Sun, Open Conjectures (2011 v59) · A10](https://arxiv.org/abs/0911.5665v59) · **submitted dependent proof claim**
 
-Sextic CM block theorem and denominator calculations · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
 
 Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
@@ -1281,7 +1283,7 @@ Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
 [Z.-W. Sun, Open Conjectures (2011 v59) · A11](https://arxiv.org/abs/0911.5665v59) · **submitted dependent proof claim**
 
-Sextic CM block theorem and denominator calculations · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
 
 Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
@@ -1289,7 +1291,7 @@ Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
 [Z.-W. Sun, Open Conjectures (2011 v59) · A12](https://arxiv.org/abs/0911.5665v59) · **submitted dependent proof claim**
 
-Sextic CM block theorem and denominator calculations · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
 
 Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
@@ -1297,13 +1299,13 @@ Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
 
 [Z.-W. Sun, Open Conjectures (2011 v59) · Remark after A10](https://arxiv.org/abs/0911.5665v59) · **submitted dependent proof claim**
 
-Sextic CM block theorem · Additional parameter in the source remark; not a distinct numbered conjecture.
+Theorem 28.1 · Additional parameter in the source remark; not a distinct numbered conjecture.
 
 ### EXT-R26-17
 
 [Z.-W. Sun, Open Conjectures (2011 v59) · A26](https://arxiv.org/abs/0911.5665v59) · **submitted proof claim**
 
-Theorem A: weighted sextic sum at every prime-power height · Reports weighted congruence for all odd prime powers, exact denominator for n>1; unweighted part credited to earlier results, not new priority.
+Theorem A and Proposition 28.14 · Reports weighted congruence for all odd prime powers, exact denominator for n>1; unweighted part credited to earlier results, not new priority.
 
 Z.-H. Sun, 2013, partial CM evaluation https://doi.org/10.4064/aa159-2-6; G.-S. Mao, 2019 deposit / 2024 journal, full-truncation input https://arxiv.org/abs/1910.09983; Z.-H. Sun and D. Ye, 2024 https://arxiv.org/abs/2408.09776v4; Z.-H. Sun, 2026 split weighted mod p³ https://arxiv.org/abs/2611.16834v1
 
@@ -1311,7 +1313,7 @@ Z.-H. Sun, 2013, partial CM evaluation https://doi.org/10.4064/aa159-2-6; G.-S. 
 
 [H. Swisher 2015 · E.3](https://arxiv.org/abs/1504.01028) · **submitted proof claim**
 
-Periodic cutoffs corollary · Reports all stated prime classes, later extension of earlier cases; do not claim first proof of ordinary branch.
+Corollary 29.4 · Reports all stated prime classes, later extension of earlier cases; do not claim first proof of ordinary branch.
 
 V. J. W. Guo and W. Zudilin, 2020 deposit / 2021 article, ordinary class https://arxiv.org/abs/2001.02311; V. J. W. Guo and C. Wang, 2025, height-one refinement https://arxiv.org/abs/2501.09626
 
@@ -1319,7 +1321,7 @@ V. J. W. Guo and W. Zudilin, 2020 deposit / 2021 article, ordinary class https:/
 
 [H. Swisher 2015 · F.3](https://arxiv.org/abs/1504.01028) · **submitted proof claim**
 
-Periodic cutoffs corollary · Reports all stated prime classes, later extension of earlier cases; do not claim first proof of ordinary branch.
+Corollary 29.4 · Reports all stated prime classes, later extension of earlier cases; do not claim first proof of ordinary branch.
 
 V. J. W. Guo and W. Zudilin, 2020 deposit / 2021 article, ordinary class https://arxiv.org/abs/2001.02311; V. J. W. Guo and C. Wang, 2025, height-one refinement https://arxiv.org/abs/2501.09626
 
@@ -1327,28 +1329,28 @@ V. J. W. Guo and W. Zudilin, 2020 deposit / 2021 article, ordinary class https:/
 
 [Swisher extension · SW-shifts](https://arxiv.org/abs/1504.01028) · **submitted proof claim**
 
-Theorem B: translated valuations · Bounded-degree valuation law at fixed p≡5 mod 6 for all nonnegative shifts and heights; simple cubic form requires unit condition.
+Theorem 29.14 · Bounded-degree valuation law at fixed p≡5 mod 6 for all nonnegative shifts and heights; simple cubic form requires unit condition.
 
 ### EXT-R26-21
 
 [Swisher extension · SW-unit](https://arxiv.org/abs/1504.01028) · **submitted partial open**
 
-Theorem C: component at weight two · Class-group and local-power equivalences; universal nonvanishing remains open.
+Theorem C and §29 · Class-group and local-power equivalences; universal nonvanishing remains open.
 
 ### EXT-R26-22
 
 [Cui–Gu–Tang 2024 · 1.4](https://doi.org/10.1017/S0013091524000294) · **submitted proof claim**
 
-Theorem E: three progressions · Reports three bounds at every height, sharp for n=0.
+Theorem 30.1 · Reports three bounds at every height, sharp for n=0.
 
 ### EXT-R26-23
 
 [Beckwith et al. 2022/2023 · 1.6](https://arxiv.org/abs/2206.11779v1) · **submitted partial open**
 
-Auxiliary prime theorems · Finite tests, exceptional-prime count and specified ranges; global exclusion remains open.
+Theorems 19.9–19.16 · Finite tests, exceptional-prime count and specified ranges; global exclusion remains open.
 
 ### EXT-R26-24
 
 [Almkvist–Zudilin equality · IV-C / 1.1](https://hexagonmath.org/2612.08046v1) · **submitted partial open**
 
-Balanced ternary estimates and finiteness criteria · General uniqueness remains open; conditional finiteness and digit restrictions only.
+Corollary 21.3 and Theorems 21.6–21.12 · General uniqueness remains open; conditional finiteness and digit restrictions only.
