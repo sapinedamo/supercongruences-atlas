@@ -338,7 +338,7 @@ def make_index():
                       sum(r['id'] in submitted for r in g)])
     sections += [table(['Jump to collection','Entries','Previously unmatched','Still unlinked','With MS comparison'], index),
         '## How to read the proposals',
-        '**Solución propuesta** means a proposed solution. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
+        'The **Proposed solution** column records claims and contributions at their documented scope. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
         'Contributions follow the earliest public dates located for each scope. A first deposit can precede the version checked. Equal or incomplete dates leave the relative order unresolved. A link to a remark gives the attribution there when a primary text could not be located. An empty search result does not establish that the problem is open.',
         '**MS** refers to S. Pineda Montoya and V. Menđušić, [*Supercongruences for Apéry-like sequences and truncated periods*](docs/TRUNCATED_PERIODS.md), 302 pages, reported submitted to HexagonMath on 26 December 2026. The MS links open a statement-level concordance. A public article URL has yet to be verified. The [code deposit](https://doi.org/10.5281/zenodo.25647404) is separate. MS entries follow the dated literature and confer no public priority.',
         '[Methods and combined proofs](docs/AUDIT.md) · [Exact calculations](docs/CHECKS.md) · [History for Sun 2019](catalog/sun2019_proof_history.csv) · [Other public contributions](catalog/public_proof_history.csv) · [Preprints and code](papers/README.md)']
@@ -363,7 +363,7 @@ def make_index():
             for j,part in enumerate(parts):
                 if len(parts)>1:
                     sections.append(f'### Sun 2019 {j*25+1} to {j*25+25}')
-                sections.append(table(['Conjecture and original paper','Solución propuesta / Proposed solution','Scope and comments'], [entry(row) for row in part]))
+                sections.append(table(['Conjecture and original paper','Proposed solution','Scope and comments'], [entry(row) for row in part]))
                 sections.append('[Back to the source index](#source-index) · [Supplementary records](#supplementary-records)')
     original = [r for r in main if r['baseline_209']=='yes']
     sun = [r for r in main if r['id'].startswith('SUN19-')]

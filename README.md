@@ -23,7 +23,7 @@ Choose a source below. **The original number opens the paper.** The catalogue ID
 
 ## How to read the proposals
 
-**Solución propuesta** means a proposed solution. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.
+The **Proposed solution** column records claims and contributions at their documented scope. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.
 
 Contributions follow the earliest public dates located for each scope. A first deposit can precede the version checked. Equal or incomplete dates leave the relative order unresolved. A link to a remark gives the attribution there when a primary text could not be located. An empty search result does not establish that the problem is open.
 
@@ -39,7 +39,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences](https://doi.org/10.3969/j.issn.
 
 ### Sun 2019 1 to 25
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[No. 1](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-001](docs/SUN2019.md#sun19-001)<br>Morley primality criterion | No confirmed proposal<br>[Christian Aebi (2013-06-09)](https://arxiv.org/abs/1306.2005) · Related | An order-two pseudoprime criterion leaves the composite converse modulo n³ undecided. |
 | **[No. 2](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-002](docs/SUN2019.md#sun19-002)<br>Multinomial sums and p-adic integrality | [N. Strauss, J. Shallit, D. Zagier (1992)](https://people.mpim-bonn.mpg.de/zagier/files/amm/99/fulltext.pdf#page=2) · Partial<br>[Zhi-Wei Sun (2010-12-14)](https://arxiv.org/abs/1012.3141) · Related | For p=3 the multinomial is a central binomial. The valuation theorem gives (i) and (ii) there. Other primes and the range-dependent residues in (iii) remain separate. |
@@ -71,7 +71,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences](https://doi.org/10.3969/j.issn.
 
 ### Sun 2019 26 to 50
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[No. 26](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-026](docs/SUN2019.md#sun19-026)<br>Triple binomial products at 8 | [Zhi-Hong Sun (2012-12-23)](https://doi.org/10.1016/j.jnt.2012.10.001) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#sun19-026) · Partial | Part (i) uses Theorem 14.3 and checks at 3, 13, 47. The weighted (2.27) is separate. |
 | **[No. 27](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-027](docs/SUN2019.md#sun19-027)<br>Triple binomial products at −27 | [Khodabakhsh Hessami Pilehrood, Tatiana Hessami Pilehrood (2011-04-19)](https://arxiv.org/abs/1104.3659) · Related<br>[Zhi-Hong Sun (2012-12-23)](https://doi.org/10.1016/j.jnt.2012.10.001) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#sun19-027) · Partial | Part (i) uses Theorem 14.4 and a check at 13. The multiplier (2.28) is separate. |
@@ -103,7 +103,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences](https://doi.org/10.3969/j.issn.
 
 ### Sun 2019 51 to 75
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[No. 51](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-051](docs/SUN2019.md#sun19-051)<br>S&#95;k(t) at 36, 196, −324, 1296 and 5776 | No proposal located | Compare the quadratic-form cases, linear weights and integer quotients separately. Analytic series with central binomial factors do not determine these finite sums. |
 | **[No. 52](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-052](docs/SUN2019.md#sun19-052)<br>Two inverse central-binomial harmonic sums and B&#95;{p−5} | No proposal located | The valuation of terms for k&gt;p/2 changes upon inverting the central binomial. Neither harmonic numerator follows from the positive powers in 2612.00907. |
@@ -135,7 +135,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences](https://doi.org/10.3969/j.issn.
 
 ### Sun 2019 76 to 100
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[No. 76](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-076](docs/SUN2019.md#sun19-076)<br>Domb sums at 1 and 1/64 in the quadratic-form classes for −15 | [Kevin Calderon (2026-10-03)](https://arxiv.org/abs/2610.04772) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#sun19-076) · Complete with checks | Calderon explicitly cites 76. The second base could not be checked in his displayed corollary. Submitted Theorem 14.4 plus checks at 5 and 13 give both sums. [Checks](tools/verify_sun2019.py) |
 | **[No. 77](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-077](docs/SUN2019.md#sun19-077)<br>Six Domb integrality claims, six prime sums and six multiplier congruences | [Ji-Cai Liu (2020-08-06)](https://arxiv.org/abs/2008.02647) · Partial<br>[Roberto Blanco Gómez (2026-10-29)](https://aixiv.online/abs/2610.03131) · Partial | Liu and Blanco Gómez cover specific clauses. In §7, (D6) of the submitted paper, the two rows give the base −32 and −2 moments modulo p³. The p⁴ corrections in (ii) and general n in (iii) are separate requirements. |
@@ -169,7 +169,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences](https://doi.org/10.3969/j.issn.
 
 Zhi-Hong Sun · [Congruences involving binomial coefficients and Apéry-like numbers](https://arxiv.org/abs/1803.10051v7) · [Journal article, 2020](https://doi.org/10.5486/PMD.2020.8577)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[4.1](https://arxiv.org/abs/1803.10051v7)** · [AT-012](docs/PRIORITY.md#at-012)<br>A, D, b and T at p−1 modulo p⁴ for p &gt; 3, with Bernoulli corrections | [Ji-Cai Liu, Chen Wang (2018-04-02)](https://arxiv.org/abs/1803.11442v2) · Partial<br>[Guo-Shuai Mao, Jie Wang (2019-07-10)](https://doi.org/10.1142/S1793042119501203) · Partial<br>[Yan Liu, Guoshuai Mao (2025-11-01)](https://doi.org/10.1007/s11464-024-0231-1) · Partial | The b clause, including the −2/27 Bernoulli correction modulo p⁴. |
 | **[4.2](https://arxiv.org/abs/1803.10051v7)** · [AT-013](docs/PRIORITY.md#at-013)<br>A′ and Franel f at p−1 modulo p⁴, plus S, a, W and Q modulo p³ | [Ji-Cai Liu, Chen Wang (2018-04-02)](https://arxiv.org/abs/1803.11442v2) · Partial<br>[Guo-Shuai Mao, Jie Wang (2019-07-10)](https://doi.org/10.1142/S1793042119501203) · Possible match<br>[Guo-Shuai Mao, Chen Zhang (2023-05)](https://doi.org/10.13140/RG.2.2.23176.19205/1) · Partial | W&#95;(p−1) clause modulo p³. |
@@ -207,7 +207,7 @@ Zhi-Hong Sun · [Congruences involving binomial coefficients and Apéry-like num
 
 Zhi-Hong Sun · [New congruences involving Apéry-like numbers](https://arxiv.org/abs/2004.07172v2)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[2.1](https://arxiv.org/abs/2004.07172v2)** · [AT-041](docs/PRIORITY.md#at-041)<br>G at p−1 and the Euler number correction | [J.-C. Liu, H.-X. Ni (2021-04-14)](https://doi.org/10.21136/CMJ.2021.0384-20) · Complete | G&#95;(p−1) congruence. Match to Conjecture 2.1. |
 | **[2.2](https://arxiv.org/abs/2004.07172v2)** · [AT-042](docs/PRIORITY.md#at-042)<br>Gₙ at 16 modulo p³ | [J.-C. Liu, H.-X. Ni (2021-04-14)](https://doi.org/10.21136/CMJ.2021.0384-20) · Complete | Sum G&#95;n/16^n. Match to Conjecture 2.2. |
@@ -228,7 +228,7 @@ Zhi-Hong Sun · [New congruences involving Apéry-like numbers](https://arxiv.or
 
 Zhi-Hong Sun · [Congruences for two types of Apéry-like sequences](https://arxiv.org/abs/2005.02081v2)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[3.1](https://arxiv.org/abs/2005.02081v2)** · [AT-052](docs/PRIORITY.md#at-052)<br>G⁽³⁾ at −27, 3 and 243 | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#at-052) · Complete | Theorem 15.2. The three bases −27, 3 and 243 in both classes modulo 3. |
 | **[3.2](https://arxiv.org/abs/2005.02081v2)** · [AT-053](docs/PRIORITY.md#at-053)<br>G⁽⁴⁾ comparisons, including 1 and 4096 | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#at-053) · Complete | Propositions 15.4, 15.7 and 15.8. The split cases are in 15.4. The two inert calculations complete the original formulas. |
@@ -274,7 +274,7 @@ Zhi-Hong Sun · [Congruences for two types of Apéry-like sequences](https://arx
 
 Zhi-Hong Sun · [Conjectures on congruences involving binomial coefficients and Apéry-like numbers](https://arxiv.org/abs/2007.12042v4)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[2.1](https://arxiv.org/abs/2007.12042v4)** · [AT-089](docs/PRIORITY.md#at-089)<br>Reciprocal cubic sums at −192 | No confirmed proposal<br>[Z.-H. Sun (2022-11-24)](https://arxiv.org/abs/2210.17255v4) · Possible match | Weight and modulus correspondence. Verify endpoint and every clause. |
 | **[2.2](https://arxiv.org/abs/2007.12042v4)** · [AT-090](docs/PRIORITY.md#at-090)<br>Sextic at −12288000 with (10/p), denominators k+1, (k+1)² and 2k−1, split p², inert p² | [Zhi-Hong Sun (2026-11-12)](https://arxiv.org/abs/2611.16834) · Partial | [Domain issue · p=5](docs/CHECKS.md#at-090) · Domain issue. The printed p&gt;3 includes a nonunit base. The twist is zero in Q. AIMS 5.2 excludes p=5. |
@@ -350,7 +350,7 @@ Zhi-Hong Sun · [Conjectures on congruences involving binomial coefficients and 
 
 Zhi-Hong Sun · [New conjectures involving binomial coefficients and Apéry-like numbers](https://arxiv.org/abs/2111.04538v2)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[2.1](https://arxiv.org/abs/2111.04538v2)** · [AT-143](docs/PRIORITY.md#at-143)<br>Cubic binomial moments at −192 | No confirmed proposal<br>[F. Beukers (2024)](https://arxiv.org/abs/2403.03301v3) · Related | Unweighted CM antecedent at base −192. Does not by itself prove weighted conjectures. |
 | **[2.2](https://arxiv.org/abs/2111.04538v2)** · [AT-144](docs/PRIORITY.md#at-144)<br>Twisted sextic moments at −12288000 | [Z.-H. Sun, D. Ye (2024-09-19)](https://arxiv.org/abs/2408.09776v4) · Partial<br>[Z.-H. Sun (2026-11)](https://arxiv.org/abs/2611.16834v1) · Possible match | Ordinary unweighted evaluation. Weighted scope not established. |
@@ -431,7 +431,7 @@ Zhi-Hong Sun · [New conjectures involving binomial coefficients and Apéry-like
 
 Zhi-Hong Sun · [Supercongruences involving Apéry-like numbers and binomial coefficients](https://doi.org/10.3934/math.2022153) · [Journal text](https://www.aimspress.com/article/doi/10.3934/math.2022153)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[3.1](https://doi.org/10.3934/math.2022153)** · [AT-212](docs/PRIORITY.md#at-212)<br>Q&#95;n at −8 and −9 with weights n+3 and n−2 modulo p³, p&gt;3 | [Zhi-Hong Sun (2021-11-18)](https://doi.org/10.3934/math.2022153) · Related<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#at-212) · Complete | Theorem 8.2, p. 66. Set r=1 to recover both Q sums, equivalent to AT-079. |
 | **[3.2](https://doi.org/10.3934/math.2022153)** · [AT-213](docs/PRIORITY.md#at-213)<br>Q&#95;n at −6 and −12 modulo p², p&gt;3 | [Zhi-Hong Sun (2021-11-18)](https://doi.org/10.3934/math.2022153) · Partial<br>[Frits Beukers (2024-03-05)](https://arxiv.org/abs/2403.03301) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#at-213) · Complete | §8.1, (X1), pp. 57–59. Split contribution credited to Beukers. The inert pair completes the two displayed sums, equivalent to AT-080. |
@@ -523,7 +523,7 @@ Zhi-Hong Sun · [Supercongruences involving Apéry-like numbers and binomial coe
 
 Ji-Cai Liu · [Supercongruences involving Apéry-like numbers and Bernoulli numbers](https://arxiv.org/abs/2403.19503v2)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[6.1-B](https://arxiv.org/abs/2403.19503v2)** · [AT-007](docs/PRIORITY.md#at-007)<br>Liu’s B sequence at np minus its value at n modulo p³ for all n ≥ 1 and p ≥ 5 | [Guo-Shuai Mao, Chen Zhang (2023-05)](https://doi.org/10.13140/RG.2.2.23176.19205/1) · Partial | B&#95;n=(−1)^n W&#95;n and B&#95;(p−2)(1/3) ≡ 6U&#95;(p−3) give n=1,2,3 only. |
 | **[6.1-F](https://arxiv.org/abs/2403.19503v2)** · [AT-008](docs/PRIORITY.md#at-008)<br>Liu’s F sequence at np minus its value at n modulo p³ for all n ≥ 1 and p ≥ 5 | [Guo-Shuai Mao (2023-12)](https://doi.org/10.13140/RG.2.2.23378.73922) · Complete | Substitute F&#95;n=(−1)^n Q&#95;n in Mao 1.4. For odd p the two signs give U&#95;n=10n²F&#95;(n−1), an integer independent of p with initial values 10, 240, 3780. |
@@ -536,7 +536,7 @@ Ji-Cai Liu · [Supercongruences involving Apéry-like numbers and Bernoulli numb
 
 Cui and Sun · [Curious identities involving Legendre polynomials and Apéry-like numbers](https://arxiv.org/abs/2607.12330v1)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[2.1](https://arxiv.org/abs/2607.12330v1)** · [AT-011](docs/PRIORITY.md#at-011)<br>Odd-power Legendre sums and integral telescopers | [The Omega Institute (2026-10-04)](https://the-omega-institute.github.io/trureturing-mdbook/Library/Analytic/cuisun2026legendre.html) · Complete<br>[S. Pineda Montoya, V. Menđušić (2026-12-26)](https://hexagonmath.org/2612.08025v1) · Complete | Formal proof record and later classification. The recorded change date need not be the first announcement. |
 
@@ -546,7 +546,7 @@ Cui and Sun · [Curious identities involving Legendre polynomials and Apéry-lik
 
 Zhi-Hong Sun · [Generalizations of the Christoffel–Darboux formula and congruences involving Apéry-like numbers](https://arxiv.org/abs/2608.13192v1)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[4.1](https://arxiv.org/abs/2608.13192v1)** · [AT-001](docs/PRIORITY.md#at-001)<br>Odd diagonal moments of vₙ(x) for p &gt; 4m | [ElonSG / The Omega Institute (2026-11-06)](https://github.com/the-omega-institute/trureturing/issues/27219) · Announcement<br>[S. Pineda Montoya, V. Menđušić (2026-12-26)](https://hexagonmath.org/2612.08013v1) · Refutation | The announced result predates the preprint. Counterexamples for m ≥ 2 and p &gt; 4m leave the m = 1 case intact. |
 | **[4.2](https://arxiv.org/abs/2608.13192v1)** · [AT-002](docs/PRIORITY.md#at-002)<br>Five cubic moment evaluations for vₙ | [Y.-T. Li, Z.-H. Sun (2026-09-23)](https://arxiv.org/abs/2609.28098v1) · Partial<br>[S. Pineda Montoya, V. Menđušić (2026-12-26)](https://hexagonmath.org/2612.08013v1) · Complete | Li and Sun cover four clauses. The later preprint adds t = −1/2 and stronger precision. |
@@ -569,7 +569,7 @@ These records include earlier editions, individual clauses, a remark and two ext
 
 Zhi-Wei Sun · [Open Conjectures on Congruences, v59](https://arxiv.org/abs/0911.5665v59) · The numbering differs from the 2019 journal edition.
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[A9](https://arxiv.org/abs/0911.5665v59)** · [EXT-R26-12](docs/TRUNCATED_PERIODS.md#ext-r26-12)<br>Sextic sum at (−96)³ | [Z.-H. Sun (2013)](https://doi.org/10.4064/aa159-2-6) · Related<br>[Z.-H. Sun, D. Ye (2024-09-19)](https://arxiv.org/abs/2408.09776v4) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-12) · Conditional | Sun and Ye, Theorem 1.19 in v4, cover the unweighted split case. Submitted Theorem 28.1 and §28.7 treat weighted congruences and exact denominators under the stated comparison hypotheses. |
 | **[A10](https://arxiv.org/abs/0911.5665v59)** · [EXT-R26-13](docs/TRUNCATED_PERIODS.md#ext-r26-13)<br>Sextic sum at (−960)³ | [Z.-H. Sun (2013)](https://doi.org/10.4064/aa159-2-6) · Related<br>[Z.-H. Sun, D. Ye (2024-09-19)](https://arxiv.org/abs/2408.09776v4) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-13) · Conditional | Sun and Ye, Theorem 1.20 in v4, cover the unweighted split case. Submitted Theorem 28.1 and §28.7 treat weighted congruences and exact denominators under the stated comparison hypotheses. |
@@ -585,7 +585,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences, v59](https://arxiv.org/abs/0911
 
 Zhi-Hong Sun · [Some conjectures on congruences, v5](https://doi.org/10.1080/10236198.2018.1515930) · [Super congruences for two Apéry-like sequences](https://doi.org/10.1080/10236198.2018.1515930)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[2.4](https://doi.org/10.1080/10236198.2018.1515930)** · [EARLY-02](docs/EXTENDED_CATALOG.md)<br>Two weighted T-number sums at ±4 | [G.-S. Mao (2021-11-16)](https://arxiv.org/abs/2111.08778) · Complete | Theorem 1.2 gives both weights modulo p⁵. |
 | **[2.6](https://doi.org/10.1080/10236198.2018.1515930)** · [EARLY-03](docs/EXTENDED_CATALOG.md)<br>Weighted Domb sum at −2 | [J.-C. Liu (2020-08)](https://arxiv.org/abs/2008.02647) · Complete | Theorem 1.2 gives the weighted sum modulo p⁴. |
@@ -597,7 +597,7 @@ Zhi-Hong Sun · [Some conjectures on congruences, v5](https://doi.org/10.1080/10
 
 Zhi-Hong Sun · [Congruences for Domb and Almkvist–Zudilin numbers, v8](https://arxiv.org/abs/1302.1715v8) · [Journal article](https://doi.org/10.1080/10652469.2015.1034122)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[6.1](https://arxiv.org/abs/1302.1715v8)** · [EXT-R26-01](docs/TRUNCATED_PERIODS.md#ext-r26-01)<br>Domb at 1 and 64 and the cubic block at −27 | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-01) · Complete | §28.13. All ordinary classes specified in 6.1 at bases 1, 64 and −27, modulo p³. |
 | **[6.2](https://arxiv.org/abs/1302.1715v8)** · [EXT-R26-02](docs/TRUNCATED_PERIODS.md#ext-r26-02)<br>Domb at −8 and 8 in ordinary classes | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-02) · Complete | §28.13. Both specified ordinary comparisons at Domb bases −8 and 8, modulo p³. |
@@ -617,7 +617,7 @@ Zhi-Hong Sun · [Congruences for Domb and Almkvist–Zudilin numbers, v8](https:
 
 Zhi-Wei Sun · [Supercongruences involving dual sequences, v5](https://arxiv.org/abs/1512.00712v5)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[6.1](https://arxiv.org/abs/1512.00712v5)** · [DUAL-01](docs/EXTENDED_CATALOG.md)<br>Integer-valued Delannoy polynomial sums | [V. J. W. Guo (2016-01-17)](https://arxiv.org/abs/1601.04250) · Complete | Theorem 1.1 covers the integer-valued polynomial sums. |
 | **[6.2](https://arxiv.org/abs/1512.00712v5)** · [DUAL-02](docs/EXTENDED_CATALOG.md)<br>Weighted dₖ(−1/6)² and related sums | No proposal located | No matching proof recorded for this source number. |
@@ -640,7 +640,7 @@ Zhi-Wei Sun · [Supercongruences involving dual sequences, v5](https://arxiv.org
 
 Holly Swisher · [On the supercongruence conjectures of van Hamme](https://arxiv.org/abs/1504.01028) · [Journal article](https://doi.org/10.1186/s40687-015-0037-6)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[E.3](https://arxiv.org/abs/1504.01028)** · [EXT-R26-18](docs/TRUNCATED_PERIODS.md#ext-r26-18)<br>E.3 and periodic cutoffs | [V. J. W. Guo, W. Zudilin (2020)](https://arxiv.org/abs/2001.02311) · Partial<br>[V. J. W. Guo, C. Wang (2025)](https://arxiv.org/abs/2501.09626) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-18) · Complete | Corollary 29.4. Reports all stated prime classes, later extension of earlier cases. Do not claim first proof of ordinary branch. |
 | **[F.3](https://arxiv.org/abs/1504.01028)** · [EXT-R26-19](docs/TRUNCATED_PERIODS.md#ext-r26-19)<br>F.3 and periodic cutoffs | [V. J. W. Guo, W. Zudilin (2020)](https://arxiv.org/abs/2001.02311) · Partial<br>[V. J. W. Guo, C. Wang (2025)](https://arxiv.org/abs/2501.09626) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-19) · Complete | Corollary 29.4. Reports all stated prime classes, later extension of earlier cases. Do not claim first proof of ordinary branch. |
@@ -651,7 +651,7 @@ Holly Swisher · [On the supercongruence conjectures of van Hamme](https://arxiv
 
 Background · [Swisher’s original cutoffs](https://arxiv.org/abs/1504.01028) · The two extensions below are questions in the submitted manuscript. The source link gives the original setting.
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[SW-shifts (background)](https://arxiv.org/abs/1504.01028)** · [EXT-R26-20](docs/TRUNCATED_PERIODS.md#ext-r26-20)<br>Translated cutoffs and valuations | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-20) · Complete | Theorem 29.14. Bounded-degree valuation law at fixed p≡5 mod 6 for all nonnegative shifts and heights. Simple cubic form requires unit condition. |
 | **[SW-unit (background)](https://arxiv.org/abs/1504.01028)** · [EXT-R26-21](docs/TRUNCATED_PERIODS.md#ext-r26-21)<br>Universal unit condition at weight two | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-21) · Partial | Theorem C and §29. Class-group and local-power equivalences. Universal nonvanishing remains open. |
@@ -662,7 +662,7 @@ Background · [Swisher’s original cutoffs](https://arxiv.org/abs/1504.01028) �
 
 Cui, Gu and Tang · [Some congruences for 12-coloured generalized Frobenius partitions](https://doi.org/10.1017/S0013091524000294)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[1.4](https://doi.org/10.1017/S0013091524000294)** · [EXT-R26-22](docs/TRUNCATED_PERIODS.md#ext-r26-22)<br>Bounds for 12-coloured generalized Frobenius partitions | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-22) · Complete | Theorem 30.1. Reports three bounds at every height, sharp for n=0. |
 
@@ -672,7 +672,7 @@ Cui, Gu and Tang · [Some congruences for 12-coloured generalized Frobenius part
 
 Beckwith et al. · [Theta-type congruences for colored partitions, v1](https://arxiv.org/abs/2206.11779v1) · [Journal article, 2023](https://doi.org/10.1016/j.jnt.2023.06.007)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[1.6](https://arxiv.org/abs/2206.11779v1)** · [EXT-R26-23](docs/TRUNCATED_PERIODS.md#ext-r26-23)<br>Auxiliary primes for theta-type partition congruences | [Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-23) · Partial | Theorems 19.9–19.16. Finite tests, exceptional-prime count and specified ranges. Global exclusion remains open. |
 
@@ -682,7 +682,7 @@ Beckwith et al. · [Theta-type congruences for colored partitions, v1](https://a
 
 IV-C · [Almkvist–Zudilin equality, Conjecture 1.1](https://hexagonmath.org/2612.08046v1)
 
-| Conjecture and original paper | Solución propuesta / Proposed solution | Scope and comments |
+| Conjecture and original paper | Proposed solution | Scope and comments |
 | --- | --- | --- |
 | **[IV-C / 1.1](https://hexagonmath.org/2612.08046v1)** · [EXT-R26-24](docs/TRUNCATED_PERIODS.md#ext-r26-24)<br>Almkvist–Zudilin equality at n and 3n | [S. Pineda Montoya, V. Menđušić (2026-12-26)](https://hexagonmath.org/2612.08046v1) · Partial<br>[Pineda Montoya &amp; Menđušić (MS)](docs/TRUNCATED_PERIODS.md#ext-r26-24) · Partial | Sparsity, exclusion over a finite range and digit restrictions. |
 
