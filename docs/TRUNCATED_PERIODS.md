@@ -6,6 +6,8 @@ This is a submission-level concordance based on the submitted manuscript's state
 
 ## Coverage
 
+The manuscript is included in the [combined 411-entry main progress table](../catalog/combined_progress.csv). The 113 primary mappings add 112 entries not previously linked to public literature; 63 are proof claims, two are correction/refutation claims, and 47 are other scope records (three partial, six dependent, 36 scope matches, two version discrepancies). The remaining mapped row (AT-040) has earlier public evidence. The 24 supplementary records contain five proof claims, two partial proofs, eight scope matches, six dependent records (one remark) and three explicit open questions with partial results. Thus the complete 137-record manuscript concordance contains 68 proof claims and two correction/refutation claims, not 70 distinct newly resolved conjectures. See §31, pp. 282–284, for the manuscript's own scope distinctions. Of the 68 proof-claim records, 67 refer to numbered conjectures and one (SW-shifts) to an extension. Section 31.1 explicitly pairs six preprint/journal entries (12 rows); grouping just those pairs yields 61 numbered proof-claim groups, plus the extension. This grouping is not an exact formula-equivalence classification (one inert assertion asks for different precision), and further overlap or prior proofs may reduce novelty. The 2019 journal edition has not yet been crosswalked formula by formula.
+
 | Source family in the original 311-row register | Matched source entries |
 |---|---:|
 | Sun 2018 / PMD 2020 | 10 |
