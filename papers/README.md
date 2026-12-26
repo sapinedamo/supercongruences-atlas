@@ -1,6 +1,6 @@
 # Public manuscript and source index
 
-**Authors:** Santiago Pineda Montoya and Vedran Menđušić, with individual records retaining their actual author order. This selected bibliography is based on the public [HexagonMath author profile](https://hexagonmath.org/users/user_c5dad3e6-440c-468a-9370-c9bd893d78db) and individual preprint pages, checked 26 December 2026. A public preprint is not a peer-reviewed certification.
+This selected bibliography records each preprint individually, in the author order of the public record, checked 26 December 2026. A public preprint is not a peer-reviewed certification.
 
 ## Supercongruences and related Apéry-like arithmetic: 10 public preprints
 
@@ -20,21 +20,21 @@
 
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 
-All ten are credited in the order **Vedran Menđušić, Santiago Pineda Montoya**. They concern real/complex period evaluations rather than being counted as additional supercongruences. Their reproducibility archive is cited as [10.5281/zenodo.25640132](https://doi.org/10.5281/zenodo.25640132).
+These papers concern real/complex period evaluations rather than being counted as additional supercongruences. Their reproducibility archive is cited as [10.5281/zenodo.25640132](https://doi.org/10.5281/zenodo.25640132).
 
-| Preprint | Pages | Topic |
-| --- | ---: | --- |
-| [2612.07946v1](https://hexagonmath.org/2612.07946v1) | 21 | Nine double sums; alternative proofs, companions, prior evaluations credited |
-| [2612.07947v1](https://hexagonmath.org/2612.07947v1) | 12 | Parametric double sums and a bilinear 1/π² identity |
-| [2612.07949v1](https://hexagonmath.org/2612.07949v1) | 23 | Seven series of types IX/X |
-| [2612.07950v1](https://hexagonmath.org/2612.07950v1) | 24 | Two outstanding type VII series and seven companions; Zudilin credited for five original evaluations |
-| [2612.07952v1](https://hexagonmath.org/2612.07952v1) | 20 | Cubes of trinomial coefficients; three alternative proofs and three companions |
-| [2612.07954v1](https://hexagonmath.org/2612.07954v1) | 30 | Twenty-one primed series and unprimed evaluations |
-| [2612.07956v1](https://hexagonmath.org/2612.07956v1) | 21 | Seven inverse central-binomial series; correction of one conjectural value |
-| [2612.07958v1](https://hexagonmath.org/2612.07958v1) | 30 | Binomial translation and modular certificates |
-| [2612.07959v1](https://hexagonmath.org/2612.07959v1) | 27 | Thirty-six modular-correspondence evaluations |
-| [2612.07960v1](https://hexagonmath.org/2612.07960v1) | 17 | Type VIII series, level-30 modular forms and companion identities |
-| **Total** | **225** | Related period work; not counted among the 504 core pages. |
+| Authors (in publication order) | Preprint | Pages | Topic |
+| --- | --- | ---: | --- |
+| V. Menđušić, S. Pineda Montoya | [2612.07946v1](https://hexagonmath.org/2612.07946v1) | 21 | Nine double sums; alternative proofs, companions, prior evaluations credited |
+| V. Menđušić, S. Pineda Montoya | [2612.07947v1](https://hexagonmath.org/2612.07947v1) | 12 | Parametric double sums and a bilinear 1/π² identity |
+| V. Menđušić, S. Pineda Montoya | [2612.07949v1](https://hexagonmath.org/2612.07949v1) | 23 | Seven series of types IX/X |
+| V. Menđušić, S. Pineda Montoya | [2612.07950v1](https://hexagonmath.org/2612.07950v1) | 24 | Two outstanding type VII series and seven companions; Zudilin credited for five original evaluations |
+| V. Menđušić, S. Pineda Montoya | [2612.07952v1](https://hexagonmath.org/2612.07952v1) | 20 | Cubes of trinomial coefficients; three alternative proofs and three companions |
+| V. Menđušić, S. Pineda Montoya | [2612.07954v1](https://hexagonmath.org/2612.07954v1) | 30 | Twenty-one primed series and unprimed evaluations |
+| V. Menđušić, S. Pineda Montoya | [2612.07956v1](https://hexagonmath.org/2612.07956v1) | 21 | Seven inverse central-binomial series; correction of one conjectural value |
+| V. Menđušić, S. Pineda Montoya | [2612.07958v1](https://hexagonmath.org/2612.07958v1) | 30 | Binomial translation and modular certificates |
+| V. Menđušić, S. Pineda Montoya | [2612.07959v1](https://hexagonmath.org/2612.07959v1) | 27 | Thirty-six modular-correspondence evaluations |
+| V. Menđušić, S. Pineda Montoya | [2612.07960v1](https://hexagonmath.org/2612.07960v1) | 17 | Type VIII series, level-30 modular forms and companion identities |
+| | **Total** | **225** | Related period work; not counted among the 504 core pages. |
 
 For the nine double sums, the public paper specifically acknowledges Jandhyala's four earlier evaluations and Park's formalizations of all nine; its contribution is alternative methods and extensions, not first priority for the nine values.
 
