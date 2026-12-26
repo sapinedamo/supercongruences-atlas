@@ -1,0 +1,42 @@
+# Extended public-source register
+
+This supplementary register preserves additional publicly numbered conjectures outside the original 311-row atlas. The two Sun authors are distinguished: Z.-H. Sun (Zhi-Hong) and Z.-W. Sun (Zhi-Wei). This register is not included in the main dashboard totals. Matching is by formula, modulus and source version, not by number alone.
+
+## Z.-W. Sun: Supercongruences involving dual sequences
+
+Original source: [arXiv:1512.00712](https://arxiv.org/abs/1512.00712), first deposited December 2015, v5 dated 20 April 2017 (Finite Fields and Applications 46, 179–216). All fourteen source numbers are included below. Directed searches by conjecture number were made; absence of a matched proof does not mean globally open.
+
+| Statement in v5 | Status at matched scope | First located public contribution(s), chronological | Scope and later version |
+|---|---|---|---|
+| [6.1](https://arxiv.org/abs/1512.00712) | Public full-proof claim | [V. J. W. Guo, 17 January 2016](https://arxiv.org/abs/1601.04250) | Theorem 1.1: integer-valued Delannoy polynomial sums; journal [2016](https://doi.org/10.1016/j.jmaa.2016.06.028). |
+| [6.2](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.3](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.4](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.5](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.6](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.7](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.8](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.9](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.10](https://arxiv.org/abs/1512.00712) | Public full-proof claim | [C. Wang and S.-J. Wang, 23 June 2025](https://arxiv.org/abs/2506.18287) | Original parameter and mod p³ formula explicitly addressed. |
+| [6.11](https://arxiv.org/abs/1512.00712) | Partial proof | [L. Long, R. Osburn and H. Swisher, 18 April 2014](https://arxiv.org/abs/1404.4723); [J.-C. Liu, 2018](https://doi.org/10.1016/j.jmaa.2018.05.031) | First paper proves Kimoto–Wakayama's earlier mod p³ case; Liu Theorem 1.2 proves the first mod p⁴ clause. Other weights/parameters must be checked separately. |
+| [6.12](https://arxiv.org/abs/1512.00712) | Public full-proof claim | [V. J. W. Guo, 17 January 2016](https://arxiv.org/abs/1601.04250) | Theorem 1.1: integer-valued s-polynomial sums; journal [2016](https://doi.org/10.1016/j.jmaa.2016.06.028). |
+| [6.13](https://arxiv.org/abs/1512.00712) | No confirmed match | — | Further formula-level literature search needed; not asserted open. |
+| [6.14](https://arxiv.org/abs/1512.00712) | Partial proof | [H.-L. Han and C. Wang, 13 October 2025](https://arxiv.org/abs/2510.11338) | Theorem 1.1 proves (i); Theorem 1.2 and Corollary 1.1 prove (iii). Scope of (ii) not confirmed here. |
+
+## Earlier collections and additional numbered statements
+
+| Original source / exact edition | Number | Earliest located public contribution | Later proof or extension / scope |
+|---|---|---|---|
+| [Z.-W. Sun, Open Conjectures on Congruences, arXiv v59 (2011)](https://arxiv.org/abs/0911.5665v59) | A9 | No confirmed match | Number searched; check formula against later editions. |
+| [Same edition](https://arxiv.org/abs/0911.5665v59) | A10 | No confirmed match | Number searched; check formula against later editions. |
+| [Same edition](https://arxiv.org/abs/0911.5665v59) | A11 | No confirmed match | Number searched; check formula against later editions. |
+| [Same edition](https://arxiv.org/abs/0911.5665v59) | A12 | No confirmed match | Number searched; check formula against later editions. |
+| [Same edition](https://arxiv.org/abs/0911.5665v59) | A26(ii), unweighted CM clause | Z.-H. Sun's mod p result is acknowledged in the original 2011 remark; exact earlier record needs tracing | [Z.-H. Sun, 2013, Theorem 4.8](https://doi.org/10.4064/aa159-2-6) proves inert mod p² and split mod p. The split mod p², weighted prime-power and integrality assertions must be treated separately. |
+| [Z.-H. Sun, Some conjectures on congruences, v5](https://arxiv.org/abs/1103.5384v5) | 4.23 | [V. J. W. Guo, 28 April 2014](https://arxiv.org/abs/1404.6978) | Earlier p² conjecture established at p³; [G.-S. Mao, 16 November 2021](https://arxiv.org/abs/2111.08778) raises to p⁴ (AT-040). |
+| [Z.-H. Sun, Super congruences for two Apéry-like sequences, 2018](https://doi.org/10.1080/10236198.2018.1515930) | 2.4 | [G.-S. Mao, 16 November 2021](https://arxiv.org/abs/2111.08778) | Theorem 1.2: two weighted T-number congruences at bases ±4, stronger mod p⁵. |
+| [Same 2018 article](https://doi.org/10.1080/10236198.2018.1515930) | 2.6 | [J.-C. Liu, August 2020](https://arxiv.org/abs/2008.02647) | Theorem 1.2: weighted Domb sum base −2 mod p⁴; explicitly identifies source conjecture. |
+| [Z.-W. Sun, Open Conjectures on Congruences, journal 2019 edition](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | 77(i), (ii) | [J.-C. Liu, August 2020](https://arxiv.org/abs/2008.02647) | Theorems 1.1 and 1.3: weighted Domb congruence mod p⁴ and two divisibility results. The 2019 journal edition is distinct from v59; do not automatically equate their numbering. |
+
+The [2019 collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) contains 100 conjectures, some of which are not supercongruences. An exact-version crosswalk to the earlier 2009–2011 preprint, and a full audit of all relevant clauses, are future work. This supplementary table does not claim coverage of all 100.
+
+See also the [main 311-entry catalogue](../catalog/public_progress.csv) and [priority register](PRIORITY.md).
