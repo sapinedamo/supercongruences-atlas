@@ -68,7 +68,7 @@ def check_groups():
     assert sum(bool(r['also_covers']) for r in rows) == 23
     assert Counter(r['prior_bucket'] for r in rows) == {'61': 61, '18': 18, '11': 11}
     assert Counter(r['proposal_record'] for r in rows) == {'2612.08173v1': 79, 'other-public-preprint': 11}
-    assert counts == dict(complete=90, partial=14, conditional=17, correction=8, comparison=32)
+    assert counts == {'proposed-proof':107, 'partial':14, 'correction':8, 'comparison':32}
     assert set(evidence) == {r['group_id'] for r in rows}
     assert [r for r in rows if r['prior_bucket'] != '11'] == read('priority_79')
     assert [e for e in read('priority_90_evidence')
@@ -76,7 +76,7 @@ def check_groups():
     assert sum(map(len, evidence.values())) == 218
     assert len({r['group_id'] for r in rows if r['prior_bucket'] == '11' and r['proposal_record'] == '2612.08173v1'}) == 8
     for g in groups:
-        assert (g['in_priority_90'] == 'yes') == (g['classification'] == 'complete')
+        assert (g['in_priority_90'] == 'yes') == (g['group_id'] in by_id)
         assert (g['in_priority_79'] == 'yes') == (g['priority_cohort'] in ('61', '18'))
         if g['priority_cohort']:
             assert g['priority_cohort'] == by_id[g['group_id']]['prior_bucket']
@@ -84,12 +84,27 @@ def check_groups():
             assert g['group_id'] not in by_id
     keys = [r[k] for r in groups for k in ('group_id', 'also_covers') if r[k]]
     assert len(keys) == len(set(keys)) == 189
-    assert counts['conditional'] == 13 + sum(r['entry_basis'] == 'submitted-conditional-input' for r in groups)
+    proposals = [g for g in groups if g['classification'] == 'proposed-proof']
+    assert sum(1+bool(g['also_covers']) for g in proposals) == 132
+    assert Counter(g['entry_basis'] for g in proposals) == {
+        'public-preprint':11, 'submitted-proof-claim':78, 'submitted-combined-coverage':1,
+        'submitted-proposed-proof':13, 'submitted-atlas-input':4}
+    extra = [g for g in proposals if g['in_priority_90'] == 'no']
+    assert len(extra) == 17 and sum(bool(g['also_covers']) for g in extra) == 2
+    register = {r['catalogue_id']:r for r in read('submitted_truncated_periods')}
+    for g in extra:
+        assert g['entry_basis'] in ('submitted-proposed-proof','submitted-atlas-input')
+        for i in (g['group_id'],g['also_covers']):
+            if i:
+                assert register[i]['submitted_result_type'] == g['entry_basis']
+                assert register[i]['manuscript_locator'] and register[i]['claimed_scope']
+    assert sum(g['entry_basis'].startswith('submitted-') and
+               g['entry_basis'] != 'submitted-atlas-input' for g in proposals) == 92
     assert set(by_id) == {r[k] for r in groups if r['in_priority_90'] == 'yes'
                           for k in ('group_id', 'also_covers') if r[k]}
     for g in groups:
         if g['in_priority_90'] == 'yes':
-            assert g['classification'] == 'complete'
+            assert g['classification'] == 'proposed-proof'
             assert g['also_covers'] == by_id[g['group_id']]['also_covers']
     for r in rows:
         i = r['group_id']
@@ -118,7 +133,7 @@ def check_groups():
     assert sum(tally(k) for k in labels) == len(rows)
     assert [tally(k) for k in labels] == [34, 20, 28, 5, 1, 1, 1]
     assert [tally(k, '11') for k in labels] == [5, 1, 0, 4, 1, 0, 0]
-    assert sum(tally(k) for k, _, _ in series) == counts['complete']
+    assert sum(tally(k) for k, _, _ in series) == len(rows)
     assert set(e['role'] for v in evidence.values() for e in v) == {
         'part', 'related', 'full', 'explicit-part', 'withdrawn', 'announcement', 'journal-version'}
     assert all(r['proposal_date'] and r['proposal_urls'].startswith('https://') and r['proposal_locator'] for r in rows)
@@ -223,10 +238,10 @@ def breakdown():
 
 
 def register_intro():
-    result = ['# Priority review of all 90 complete proposals',
+    result = ['# Priority review of 90 proposed proofs',
               '[Atlas](../README.md#priority-review) · [Last 11 in detail](COMPARISONS_11.md) · [Decisions](../catalog/priority_90.csv) · [Evidence](../catalog/priority_90_evidence.csv) · [Earlier 79](PRIORITY_79.md)',
               '**26 December 2026** · 90 groups · 113 source entries · 218 dated comparisons',
-              'The original 61 were complete proposals with no known predecessor when listed. The next 18 were proposed completions. The final 11 were the remaining complete groups. These are historical groupings. The outcome in each row is the strongest earlier coverage found.',
+              'The original 61 had no known predecessor when listed. The next 18 were proposed completions. The final 11 completed the original priority review. These are historical groupings. The outcome in each row is the strongest earlier coverage found.',
               '![Prior coverage of the 90 groups](../assets/priority-90.svg)',
               breakdown(),
               '## Decisions by group',
@@ -242,7 +257,7 @@ def register_intro():
                'The date by an author identifies the first record of the work located. The version field identifies the text checked. In the [evidence CSV](../catalog/priority_90_evidence.csv), date is the record date and checked is the date of that version. A theorem in a later revision cannot automatically be dated to v1. Month-only records do not order postings within that month. A journal version of the same work is not a second independent solution. A withdrawal carries no proof credit.',
                'The [302-page preprint](https://hexagonmath.org/2612.08173v1) accounts for 79 of the 90 groups, including the entry with two additional finite checks. The other 11 groups rely on separate programme preprints. This split is different from the review cohorts. Eight of the final eleven come from the 302-page paper and three from other preprints.',
                '### Scope of the original count',
-               'The [programme register](../catalog/proposal_groups.csv) groups 189 entries into 161 groups. Removing 32 scope or version comparisons leaves 129 groups. Of these, 90 have complete proposals, 14 have partial results, 17 are conditional and eight are corrections or refutations. The 17 include 13 dependent proposals and four catalogue deductions. Completeness describes the scope of a claim. It does not certify correctness or priority.',
+               'The [programme register](../catalog/proposal_groups.csv) groups 189 entries into 161 groups. Removing 32 scope or version comparisons leaves 129 groups. Of these, 107 have proposed proofs, 14 have partial results and eight are corrections or refutations. The [17 other proposals](PROPOSED_PROOFS.md) have a separate review of scope and arithmetic. The 218 comparisons and the counts on this page cover only the original 90 groups.',
                '## Statement comparisons']
     return result
 
@@ -282,8 +297,7 @@ def priority_chart():
 
 
 def programme_chart():
-    items = [('Complete proposals', counts['complete'], '#176d73'),
-             ('Conditional results', counts['conditional'], '#385ab0'),
+    items = [('Proposed proofs', counts['proposed-proof'], '#176d73'),
              ('Partial results', counts['partial'], '#976020'),
              ('Corrections or refutations', counts['correction'], '#7357a4')]
     return figure('Programme scope', items)
@@ -311,7 +325,7 @@ def last_groups():
 
 def priority_section():
     return ['## Priority review',
-            '**All 90 complete proposals have been reviewed.** We found partial precedents for **54**, related work only for **28**, and explicit earlier coverage for **6**. One further statement follows from earlier results. One is an extension introduced in the 302-page preprint.',
+            '**The priority review covers 90 of the 107 proposed proofs.** We found partial precedents for **54**, related work only for **28**, and explicit earlier coverage for **6**. One further statement follows from earlier results. One is an extension introduced in the 302-page preprint.',
             '[All 90 decisions](docs/PRIORITY_90.md#decisions-by-group) · [218 dated comparisons](catalog/priority_90_evidence.csv) · [Group data](catalog/priority_90.csv)',
             '![Of 90 groups, 34 have earlier cases at full precision, 28 have related work only, 20 have lower precision only, 6 have explicit earlier coverage, 1 follows from earlier results and 1 is an extension.](assets/priority-90.svg)',
             '<details><summary>See the counts for each review cohort</summary>\n\n' + breakdown() + '\n\n</details>',
@@ -326,11 +340,11 @@ def priority_section():
 
 def programme_section():
     return ['## Programme scope',
-            '![Of 129 programme groups, 90 have complete proposals, 17 are conditional, 14 are partial and 8 are corrections or refutations.](assets/programme-scope.svg)',
-            '**90 complete proposals** · **17 conditional results** · **14 partial results** · **8 corrections or refutations**',
-            'The [programme register](catalog/proposal_groups.csv) groups 189 entries into 161 groups. Excluding 32 comparisons of scope or versions leaves **129**. Conditional results include 13 dependent proposals and four deductions made in this catalogue.',
-            'The 90 complete groups cover 113 source entries after pairing editions and the two branches of Liu 6.2. The [302-page preprint](https://hexagonmath.org/2612.08173v1) accounts for 79 of the 90. The remaining 11 are in other preprints. This division by paper differs from the review cohorts of 61, 18 and 11. The [progress table](#progress) counts individual entries.',
-            'A complete proposal addresses the full stated scope. This label does not certify correctness, peer review or historical priority. [How the evidence was assessed](docs/PRIORITY_90.md#reading-the-evidence) · [Sun 2019 No. 76](docs/DOMB_76.md)']
+            '**107 proposed proofs** · **14 partial results** · **8 corrections or refutations**',
+            '![Of 129 groups, 107 have proposed proofs, 14 have partial results and 8 are corrections or refutations.](assets/programme-scope.svg)',
+            'The [programme register](catalog/proposal_groups.csv) groups 189 entries into 161 groups. Excluding 32 comparisons between scopes or editions leaves **129 result groups**. A group may cover several formulas, two editions or a remark.',
+            'The 107 proposed proofs cover 132 source entries. The [302-page preprint](https://hexagonmath.org/2612.08173v1) contributes to **92** groups, including one completed with two finite checks. Other preprints account for **11**. The Atlas gives [four further derivations](docs/RECIPROCAL_SUMS.md) from the moment formulas in the preprint.',
+            'The [priority review](#priority-review) covers 90 groups. The [other 17 proposals](docs/PROPOSED_PROOFS.md) have a separate review of scope and mathematical inputs, with [reproducible checks](docs/PROPOSED_PROOFS.md#finite-checks). A proposed proof records an argument at its stated scope. Correctness, peer review and priority are separate questions.']
 
 
 def outputs():

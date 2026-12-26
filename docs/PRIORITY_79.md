@@ -38,7 +38,7 @@ The [302-page preprint](https://hexagonmath.org/2612.08173v1) of 26 December 202
 
 ### Scope of the original count
 
-The [grouping file](../catalog/proposal_groups.csv) maps 189 programme entries to 161 groups after 28 pairings. Of these, 32 are comparisons or differences between versions. The 129 other groups include 90 complete proposals, 14 partial results, 17 conditional results (13 dependent proposals and four catalogue deductions), and eight corrections or refutations. The 79 reviewed here are a subset of the 90. This classification describes the scope of the proposal even where a predecessor is now known.
+The [grouping file](../catalog/proposal_groups.csv) maps 189 programme entries to 161 groups after 28 pairings. Of these, 32 are comparisons or differences between versions. The 129 other groups include 107 proposed proofs, 14 partial results and eight corrections or refutations. The 79 reviewed here are a subset of the [90 with a priority review](PRIORITY_90.md). The other [17 proposed proofs](PROPOSED_PROOFS.md) have a separate scope review. This classification describes the scope of the proposal even where a predecessor is now known.
 
 The other eleven complete groups are [AT-004](PRIORITY.md#at-004), [AT-006](PRIORITY.md#at-006), [AT-011](PRIORITY.md#at-011), [AT-044](PRIORITY.md#at-044), [AT-050](PRIORITY.md#at-050), [AT-051](PRIORITY.md#at-051), [AT-063](PRIORITY.md#at-063), [AT-064](PRIORITY.md#at-064), [AT-072](PRIORITY.md#at-072), [AT-073](PRIORITY.md#at-073), [AT-079](PRIORITY.md#at-079). Their priority was outside this review.
 

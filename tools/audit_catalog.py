@@ -95,6 +95,24 @@ def main():
     print('Previously unmatched entries with new evidence', len(pending) - len(left))
     print('No linked evidence', len(left))
     import priority_review
+    proposals = [g for g in priority_review.groups if g['classification'] == 'proposed-proof']
+    additional = {g['group_id']:g for g in proposals if g['in_priority_90'] == 'no'}
+    note = (ROOT / 'docs/PROPOSED_PROOFS.md').read_text(encoding='utf8')
+    documented = re.findall(r'^\| .*?\[((?:AT|EXT-R26)-\d+)\].*? \| (\d+) \|$', note, re.M)
+    assert len(documented) == 17 and {i for i, n in documented} == set(additional)
+    assert sum(int(n) for i,n in documented) == 5710
+    supplementary = read('supplementary_history')
+    for g in additional.values():
+        for i in filter(None,(g['group_id'],g['also_covers'])):
+            role = g['entry_basis'].removeprefix('submitted-')
+            hist = history[i] if i in combined else [e for e in supplementary if e['id'] == i]
+            assert [e['role'] for e in hist if e['url'].endswith(pid_ms)] == [role], i
+            if i in combined:
+                expected = 'atlas-proposed-proof' if role == 'atlas-input' else 'public-proposed-proof'
+                assert combined[i]['combined_evidence_status'] == expected, i
+                assert combined[i]['submitted_scope'] == submitted[i]['claimed_scope']
+                assert combined[i]['submitted_manuscript_locator'] == submitted[i]['manuscript_locator']
+    print('Validated 107 proposed proofs, including 17 groups with a separate scope review.')
     for path, body in priority_review.outputs().items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
     print('Validated the 90-group review, its evidence, and both figures.')

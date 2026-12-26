@@ -1,10 +1,10 @@
-# Priority review of all 90 complete proposals
+# Priority review of 90 proposed proofs
 
 [Atlas](../README.md#priority-review) · [Last 11 in detail](COMPARISONS_11.md) · [Decisions](../catalog/priority_90.csv) · [Evidence](../catalog/priority_90_evidence.csv) · [Earlier 79](PRIORITY_79.md)
 
 **26 December 2026** · 90 groups · 113 source entries · 218 dated comparisons
 
-The original 61 were complete proposals with no known predecessor when listed. The next 18 were proposed completions. The final 11 were the remaining complete groups. These are historical groupings. The outcome in each row is the strongest earlier coverage found.
+The original 61 had no known predecessor when listed. The next 18 were proposed completions. The final 11 completed the original priority review. These are historical groupings. The outcome in each row is the strongest earlier coverage found.
 
 ![Prior coverage of the 90 groups](../assets/priority-90.svg)
 
@@ -51,7 +51,7 @@ The [302-page preprint](https://hexagonmath.org/2612.08173v1) accounts for 79 of
 
 ### Scope of the original count
 
-The [programme register](../catalog/proposal_groups.csv) groups 189 entries into 161 groups. Removing 32 scope or version comparisons leaves 129 groups. Of these, 90 have complete proposals, 14 have partial results, 17 are conditional and eight are corrections or refutations. The 17 include 13 dependent proposals and four catalogue deductions. Completeness describes the scope of a claim. It does not certify correctness or priority.
+The [programme register](../catalog/proposal_groups.csv) groups 189 entries into 161 groups. Removing 32 scope or version comparisons leaves 129 groups. Of these, 107 have proposed proofs, 14 have partial results and eight are corrections or refutations. The [17 other proposals](PROPOSED_PROOFS.md) have a separate review of scope and arithmetic. The 218 comparisons and the counts on this page cover only the original 90 groups.
 
 ## Statement comparisons
 

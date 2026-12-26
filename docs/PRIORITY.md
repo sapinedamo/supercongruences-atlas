@@ -1,6 +1,6 @@
 # Priority by original statement · 311 catalogue entries
 
-[Priority review of 90 complete proposals](PRIORITY_90.md) · [Evidence by group](../catalog/priority_90_evidence.csv)
+[Priority review of 90 proposed proofs](PRIORITY_90.md) · [Evidence by group](../catalog/priority_90_evidence.csv)
 
 [Dashboard](../README.md) · [Methods and deductions](AUDIT.md) · [302-page preprint](TRUNCATED_PERIODS.md) · [Exact checks](CHECKS.md)
 
@@ -113,11 +113,11 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-099](PRIORITY.md#at-099) | Sun 2020-C 2.11 | Related work, report or candidate | 1 |
 | [AT-100](PRIORITY.md#at-100) | Sun 2020-C 2.12 | Related work, report or candidate | 1 |
 | [AT-101](PRIORITY.md#at-101) | Sun 2020-C 2.13 | Public partial proof | 1 |
-| [AT-102](PRIORITY.md#at-102) | Sun 2020-C 2.14 | Conditional deduction by the catalogue | 1 |
+| [AT-102](PRIORITY.md#at-102) | Sun 2020-C 2.14 | Proposed proof in the Atlas | 1 |
 | [AT-103](PRIORITY.md#at-103) | Sun 2020-C 2.15 | Public partial proof | 2 |
 | [AT-104](PRIORITY.md#at-104) | Sun 2020-C 2.16 | Related work, report or candidate | 1 |
 | [AT-105](PRIORITY.md#at-105) | Sun 2020-C 2.17 | Exact discrepancy in a printed clause | 1 |
-| [AT-106](PRIORITY.md#at-106) | Sun 2020-C 2.18 | Conditional deduction by the catalogue | 1 |
+| [AT-106](PRIORITY.md#at-106) | Sun 2020-C 2.18 | Proposed proof in the Atlas | 1 |
 | [AT-107](PRIORITY.md#at-107) | Sun 2020-C 2.19 | Related work, report or candidate | 1 |
 | [AT-108](PRIORITY.md#at-108) | Sun 2020-C 2.20 | Public partial proof | 1 |
 | [AT-109](PRIORITY.md#at-109) | Sun 2020-C 2.21 | Exact discrepancy in a printed clause | 3 |
@@ -167,28 +167,28 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-153](PRIORITY.md#at-153) | Sun 2021 2.11 | Exact discrepancy in a printed clause | 0 |
 | [AT-154](PRIORITY.md#at-154) | Sun 2021 2.12 | Exact discrepancy in a printed clause | 3 |
 | [AT-155](PRIORITY.md#at-155) | Sun 2021 2.13 | Exact discrepancy in a printed clause | 2 |
-| [AT-156](PRIORITY.md#at-156) | Sun 2021 2.14 | Conditional proposal in the preprint | 1 |
+| [AT-156](PRIORITY.md#at-156) | Sun 2021 2.14 | Proposed proof in the preprint | 1 |
 | [AT-157](PRIORITY.md#at-157) | Sun 2021 2.15 | Public partial proof | 1 |
 | [AT-158](PRIORITY.md#at-158) | Sun 2021 2.16 | Related work, report or candidate | 1 |
 | [AT-159](PRIORITY.md#at-159) | Sun 2021 2.17 | Exact discrepancy in a printed clause | 2 |
-| [AT-160](PRIORITY.md#at-160) | Sun 2021 2.18 | Conditional proposal in the preprint | 1 |
+| [AT-160](PRIORITY.md#at-160) | Sun 2021 2.18 | Proposed proof in the preprint | 1 |
 | [AT-161](PRIORITY.md#at-161) | Sun 2021 2.19 | Exact discrepancy in a printed clause | 2 |
 | [AT-162](PRIORITY.md#at-162) | Sun 2021 2.20 | Public full-proof claim | 4 |
 | [AT-163](PRIORITY.md#at-163) | Sun 2021 2.21 | Public full-proof claim | 3 |
 | [AT-164](PRIORITY.md#at-164) | Sun 2021 2.22 | Public clause correction or refutation | 2 |
 | [AT-165](PRIORITY.md#at-165) | Sun 2021 2.23 | Public full-proof claim | 4 |
 | [AT-166](PRIORITY.md#at-166) | Sun 2021 2.24 | Public full-proof claim | 5 |
-| [AT-167](PRIORITY.md#at-167) | Sun 2021 2.25 | Conditional proposal in the preprint | 1 |
+| [AT-167](PRIORITY.md#at-167) | Sun 2021 2.25 | Proposed proof in the preprint | 1 |
 | [AT-168](PRIORITY.md#at-168) | Sun 2021 2.26 | Exact discrepancy in a printed clause | 2 |
 | [AT-169](PRIORITY.md#at-169) | Sun 2021 2.27 | Related work, report or candidate | 2 |
 | [AT-170](PRIORITY.md#at-170) | Sun 2021 2.28 | Related work, report or candidate | 2 |
 | [AT-171](PRIORITY.md#at-171) | Sun 2021 2.29 | Related work, report or candidate | 1 |
 | [AT-172](PRIORITY.md#at-172) | Sun 2021 2.30 | No result linked | 0 |
 | [AT-173](PRIORITY.md#at-173) | Sun 2021 2.31 | Related work, report or candidate | 2 |
-| [AT-174](PRIORITY.md#at-174) | Sun 2021 2.32 | Conditional proposal in the preprint | 1 |
+| [AT-174](PRIORITY.md#at-174) | Sun 2021 2.32 | Proposed proof in the preprint | 1 |
 | [AT-175](PRIORITY.md#at-175) | Sun 2021 2.33 | Exact discrepancy in a printed clause | 0 |
 | [AT-176](PRIORITY.md#at-176) | Sun 2021 2.34 | Related work, report or candidate | 2 |
-| [AT-177](PRIORITY.md#at-177) | Sun 2021 2.35 | Conditional proposal in the preprint | 1 |
+| [AT-177](PRIORITY.md#at-177) | Sun 2021 2.35 | Proposed proof in the preprint | 1 |
 | [AT-178](PRIORITY.md#at-178) | Sun 2021 3.1 | Exact discrepancy in a printed clause | 0 |
 | [AT-179](PRIORITY.md#at-179) | Sun 2021 3.2 | Scope comparison with the preprint | 1 |
 | [AT-180](PRIORITY.md#at-180) | Sun 2021 3.3 | Public full-proof claim | 5 |
@@ -246,11 +246,11 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-232](PRIORITY.md#at-232) | Sun 2022 / AIMS 5.11 | Related work, report or candidate | 1 |
 | [AT-233](PRIORITY.md#at-233) | Sun 2022 / AIMS 5.12 | Related work, report or candidate | 1 |
 | [AT-234](PRIORITY.md#at-234) | Sun 2022 / AIMS 5.13 | Public partial proof | 1 |
-| [AT-235](PRIORITY.md#at-235) | Sun 2022 / AIMS 5.14 | Conditional deduction by the catalogue | 1 |
+| [AT-235](PRIORITY.md#at-235) | Sun 2022 / AIMS 5.14 | Proposed proof in the Atlas | 1 |
 | [AT-236](PRIORITY.md#at-236) | Sun 2022 / AIMS 5.15 | Public partial proof | 1 |
 | [AT-237](PRIORITY.md#at-237) | Sun 2022 / AIMS 5.16 | Related work, report or candidate | 1 |
 | [AT-238](PRIORITY.md#at-238) | Sun 2022 / AIMS 5.17 | Exact discrepancy in a printed clause | 1 |
-| [AT-239](PRIORITY.md#at-239) | Sun 2022 / AIMS 5.18 | Conditional deduction by the catalogue | 1 |
+| [AT-239](PRIORITY.md#at-239) | Sun 2022 / AIMS 5.18 | Proposed proof in the Atlas | 1 |
 | [AT-240](PRIORITY.md#at-240) | Sun 2022 / AIMS 5.19 | Related work, report or candidate | 1 |
 | [AT-241](PRIORITY.md#at-241) | Sun 2022 / AIMS 5.20 | Public partial proof | 2 |
 | [AT-242](PRIORITY.md#at-242) | Sun 2022 / AIMS 5.21 | Public partial proof | 2 |
@@ -270,8 +270,8 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-256](PRIORITY.md#at-256) | Sun 2022 / AIMS 5.35 | Public partial proof | 2 |
 | [AT-257](PRIORITY.md#at-257) | Sun 2022 / AIMS 5.36 | Public partial proof | 2 |
 | [AT-258](PRIORITY.md#at-258) | Sun 2022 / AIMS 5.37 | Covered by combining public results | 2 |
-| [AT-259](PRIORITY.md#at-259) | Sun 2022 / AIMS 5.38 | Conditional deduction by the catalogue | 2 |
-| [AT-260](PRIORITY.md#at-260) | Sun 2022 / AIMS 5.39 | Conditional deduction by the catalogue | 2 |
+| [AT-259](PRIORITY.md#at-259) | Sun 2022 / AIMS 5.38 | Proposed proof in the Atlas | 2 |
+| [AT-260](PRIORITY.md#at-260) | Sun 2022 / AIMS 5.39 | Proposed proof in the Atlas | 2 |
 | [AT-261](PRIORITY.md#at-261) | Sun 2022 / AIMS 5.40 | Public partial proof | 1 |
 | [AT-262](PRIORITY.md#at-262) | Sun 2022 / AIMS 5.41 | Exact discrepancy in a printed clause | 1 |
 | [AT-263](PRIORITY.md#at-263) | Sun 2022 / AIMS 5.42 | Public partial proof | 2 |
@@ -320,7 +320,7 @@ The first table gives one status per source entry. The numbered notes retain par
 | [AT-306](PRIORITY.md#at-306) | Sun 2020-C 2.39 | Public full-proof claim | 1 |
 | [AT-307](PRIORITY.md#at-307) | Sun 2020-C 2.40 | Public refutation claim | 1 |
 | [AT-308](PRIORITY.md#at-308) | Sun 2020-C 2.41 | Public refutation claim | 1 |
-| [AT-309](PRIORITY.md#at-309) | Sun 2021 2.36 | Conditional proposal in the preprint | 1 |
+| [AT-309](PRIORITY.md#at-309) | Sun 2021 2.36 | Proposed proof in the preprint | 1 |
 | [AT-310](PRIORITY.md#at-310) | Sun 2021 2.37 | Exact discrepancy in a printed clause | 0 |
 | [AT-311](PRIORITY.md#at-311) | Sun 2021 2.38 | Related work, report or candidate | 2 |
 
@@ -1418,15 +1418,17 @@ Compare [AT-234](PRIORITY.md#at-234).
 
 ### AT-102
 
-[Sun 2020-C · 2.14](https://arxiv.org/abs/2007.12042v4) · **Conditional deduction by the catalogue**
+[Sun 2020-C · 2.14](https://arxiv.org/abs/2007.12042v4) · **Proposed proof in the Atlas**
 
 Cubic at 1458. First and third sums at split primes modulo p³. Second and inert sums modulo p². The third sum has its own character term (−1)^((p−1)/2). Compare both classes modulo 3 and the R3 normalization.
 
 Compare [AT-235](PRIORITY.md#at-235).
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Moment input for an Atlas proof** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-102)
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-103
 
@@ -1461,15 +1463,17 @@ Compare [AT-238](PRIORITY.md#at-238).
 
 ### AT-106
 
-[Sun 2020-C · 2.18](https://arxiv.org/abs/2007.12042v4) · **Conditional deduction by the catalogue**
+[Sun 2020-C · 2.18](https://arxiv.org/abs/2007.12042v4) · **Proposed proof in the Atlas**
 
 Cubic at 8, denominators k+1, (k+1)² and 2k−1, split p², inert p². For p ≡ 5,7 mod 8 check the two normalizations of R2 before comparing the three reciprocal sums. The p=3 endpoint also requires care.
 
 Compare [AT-239](PRIORITY.md#at-239).
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Moment input for an Atlas proof** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-106)
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-107
 
@@ -2027,13 +2031,15 @@ Sextic binomial sum at 54000, weights k² and k³ modulo p³ at split primes and
 
 ### AT-156
 
-[Sun 2021 · 2.14](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
+[Sun 2021 · 2.14](https://arxiv.org/abs/2111.04538v2) · **Proposed proof in the preprint**
 
 Cubic binomial moments at 1458.
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Proposed proof** · Theorem 12.1, §§12.3–12.7. The two moments exclude 5. The affine congruence (M6) holds for p > 3, including 5. The proof uses the transfer comparison in §12.3.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-156)
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-157
 
@@ -2064,13 +2070,15 @@ Quartic binomial sum at 28⁴, weights k² and k³ modulo p³ at split primes an
 
 ### AT-160
 
-[Sun 2021 · 2.18](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
+[Sun 2021 · 2.18](https://arxiv.org/abs/2111.04538v2) · **Proposed proof in the preprint**
 
 Cubic binomial moments at 8.
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Proposed proof** · Theorem 12.1, §§12.3–12.7. Both moments for odd primes other than 5, including p = 3. The proof uses the transfer comparison in §12.3.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-160)
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-161
 
@@ -2146,13 +2154,15 @@ Twisted sextic moments at (−15)³.
 
 ### AT-167
 
-[Sun 2021 · 2.25](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
+[Sun 2021 · 2.25](https://arxiv.org/abs/2111.04538v2) · **Proposed proof in the preprint**
 
 Cubic binomial moments at 64.
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Proposed proof** · Theorem 12.1, §§12.3–12.7. Both moments at 64 for p outside {2, 3, 11}. The sextic pair at (−32)³ belongs to 2.26. The proof uses the transfer comparison in §12.3.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-167)
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-168
 
@@ -2208,13 +2218,15 @@ Quartic binomial sum at 48², weights k² and k³ modulo p³ at split primes and
 
 ### AT-174
 
-[Sun 2021 · 2.32](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
+[Sun 2021 · 2.32](https://arxiv.org/abs/2111.04538v2) · **Proposed proof in the preprint**
 
 Cubic binomial moments at −27.
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Proposed proof** · Theorem 12.1, §§12.3–12.7. Both moments at −27 for p > 5. The inert correction uses the character (p/3). The proof uses the transfer comparison in §12.3.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-174)
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-175
 
@@ -2235,13 +2247,15 @@ Quartic binomial sum at 12⁴, weights k² and k³ modulo p³ at split primes an
 
 ### AT-177
 
-[Sun 2021 · 2.35](https://arxiv.org/abs/2111.04538v2) · **Conditional proposal in the preprint**
+[Sun 2021 · 2.35](https://arxiv.org/abs/2111.04538v2) · **Proposed proof in the preprint**
 
 Cubic binomial moments at −8640.
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Proposed proof** · Theorem 12.1, §§12.3–12.7. Both moments for p > 5. The split classes use two forms of discriminant −75. The proof uses the transfer comparison in §12.3.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-177)
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-178
 
@@ -2825,15 +2839,17 @@ Compare [AT-101](PRIORITY.md#at-101).
 
 ### AT-235
 
-[Sun 2022 / AIMS · 5.14](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
+[Sun 2022 / AIMS · 5.14](https://doi.org/10.3934/math.2022153) · **Proposed proof in the Atlas**
 
 Cubic at 1458, denominators k+1, (k+1)² and 2k−1, split p³, p², p³, inert p². The third sum has its own character term (−1)^((p−1)/2). Compare both classes modulo 3 and the R3 normalization.
 
 Compare [AT-102](PRIORITY.md#at-102).
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Moment input for an Atlas proof** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-235)
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-236
 
@@ -2865,15 +2881,17 @@ Compare [AT-105](PRIORITY.md#at-105).
 
 ### AT-239
 
-[Sun 2022 / AIMS · 5.18](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
+[Sun 2022 / AIMS · 5.18](https://doi.org/10.3934/math.2022153) · **Proposed proof in the Atlas**
 
 Cubic at 8, denominators k+1, (k+1)² and 2k−1, split p³, p², p³, inert p². For p ≡ 5,7 mod 8 check the two normalizations of R2 before comparing the three reciprocal sums. The p=3 endpoint also requires care.
 
 Compare [AT-106](PRIORITY.md#at-106).
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Moment input for an Atlas proof** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-239)
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-240
 
@@ -3075,27 +3093,31 @@ Inference across publications. No single first solver assigned.
 
 ### AT-259
 
-[Sun 2022 / AIMS · 5.38](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
+[Sun 2022 / AIMS · 5.38](https://doi.org/10.3934/math.2022153) · **Proposed proof in the Atlas**
 
 Cubic at −8640, split weights 1, 1/(k+1), 1/(k+1)², 1/(2k−1) at p³, p³, p², p³ and inert product modulo p³. The two split representations, the square denominator, the 2k−1 pole and the inert product for (−3/p)=−1 must be checked separately.
 
 - [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.7. Earlier unweighted congruence modulo p for p>5. The journal conjecture asks for higher precision and additional weights. *online date printed on p. 1572*
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Moment input for an Atlas proof** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. The Atlas derives the reciprocal sums from the preprint moments. The inert product follows from the polynomial identity in the Atlas.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-259)
 
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
+
 ### AT-260
 
-[Sun 2022 / AIMS · 5.39](https://doi.org/10.3934/math.2022153) · **Conditional deduction by the catalogue**
+[Sun 2022 / AIMS · 5.39](https://doi.org/10.3934/math.2022153) · **Proposed proof in the Atlas**
 
 Cubic at (−12)³, split weights 1, 1/(k+1), 1/(k+1)², 1/(2k−1) at p³, p³, p², p³ and inert product modulo p³. The two split representations, the square denominator, the 2k−1 pole and the inert product for (−51/p)=−1 must be checked separately.
 
 - [2012-12-23 · Zhi-Hong Sun](https://doi.org/10.1016/j.jnt.2012.10.001) · partial proof · Theorem 4.8. Earlier unweighted congruence modulo p for p>5. The journal conjecture asks for higher precision and additional weights. *online date printed on p. 1572*
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Input to a catalogue deduction** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Moment input for an Atlas proof** · §12.1, (M4)–(M5) and §12.5, pp. 105–109. The Atlas derives the reciprocal sums from the preprint moments. The inert product follows from the polynomial identity in the Atlas.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-260)
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-261
 
@@ -3619,13 +3641,15 @@ Compare [AT-272](PRIORITY.md#at-272).
 
 ### AT-309
 
-[Sun 2021 · 2.36](https://arxiv.org/pdf/2111.04538v2#page=25) · **Conditional proposal in the preprint**
+[Sun 2021 · 2.36](https://arxiv.org/pdf/2111.04538v2#page=25) · **Proposed proof in the preprint**
 
 Cubic binomial moments at −1728.
 
-[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Dependent claim** · Cubic second and third moment theorem. Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+[26 December 2026 · S. Pineda Montoya, V. Menđušić](https://hexagonmath.org/2612.08173v1) · **Proposed proof** · Theorem 12.1, §§12.3–12.7. Both moments at −1728 for p outside {2, 3, 17}. The proof uses the transfer comparison in §12.3.
 
 [Preprint concordance](TRUNCATED_PERIODS.md#at-309)
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-310
 

@@ -1,29 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="552" height="330" viewBox="0 0 552 330" role="img" aria-labelledby="title desc">
-<title id="title">Programme scope</title><desc id="desc">Complete proposals 90 of 129. Conditional results 17 of 129. Partial results 14 of 129. Corrections or refutations 8 of 129</desc>
-<rect x="1" y="1" width="550" height="328" rx="15" fill="#f8fafc" stroke="#cbd9e4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="267" viewBox="0 0 552 267" role="img" aria-labelledby="title desc">
+<title id="title">Programme scope</title><desc id="desc">Proposed proofs 107 of 129. Partial results 14 of 129. Corrections or refutations 8 of 129</desc>
+<rect x="1" y="1" width="550" height="265" rx="15" fill="#f8fafc" stroke="#cbd9e4"/>
 <g font-family="DejaVu Sans,Arial,sans-serif">
 <text x="23" y="39" text-anchor="start" fill="#152e42" font-size="24" font-weight="700">Programme scope</text>
 <text x="529" y="39" text-anchor="end" fill="#36546a" font-size="20" font-weight="700">129 groups</text>
 <path d="M23 58H529" stroke="#cbd9e4"/>
-<text x="23" y="89" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Complete proposals</text>
-<text x="427" y="89" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">90</text>
-<text x="529" y="89" text-anchor="end" fill="#405568" font-size="20" font-weight="400">69.8%</text>
+<text x="23" y="89" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Proposed proofs</text>
+<text x="427" y="89" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">107</text>
+<text x="529" y="89" text-anchor="end" fill="#405568" font-size="20" font-weight="400">82.9%</text>
 <rect x="23" y="101" width="506" height="12" rx="3" fill="#dfe7ef"/>
-<rect x="23" y="101" width="353.02" height="12" rx="3" fill="#176d73"/>
-<text x="23" y="152" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Conditional results</text>
-<text x="427" y="152" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">17</text>
-<text x="529" y="152" text-anchor="end" fill="#405568" font-size="20" font-weight="400">13.2%</text>
+<rect x="23" y="101" width="419.71" height="12" rx="3" fill="#176d73"/>
+<text x="23" y="152" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Partial results</text>
+<text x="427" y="152" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">14</text>
+<text x="529" y="152" text-anchor="end" fill="#405568" font-size="20" font-weight="400">10.9%</text>
 <rect x="23" y="164" width="506" height="12" rx="3" fill="#dfe7ef"/>
-<rect x="23" y="164" width="66.68" height="12" rx="3" fill="#385ab0"/>
-<text x="23" y="215" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Partial results</text>
-<text x="427" y="215" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">14</text>
-<text x="529" y="215" text-anchor="end" fill="#405568" font-size="20" font-weight="400">10.9%</text>
+<rect x="23" y="164" width="54.91" height="12" rx="3" fill="#976020"/>
+<text x="23" y="215" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Corrections or refutations</text>
+<text x="427" y="215" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">8</text>
+<text x="529" y="215" text-anchor="end" fill="#405568" font-size="20" font-weight="400">6.2%</text>
 <rect x="23" y="227" width="506" height="12" rx="3" fill="#dfe7ef"/>
-<rect x="23" y="227" width="54.91" height="12" rx="3" fill="#976020"/>
-<text x="23" y="278" text-anchor="start" fill="#152e42" font-size="21" font-weight="400">Corrections or refutations</text>
-<text x="427" y="278" text-anchor="end" fill="#152e42" font-size="23" font-weight="700">8</text>
-<text x="529" y="278" text-anchor="end" fill="#405568" font-size="20" font-weight="400">6.2%</text>
-<rect x="23" y="290" width="506" height="12" rx="3" fill="#dfe7ef"/>
-<rect x="23" y="290" width="31.38" height="12" rx="3" fill="#7357a4"/>
+<rect x="23" y="227" width="31.38" height="12" rx="3" fill="#7357a4"/>
 </g>
 </svg>

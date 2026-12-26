@@ -76,7 +76,7 @@ roles = {
 ms_roles = {
  'submitted-proof-claim':'Complete', 'submitted-combined-coverage':'Complete with checks',
  'submitted-partial-proof':'Partial', 'submitted-correction-refutation-claim':'Correction',
- 'submitted-conditional-input':'Conditional input', 'submitted-dependent-proof-claim':'Conditional',
+ 'submitted-atlas-input':'Moment input', 'submitted-proposed-proof':'Proposed proof',
  'submitted-scope-match':'Scope comparison', 'submitted-version-difference':'Different version',
  'submitted-partial-open':'Partial',
 }
@@ -86,10 +86,10 @@ labels = {
  'public-refutation-claim':'Public refutation',
  'public-clause-refutation-claim':'Public refutation of one clause',
  'exact-clause-mismatch':'Discrepancy in a printed clause',
- 'public-conditional-input':'Conditional deduction by the catalogue',
+ 'atlas-proposed-proof':'Proposed proof in the Atlas',
+ 'public-proposed-proof':'Proposed proof in the 302-page preprint',
  'public-partial-proof':'Partial public result',
  'public-scope-related-candidate':'Related work, report or possible match',
- 'public-dependent-proof-claim':'Conditional proposal in the 302-page preprint',
  'public-version-difference':'Different source versions',
  'public-scope-match':'Scope comparison with the 302-page preprint',
  'no-public-or-submission-match':'No linked evidence',
@@ -213,7 +213,7 @@ def reference(e):
 
 
 def citations(i):
-    refs = [reference(e) for e in history[i] if e['url'] != PREPRINT]
+    refs = [reference(e) for e in history[i] if e['url'] != PREPRINT and e['role'] != 'original-conjecture']
     if i in submitted:
         ms = submitted[i]
         role = ms_roles[ms['submitted_result_type']]
@@ -222,8 +222,8 @@ def citations(i):
         if i == 'EXT-R26-20':
             role = 'Extension'
         href = 'docs/TRUNCATED_PERIODS.md#' + i.lower()
-        if ms['submitted_result_type'] == 'submitted-conditional-input':
-            refs.append(link('Catalogue deduction', 'docs/CONDITIONAL.md') + ' · ' +
+        if ms['submitted_result_type'] == 'submitted-atlas-input':
+            refs.append(link('Proposed proof in the Atlas', 'docs/RECIPROCAL_SUMS.md') + ' · ' +
                         link('MS input', PREPRINT) + ' · ' + link('Scope', href))
         else:
             refs.append(link('Pineda Montoya & Menđušić (2026-12-26)', PREPRINT) + ' · ' + role + ' · ' + link('Scope', href))
@@ -243,15 +243,15 @@ def comment(row):
         note = audit.by_id[i]['note']
     elif i in notes:
         note = notes[i]
-    elif i in {'EXT-R26-12','EXT-R26-13','EXT-R26-14','EXT-R26-15'}:
-        theorem = 7 + int(i[-2:])
-        note = (f'Sun and Ye, Theorem 1.{theorem} in v4, cover the unweighted split case. '
-                'Theorem 28.1 and §28.7 treat weighted congruences and exact denominators '
-                'under the stated comparison hypotheses.')
+    elif ms and ms['submitted_result_type'] == 'submitted-proposed-proof':
+        note = ms['manuscript_locator'] + '. ' + ms['claimed_scope']
+        if i in {'EXT-R26-12','EXT-R26-13','EXT-R26-14','EXT-R26-15'}:
+            theorem = 7 + int(i[-2:])
+            note = f'Sun and Ye, Theorem 1.{theorem}, cover the unweighted split case. ' + note
     elif i in checks:
         note = checks[i]['scope']
-    elif st == 'public-conditional-input':
-        note = 'Conditional on the preprint moment evaluations. The full deduction belongs to this catalogue.'
+    elif st == 'atlas-proposed-proof':
+        note = ms['claimed_scope']
     elif st == 'public-refutation-claim':
         note = next(e['scope'] for e in events if e['role'] == 'refutation-claim')
     elif st == 'public-full-proof-claim':
@@ -271,7 +271,7 @@ def comment(row):
                 note += ' The original inert claim asks only for precision p.'
         else:
             note = (loc + '. ' if loc.startswith(('§','Theorem','Proposition','Coroll','(')) and loc.split(',')[0] not in scope else '') + scope
-    elif ms and (not events or ms['submitted_result_type'] in ('submitted-dependent-proof-claim','submitted-correction-refutation-claim')):
+    elif ms and (not events or ms['submitted_result_type'] == 'submitted-correction-refutation-claim'):
         loc = ms['manuscript_locator']
         if ms['submitted_result_type'] == 'submitted-scope-match':
             note = loc + '. ' + ('A comparison of inert weights only.' if 'Only the last' in ms['claimed_scope']
@@ -316,7 +316,11 @@ def entry(row):
         label = 'Remark 4.3'
     head = '**' + link(label, primary_url(row)) + '** · ' + link(i, row_link(i))
     title = short.get(i, row['topic']).rstrip('.')
-    return [head + '<br>' + safe(title), citations(i), comment(row)]
+    if i in ('AT-271','AT-307'):
+        title = 'Square congruence at x(1−x) under the inert-prime hypothesis, with one rational constant modulo p³'
+    original = [link(e['authors'] + ' (2008), eq. (21)', e['url'])
+                for e in history[i] if e['role'] == 'original-conjecture']
+    return ['<br>'.join([head, safe(title), *original]), citations(i), comment(row)]
 
 
 def group_link(source):
@@ -339,8 +343,8 @@ def make_index():
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     sections = ['# Supercongruences Atlas',
         '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[Priority](#priority-review) · [Last 11](#the-last-11-groups) · [Programme](#programme-scope) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
-        *audit.priority_section(), *audit.programme_section(), '## Source index']
+        '[Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        *audit.programme_section(), *audit.priority_section(), '## Source index']
     index = []
     for source in sources:
         if source not in primary:
@@ -351,7 +355,7 @@ def make_index():
                       sum(r['id'] in submitted for r in g)])
     sections += ['The original number opens the paper. The catalogue ID opens the notes. Each author link leads to the proposed solution or its documented source. **MS** denotes [HexagonMath 2612.08173v1](https://hexagonmath.org/2612.08173v1).', table(['Jump to collection','Entries','Previously unmatched','Still unlinked','With MS comparison'], index),
         '## How to read the proposals',
-        'The **Proposed solution** column records claims and contributions at their documented scope. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
+        'The **Proposed solution** column records claims and contributions at their documented scope. **Proposed proof** links to the preprint or Atlas derivation. Its scope notes list the inputs used. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
         'Contributions follow the earliest public dates located for each scope. A first deposit can precede the version checked. Equal or incomplete dates leave the relative order unresolved. A link to a remark gives the attribution there when a primary text could not be located. An empty search result does not establish that the problem is open.',
         '**MS** refers to S. Pineda Montoya and V. Menđušić, [*Supercongruences for Apéry-like sequences and truncated periods*](https://hexagonmath.org/2612.08173v1), HexagonMath 2612.08173v1, 26 December 2026, 302 pages. [PDF](https://hexagonmath.org/pdf/2612.08173v1) · [Theorem concordance](docs/TRUNCATED_PERIODS.md) · [Code and reproducibility](https://doi.org/10.5281/zenodo.25647404). The code DOI is separate from the preprint.',
         '[Methods and combined proofs](docs/AUDIT.md) · [Exact calculations](docs/CHECKS.md) · [History for Sun 2019](catalog/sun2019_proof_history.csv) · [Other public contributions](catalog/public_proof_history.csv) · [Preprints and code](papers/README.md)']
@@ -385,13 +389,13 @@ def make_index():
     missing = counts[0]['no-public-or-submission-match']
     cols = [[name,*[cnt[k] for cnt in counts]] for k,name in labels.items()]
     cols.append(['**Total**',len(main),len(sun),len(original)])
-    nms = sum(i in submitted and submitted[i]['submitted_result_type']=='submitted-proof-claim' for i in in_main)
+    nms = sum(i in submitted and submitted[i]['submitted_result_type'] in ('submitted-proof-claim','submitted-proposed-proof') for i in in_main)
     sections.extend(['## Progress',
-        f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} remaining entries, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently.',
+        f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} remaining entries, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently. The seven supplementary proposals in the [scope review](docs/PROPOSED_PROOFS.md) fall outside this table.',
         table(['Evidence displayed in the dashboard','Main entries','Sun 2019','Previously unmatched'],cols),
-        f'The main catalogue has public records for {a} entries. The 302-page preprint is compared with {b} of them, including {both} with another public reference. Of the {len(main)-a} entries without a linked paper, {len(main)-a-missing} have an exact arithmetic check only. The {nms} complete proposals in this preprint include overlapping editions and prior results. The dashboard counts each source entry once.',
+        f'The main catalogue has public records for {a} entries. The 302-page preprint is compared with {b} of them, including {both} with another public reference. Of the {len(main)-a} entries without a linked paper, {len(main)-a-missing} have an exact arithmetic check only. In the main catalogue, {nms} entries have direct proof proposals in the preprint, including overlapping editions and prior results. The dashboard counts each source entry once.',
         'The [2019 paper matrix](catalog/sun2019_papers.csv) compares the 100 numbers with 24 manuscripts. The [230-entry review](catalog/review_230.csv) includes all [209 previously unmatched entries](catalog/pending_209.csv), of which 79 are in the 2019 edition.',
-        '[Unlinked entries](catalog/unlinked.csv) · [Original editions](catalog/public_sources.csv) · [2019 data](catalog/sun2019_progress.csv) · [Other 311 entries](catalog/public_progress.csv) · [Preprint concordance](catalog/submitted_truncated_periods.csv) · [Partial and conditional deductions](docs/CONDITIONAL.md)',
+        '[Unlinked entries](catalog/unlinked.csv) · [Original editions](catalog/public_sources.csv) · [2019 data](catalog/sun2019_progress.csv) · [Other 311 entries](catalog/public_progress.csv) · [Preprint concordance](catalog/submitted_truncated_periods.csv) · [Proposed proofs for reciprocal sums](docs/RECIPROCAL_SUMS.md)',
         '[Selected public literature](docs/PUBLIC_PROOFS.md) · [27 exact witnesses](catalog/clause_checks.csv) · [Verification scripts](tools/) · [Back to the source index](#source-index)',
         'To regenerate the tables, the priority register and both charts from the catalogue, run ~python3 tools/render_readme.py~. Use ~--check~ to detect stale generated files. Run ~python3 tools/audit_catalog.py~ to verify the underlying register.'.replace('~',chr(96))])
     return '\n\n'.join(sections)+'\n'

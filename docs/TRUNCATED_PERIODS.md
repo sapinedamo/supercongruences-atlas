@@ -1,6 +1,6 @@
 # Supercongruences for Apéry-like sequences and truncated periods
 
-[Priority review of 90 complete proposals](PRIORITY_90.md) · [Evidence by group](../catalog/priority_90_evidence.csv)
+[Priority review of 90 proposed proofs](PRIORITY_90.md) · [Evidence by group](../catalog/priority_90_evidence.csv)
 
 [Santiago Pineda Montoya and Vedran Menđušić, *Supercongruences for Apéry-like sequences and truncated periods*](https://hexagonmath.org/2612.08173v1) · HexagonMath 2612.08173v1 · 26 December 2026 · 302 pages · [PDF](https://hexagonmath.org/pdf/2612.08173v1) · [Source](https://hexagonmath.org/src/2612.08173v1) · [Code and reproducibility](https://doi.org/10.5281/zenodo.25647404)
 
@@ -15,16 +15,15 @@ Of 411 source entries, 144 have a comparison here. These include 138 in the AT r
 | Preprint evidence | AT | 2019 | Other |
 | --- | --- | --- | --- |
 | Combined coverage | 0 | 1 | 0 |
-| Conditional input | 6 | 0 | 0 |
+| Moment inputs for Atlas proposals | 6 | 0 | 0 |
 | Correction refutation claim | 3 | 0 | 0 |
-| Dependent proof claim | 6 | 0 | 7 |
 | Partial open | 0 | 0 | 3 |
 | Partial proof | 4 | 4 | 0 |
-| Proof claim | 86 | 0 | 14 |
+| Proposed proof | 92 | 0 | 21 |
 | Scope match | 31 | 1 | 0 |
 | Version difference | 2 | 0 | 0 |
 
-The six conditional entries are consequences derived in [this audit](CONDITIONAL.md) using manuscript inputs. The sole combined entry uses the manuscript and two [finite checks](../tools/verify_sun2019.py). Scope comparisons can cover less than the target. The cited code deposit confers no priority for an article.
+The six entries using moment inputs represent [four proposed proofs in the Atlas](RECIPROCAL_SUMS.md). The 113 direct preprint entries include the 13 groups in the [scope review](PROPOSED_PROOFS.md). The table counts source entries before pairing editions. The sole combined entry uses the manuscript and two [finite checks](../tools/verify_sun2019.py). Scope comparisons can cover less than the target. The cited code deposit confers no priority for an article.
 
 ## Main results and priority notes
 
@@ -370,19 +369,23 @@ See [AT-082](PRIORITY.md#at-082) for the public chronology and any arithmetic qu
 
 ### AT-102
 
-[Sun 2020-C · 2.14](https://arxiv.org/abs/2007.12042v4) · **Input to a catalogue deduction**
+[Sun 2020-C · 2.14](https://arxiv.org/abs/2007.12042v4) · **Moment input for an Atlas proof**
 
-§12.1, (M4)–(M5) and §12.5, pp. 105–109 · Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+§12.1, (M4)–(M5) and §12.5, pp. 105–109 · The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 See [AT-102](PRIORITY.md#at-102) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
+
 ### AT-106
 
-[Sun 2020-C · 2.18](https://arxiv.org/abs/2007.12042v4) · **Input to a catalogue deduction**
+[Sun 2020-C · 2.18](https://arxiv.org/abs/2007.12042v4) · **Moment input for an Atlas proof**
 
-§12.1, (M4)–(M5) and §12.5, pp. 105–109 · Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+§12.1, (M4)–(M5) and §12.5, pp. 105–109 · The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 See [AT-106](PRIORITY.md#at-106) for the public chronology and any arithmetic qualifications.
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-115
 
@@ -602,43 +605,53 @@ Theorem 4.1, §4.13, table (4.7) and preprint comparison · 3.26 and AIMS 6.21 c
 
 ### AT-156
 
-[Sun 2021 · 2.14](https://arxiv.org/abs/2111.04538v2) · **Dependent claim**
+[Sun 2021 · 2.14](https://arxiv.org/abs/2111.04538v2) · **Proposed proof**
 
-Cubic second and third moment theorem · Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+Theorem 12.1, §§12.3–12.7 · The two moments exclude 5. The affine congruence (M6) holds for p > 3, including 5. The proof uses the transfer comparison in §12.3.
 
 See [AT-156](PRIORITY.md#at-156) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
+
 ### AT-160
 
-[Sun 2021 · 2.18](https://arxiv.org/abs/2111.04538v2) · **Dependent claim**
+[Sun 2021 · 2.18](https://arxiv.org/abs/2111.04538v2) · **Proposed proof**
 
-Cubic second and third moment theorem · Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+Theorem 12.1, §§12.3–12.7 · Both moments for odd primes other than 5, including p = 3. The proof uses the transfer comparison in §12.3.
 
 See [AT-160](PRIORITY.md#at-160) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
+
 ### AT-167
 
-[Sun 2021 · 2.25](https://arxiv.org/abs/2111.04538v2) · **Dependent claim**
+[Sun 2021 · 2.25](https://arxiv.org/abs/2111.04538v2) · **Proposed proof**
 
-Cubic second and third moment theorem · Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+Theorem 12.1, §§12.3–12.7 · Both moments at 64 for p outside {2, 3, 11}. The sextic pair at (−32)³ belongs to 2.26. The proof uses the transfer comparison in §12.3.
 
 See [AT-167](PRIORITY.md#at-167) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
+
 ### AT-174
 
-[Sun 2021 · 2.32](https://arxiv.org/abs/2111.04538v2) · **Dependent claim**
+[Sun 2021 · 2.32](https://arxiv.org/abs/2111.04538v2) · **Proposed proof**
 
-Cubic second and third moment theorem · Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+Theorem 12.1, §§12.3–12.7 · Both moments at −27 for p > 5. The inert correction uses the character (p/3). The proof uses the transfer comparison in §12.3.
 
 See [AT-174](PRIORITY.md#at-174) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
+
 ### AT-177
 
-[Sun 2021 · 2.35](https://arxiv.org/abs/2111.04538v2) · **Dependent claim**
+[Sun 2021 · 2.35](https://arxiv.org/abs/2111.04538v2) · **Proposed proof**
 
-Cubic second and third moment theorem · Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+Theorem 12.1, §§12.3–12.7 · Both moments for p > 5. The split classes use two forms of discriminant −75. The proof uses the transfer comparison in §12.3.
 
 See [AT-177](PRIORITY.md#at-177) for the public chronology and any arithmetic qualifications.
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### AT-179
 
@@ -906,19 +919,23 @@ Theorem 8.2, p. 66, r = 1 for the original statement · Mao gives the −8 sum. 
 
 ### AT-235
 
-[Sun 2022 / AIMS · 5.14](https://doi.org/10.3934/math.2022153) · **Input to a catalogue deduction**
+[Sun 2022 / AIMS · 5.14](https://doi.org/10.3934/math.2022153) · **Moment input for an Atlas proof**
 
-§12.1, (M4)–(M5) and §12.5, pp. 105–109 · Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+§12.1, (M4)–(M5) and §12.5, pp. 105–109 · The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 See [AT-235](PRIORITY.md#at-235) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
+
 ### AT-239
 
-[Sun 2022 / AIMS · 5.18](https://doi.org/10.3934/math.2022153) · **Input to a catalogue deduction**
+[Sun 2022 / AIMS · 5.18](https://doi.org/10.3934/math.2022153) · **Moment input for an Atlas proof**
 
-§12.1, (M4)–(M5) and §12.5, pp. 105–109 · Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+§12.1, (M4)–(M5) and §12.5, pp. 105–109 · The Atlas derives the reciprocal sums from the preprint moments. The corresponding preprint and journal entries count once.
 
 See [AT-239](PRIORITY.md#at-239) for the public chronology and any arithmetic qualifications.
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-248
 
@@ -938,19 +955,23 @@ See [AT-250](PRIORITY.md#at-250) for the public chronology and any arithmetic qu
 
 ### AT-259
 
-[Sun 2022 / AIMS · 5.38](https://doi.org/10.3934/math.2022153) · **Input to a catalogue deduction**
+[Sun 2022 / AIMS · 5.38](https://doi.org/10.3934/math.2022153) · **Moment input for an Atlas proof**
 
-§12.1, (M4)–(M5) and §12.5, pp. 105–109 · Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+§12.1, (M4)–(M5) and §12.5, pp. 105–109 · The Atlas derives the reciprocal sums from the preprint moments. The inert product follows from the polynomial identity in the Atlas.
 
 See [AT-259](PRIORITY.md#at-259) for the public chronology and any arithmetic qualifications.
 
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
+
 ### AT-260
 
-[Sun 2022 / AIMS · 5.39](https://doi.org/10.3934/math.2022153) · **Input to a catalogue deduction**
+[Sun 2022 / AIMS · 5.39](https://doi.org/10.3934/math.2022153) · **Moment input for an Atlas proof**
 
-§12.1, (M4)–(M5) and §12.5, pp. 105–109 · Conditional deduction by this catalogue from preprint moment inputs. See docs/CONDITIONAL.md. The manuscript does not assert this full row.
+§12.1, (M4)–(M5) and §12.5, pp. 105–109 · The Atlas derives the reciprocal sums from the preprint moments. The inert product follows from the polynomial identity in the Atlas.
 
 See [AT-260](PRIORITY.md#at-260) for the public chronology and any arithmetic qualifications.
+
+[Scope and checks](PROPOSED_PROOFS.md#reciprocal-sums) · [Proposed proof](RECIPROCAL_SUMS.md)
 
 ### AT-273
 
@@ -1138,11 +1159,13 @@ See [AT-296](PRIORITY.md#at-296) for the public chronology and any arithmetic qu
 
 ### AT-309
 
-[Sun 2021 · 2.36](https://arxiv.org/pdf/2111.04538v2#page=25) · **Dependent claim**
+[Sun 2021 · 2.36](https://arxiv.org/pdf/2111.04538v2#page=25) · **Proposed proof**
 
-Cubic second and third moment theorem · Subject to transfer and crystalline comparison results in cited papers; do not count as independent unconditional proof.
+Theorem 12.1, §§12.3–12.7 · Both moments at −1728 for p outside {2, 3, 17}. The proof uses the transfer comparison in §12.3.
 
 See [AT-309](PRIORITY.md#at-309) for the public chronology and any arithmetic qualifications.
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### SUN19-024
 
@@ -1258,9 +1281,11 @@ Theorem 7.1 and (D2) · Theorem 7.1 and §7.2 link 4 and −32 to the twisted cu
 
 ### EXT-R26-09
 
-[Z.-H. Sun 2015 · 6.9](https://arxiv.org/abs/1302.1715v8) · **Dependent claim**
+[Z.-H. Sun 2015 · 6.9](https://arxiv.org/abs/1302.1715v8) · **Proposed proof**
 
-Corollary 28.4 · Vanishing at 1458 for p ≡ 5 mod 6, subject to the cited transfer comparison.
+Corollary 28.4 · Vanishing modulo p³ at 1458 for p ≡ 5 mod 6. Uses the cubic comparison in §12.3 and a direct check at 5.
+
+[Scope and checks](PROPOSED_PROOFS.md#cubic-moments)
 
 ### EXT-R26-10
 
@@ -1272,49 +1297,63 @@ Theorem 6.1 · The fourth-power Franel sum must equal the twisted cubic at −27
 
 ### EXT-R26-11
 
-[Z.-H. Sun 2015 · 6.11](https://arxiv.org/abs/1302.1715v8) · **Dependent claim**
+[Z.-H. Sun 2015 · 6.11](https://arxiv.org/abs/1302.1715v8) · **Proposed proof**
 
-Theorem 28.1, rows 1–6 · Six sextic parameter rows; assumes cited transfer and crystalline comparisons.
+Theorem 28.1, rows 1–6 · Six weighted sums modulo p³ for p > 5. Exclude 17 in row 2 and 11 in row 4. The proof uses the comparisons in §§28.3–28.5.
 
-Z.-H. Sun, 2026, split rows: https://arxiv.org/abs/2611.16834v1
+[Z.-H. Sun, Theorems 4.6–4.10](https://arxiv.org/abs/2611.16834v1) treats split primes for rows 2–6, as cited in §28.1.
+
+[Scope and checks](PROPOSED_PROOFS.md#sextic-sums)
 
 ### EXT-R26-12
 
-[Z.-W. Sun, Open Conjectures (2011 v59) · A9](https://arxiv.org/abs/0911.5665v59) · **Dependent claim**
+[Z.-W. Sun, Open Conjectures (2011 v59) · A9](https://arxiv.org/abs/0911.5665v59) · **Proposed proof**
 
-Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1, Corollary 28.3 and Theorem 28.5 · Weighted sum, unweighted sum and exact denominator. Only the unweighted formula excludes p = 19 among the admissible primes. These results use the comparisons in §28.
 
-Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
+[Z.-H. Sun, 2013](https://doi.org/10.4064/aa159-2-6) gives related CM congruences. [Sun and Ye, Theorem 1.19](https://arxiv.org/abs/2408.09776v4) treat the unweighted split case.
+
+[Scope and checks](PROPOSED_PROOFS.md#sextic-sums)
 
 ### EXT-R26-13
 
-[Z.-W. Sun, Open Conjectures (2011 v59) · A10](https://arxiv.org/abs/0911.5665v59) · **Dependent claim**
+[Z.-W. Sun, Open Conjectures (2011 v59) · A10](https://arxiv.org/abs/0911.5665v59) · **Proposed proof**
 
-Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Corollary 28.3 and Theorem 28.5 · The unweighted sum and exact denominator belong to A10. The weighted sum is in the following remark. Only the unweighted formula excludes p = 43 among the admissible primes. These results use the comparisons in §28.
 
-Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
+[Z.-H. Sun, 2013](https://doi.org/10.4064/aa159-2-6) gives related CM congruences. [Sun and Ye, Theorem 1.20](https://arxiv.org/abs/2408.09776v4) treat the unweighted split case.
+
+[Scope and checks](PROPOSED_PROOFS.md#sextic-sums)
 
 ### EXT-R26-14
 
-[Z.-W. Sun, Open Conjectures (2011 v59) · A11](https://arxiv.org/abs/0911.5665v59) · **Dependent claim**
+[Z.-W. Sun, Open Conjectures (2011 v59) · A11](https://arxiv.org/abs/0911.5665v59) · **Proposed proof**
 
-Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1, Corollary 28.3 and Theorem 28.5 · Weighted sum, unweighted sum and exact denominator. Only the unweighted formula excludes p = 67 among the admissible primes. These results use the comparisons in §28.
 
-Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
+[Z.-H. Sun, 2013](https://doi.org/10.4064/aa159-2-6) gives related CM congruences. [Sun and Ye, Theorem 1.21](https://arxiv.org/abs/2408.09776v4) treat the unweighted split case.
+
+[Scope and checks](PROPOSED_PROOFS.md#sextic-sums)
 
 ### EXT-R26-15
 
-[Z.-W. Sun, Open Conjectures (2011 v59) · A12](https://arxiv.org/abs/0911.5665v59) · **Dependent claim**
+[Z.-W. Sun, Open Conjectures (2011 v59) · A12](https://arxiv.org/abs/0911.5665v59) · **Proposed proof**
 
-Theorem 28.1 and §28.7 · Weighted prime congruences and exact denominators for the corresponding parameters; scope depends on comparison hypotheses where cited; confirm unweighted clauses independently.
+Theorem 28.1, Corollary 28.3 and Theorem 28.5 · Weighted sum, unweighted sum and exact denominator. Only the unweighted formula excludes p = 163 among the admissible primes. These results use the comparisons in §28.
 
-Z.-H. Sun, 2013, related CM congruences: https://doi.org/10.4064/aa159-2-6
+[Z.-H. Sun, 2013](https://doi.org/10.4064/aa159-2-6) gives related CM congruences. [Sun and Ye, Theorem 1.22](https://arxiv.org/abs/2408.09776v4) treat the unweighted split case.
+
+[Scope and checks](PROPOSED_PROOFS.md#sextic-sums)
 
 ### EXT-R26-16
 
-[Z.-W. Sun, Open Conjectures (2011 v59) · Remark after A10](https://arxiv.org/abs/0911.5665v59) · **Dependent claim**
+[Z.-W. Sun, Open Conjectures (2011 v59) · Remark after A10](https://arxiv.org/abs/0911.5665v59) · **Proposed proof**
 
-Theorem 28.1 · Additional parameter in the source remark; not a distinct numbered conjecture.
+Theorem 28.1, row 9 · Weighted sum at (−960)³ for p > 5 using the comparisons in §28. This is Zudilin’s (21), recorded in the remark after A10.
+
+[W. Zudilin, (21), p. 7 in v3](https://arxiv.org/pdf/0805.2788#page=7) states the conjecture. Sun credits Zudilin in the [remark after A10](https://arxiv.org/pdf/0911.5665v59#page=10).
+
+[Scope and checks](PROPOSED_PROOFS.md#sextic-sums)
 
 ### EXT-R26-17
 
