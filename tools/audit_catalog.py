@@ -116,6 +116,9 @@ def main():
     for path, body in priority_review.outputs().items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
     print('Validated the 90-group review, its evidence, and both figures.')
+    import review_81
+    review_81.validate()
+    print('Validated the separate review of 81 entries and two additional records.')
     print('All catalogue consistency checks passed.')
 
 

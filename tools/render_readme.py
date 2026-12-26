@@ -1,6 +1,7 @@
 """Generate the GitHub source index. Run with --check to compare without writing."""
 import argparse
 import priority_review as audit
+import review_81 as review
 import csv
 import html
 import re
@@ -320,7 +321,23 @@ def entry(row):
         title = 'Square congruence at x(1−x) under the inert-prime hypothesis, with one rational constant modulo p³'
     original = [link(e['authors'] + ' (2008), eq. (21)', e['url'])
                 for e in history[i] if e['role'] == 'original-conjecture']
-    return ['<br>'.join([head, safe(title), *original]), citations(i), comment(row)]
+    refs = citations(i)
+    details = comment(row)
+    if i in review.index:
+        result = review.index[i]
+        label = review.LABELS[result['status']]
+        if result['cohort'] == 'additional':
+            label += ' (additional)'
+        new = link(label, result['argument'])
+        if i == 'SUN19-031':
+            new = link('Guillera & Zudilin, then G.-S. Mao (2019)', result['reference']) + '<br>' + new
+        if i == 'SUN19-049':
+            new = link('MS Theorem 6.1 (2026)', result['reference']) + '<br>' + new
+        if i == 'DUAL-13':
+            new = link('Long, Osburn & Swisher (2014)', 'https://arxiv.org/abs/1404.4723') + '<br>' + link('C. Wang & S.-J. Wang (2025)', result['reference']) + '<br>' + new
+        refs = new if refs == 'No proposal located' else refs+'<br>'+new
+        details = safe(result['summary'])
+    return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
 def group_link(source):
@@ -343,8 +360,8 @@ def make_index():
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     sections = ['# Supercongruences Atlas',
         '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
-        *audit.programme_section(), *audit.priority_section(), '## Source index']
+        '[Latest review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        *review.opening(table), '## Programme scope', '**Historical baseline before the 81-entry review**', *audit.programme_section()[1:], *audit.priority_section(), '## Source index']
     index = []
     for source in sources:
         if source not in primary:
@@ -353,7 +370,7 @@ def make_index():
         index.append([group_link(source), len(g), sum(r['baseline_209']=='yes' for r in g),
                       sum(r['combined_evidence_status']=='no-public-or-submission-match' for r in g),
                       sum(r['id'] in submitted for r in g)])
-    sections += ['The original number opens the paper. The catalogue ID opens the notes. Each author link leads to the proposed solution or its documented source. **MS** denotes [HexagonMath 2612.08173v1](https://hexagonmath.org/2612.08173v1).', table(['Jump to collection','Entries','Previously unmatched','Still unlinked','With MS comparison'], index),
+    sections += ['The original number opens the paper. The catalogue ID opens the notes. Each author link leads to the proposed solution or its documented source. **MS** denotes [HexagonMath 2612.08173v1](https://hexagonmath.org/2612.08173v1).', table(['Jump to collection','Entries','Previously unmatched','Unlinked at baseline','With MS comparison'], index),
         '## How to read the proposals',
         'The **Proposed solution** column records claims and contributions at their documented scope. **Proposed proof** links to the preprint or Atlas derivation. Its scope notes list the inputs used. **Complete** refers to the entire source entry at its stated precision. **Partial** covers specific clauses, primes, weights or lower precision. A refutation or a correction is marked separately. Related work, scope comparisons and announcements carry no claim of a complete proof.',
         'Contributions follow the earliest public dates located for each scope. A first deposit can precede the version checked. Equal or incomplete dates leave the relative order unresolved. A link to a remark gives the attribution there when a primary text could not be located. An empty search result does not establish that the problem is open.',
@@ -391,11 +408,12 @@ def make_index():
     cols.append(['**Total**',len(main),len(sun),len(original)])
     nms = sum(i in submitted and submitted[i]['submitted_result_type'] in ('submitted-proof-claim','submitted-proposed-proof') for i in in_main)
     sections.extend(['## Progress',
-        f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} remaining entries, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently. The seven supplementary proposals in the [scope review](docs/PROPOSED_PROOFS.md) fall outside this table.',
-        table(['Evidence displayed in the dashboard','Main entries','Sun 2019','Previously unmatched'],cols),
+        '**Pre-review counts.** For current decisions see the [81-entry review](#review-of-81-entries).',
+        f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} entries then unmatched, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently. The seven supplementary proposals in the [scope review](docs/PROPOSED_PROOFS.md) fall outside this table.',
+        table(['Evidence before the latest review','Main entries','Sun 2019','Previously unmatched'],cols),
         f'The main catalogue has public records for {a} entries. The 302-page preprint is compared with {b} of them, including {both} with another public reference. Of the {len(main)-a} entries without a linked paper, {len(main)-a-missing} have an exact arithmetic check only. In the main catalogue, {nms} entries have direct proof proposals in the preprint, including overlapping editions and prior results. The dashboard counts each source entry once.',
         'The [2019 paper matrix](catalog/sun2019_papers.csv) compares the 100 numbers with 24 manuscripts. The [230-entry review](catalog/review_230.csv) includes all [209 previously unmatched entries](catalog/pending_209.csv), of which 79 are in the 2019 edition.',
-        '[Unlinked entries](catalog/unlinked.csv) · [Original editions](catalog/public_sources.csv) · [2019 data](catalog/sun2019_progress.csv) · [Other 311 entries](catalog/public_progress.csv) · [Preprint concordance](catalog/submitted_truncated_periods.csv) · [Proposed proofs for reciprocal sums](docs/RECIPROCAL_SUMS.md)',
+        '[Baseline unlinked entries](catalog/unlinked.csv) · [Original editions](catalog/public_sources.csv) · [2019 data](catalog/sun2019_progress.csv) · [Other 311 entries](catalog/public_progress.csv) · [Preprint concordance](catalog/submitted_truncated_periods.csv) · [Proposed proofs for reciprocal sums](docs/RECIPROCAL_SUMS.md)',
         '[Selected public literature](docs/PUBLIC_PROOFS.md) · [27 exact witnesses](catalog/clause_checks.csv) · [Verification scripts](tools/) · [Back to the source index](#source-index)',
         'To regenerate the tables, the priority register and both charts from the catalogue, run ~python3 tools/render_readme.py~. Use ~--check~ to detect stale generated files. Run ~python3 tools/audit_catalog.py~ to verify the underlying register.'.replace('~',chr(96))])
     return '\n\n'.join(sections)+'\n'
@@ -409,6 +427,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     generated = audit.outputs()
     generated['README.md'] = make_index()
+    generated['docs/REVIEW_81.md'] = review.document(table, link)
     for path, result in generated.items():
         target = ROOT / path
         if args.check:

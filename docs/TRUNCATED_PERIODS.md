@@ -1,5 +1,7 @@
 # Supercongruences for Apéry-like sequences and truncated periods
 
+> This register preserves the earlier source comparison. The [81-entry review](REVIEW_81.md) gives the latest decisions for the revisited entries.
+
 [Priority review of 90 proposed proofs](PRIORITY_90.md) · [Evidence by group](../catalog/priority_90_evidence.csv)
 
 [Santiago Pineda Montoya and Vedran Menđušić, *Supercongruences for Apéry-like sequences and truncated periods*](https://hexagonmath.org/2612.08173v1) · HexagonMath 2612.08173v1 · 26 December 2026 · 302 pages · [PDF](https://hexagonmath.org/pdf/2612.08173v1) · [Source](https://hexagonmath.org/src/2612.08173v1) · [Code and reproducibility](https://doi.org/10.5281/zenodo.25647404)

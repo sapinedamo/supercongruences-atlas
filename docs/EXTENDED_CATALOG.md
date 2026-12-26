@@ -1,5 +1,7 @@
 # Extended public-source register
 
+> This register preserves the earlier source comparison. The [81-entry review](REVIEW_81.md) gives the latest decisions for the revisited entries.
+
 This supplementary register preserves additional publicly numbered conjectures outside the original 311-row atlas. The two Sun authors are distinguished: Z.-H. Sun (Zhi-Hong) and Z.-W. Sun (Zhi-Wei). This register is not included in the main dashboard totals. Matching is by formula, modulus and source version, not by number alone.
 
 ## Z.-W. Sun: Supercongruences involving dual sequences
