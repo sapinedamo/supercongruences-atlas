@@ -41,6 +41,11 @@ The [submitted 302-page manuscript](TRUNCATED_PERIODS.md) has a dedicated statem
 | [Same 2018 article](https://doi.org/10.1080/10236198.2018.1515930) | 2.6 | [J.-C. Liu, August 2020](https://arxiv.org/abs/2008.02647) | Theorem 1.2: weighted Domb sum base −2 mod p⁴; explicitly identifies source conjecture. |
 | [Z.-W. Sun, Open Conjectures on Congruences, journal 2019 edition](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | 77(i), (ii) | [J.-C. Liu, August 2020](https://arxiv.org/abs/2008.02647) | Theorems 1.1 and 1.3: weighted Domb congruence mod p⁴ and two divisibility results. The 2019 journal edition is distinct from v59; do not automatically equate their numbering. |
 
-The [2019 collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) contains 100 conjectures, some of which are not supercongruences. The complete numbered index, initial literature search and scope-level evidence register are now available in [SUN2019.md](SUN2019.md). The exact-version crosswalk to the earlier 2009–2011 preprint and exhaustive verification of all clauses remain future work.
+## Edition differences
 
-See also the [main 311-entry catalogue](../catalog/public_progress.csv) and [priority register](PRIORITY.md).
+The [2019 collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) contains [100 numbered statements](SUN2019.md). Their numbers differ from the [2011 preprint v59](https://arxiv.org/abs/0911.5665v59). Two comparisons illustrate why this matters.
+
+- The signed denominator in A26 matches [25(iv)](SUN2019.md#sun19-025) after adjusting the overall sign. Parts (i)–(iii) require three different quartic blocks. See the [submission entry](TRUNCATED_PERIODS.md#ext-r26-17).
+- The split Apéry–Lucas expression in A65(ii) recurs in [99(i)](SUN2019.md#sun19-099). The [test at 19](CHECKS.md#sun19-099) concerns the displayed nonzero branch.
+
+A complete equivalence table between all earlier editions and the 2019 text remains to be established. See the [original 311 entries](../catalog/public_progress.csv) and [priority register](PRIORITY.md).

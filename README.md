@@ -4,77 +4,80 @@ A public, source-numbered index of conjectures, proofs, counterexamples and refi
 
 **Literature audit — 26 December 2026**
 
-[Combined main table — all 411 entries](catalog/combined_progress.csv) · [Original 311 entries and public priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md) · [Extended Sun catalogue](docs/EXTENDED_CATALOG.md) · [Submitted truncated-periods manuscript](docs/TRUNCATED_PERIODS.md)
+[**Main table · 411 entries**](catalog/combined_progress.csv) · [Sun 2019 · 100 entries](docs/SUN2019.md) · [209 previously unmatched](catalog/pending_209.csv) · [100 × 24 paper matrix](catalog/sun2019_papers.csv) · [58 without linked evidence](catalog/unlinked.csv)
 
-## Research progress at a glance — public literature and submitted manuscript
+## Progress by source entry
 
-**411 source-numbered entries** across both primary registers. The [combined main table (CSV)](catalog/combined_progress.csv) places dated public evidence and the claims in [*Supercongruences for Apéry-like sequences and truncated periods* (302 pages)](docs/TRUNCATED_PERIODS.md) side by side. It retains public priority independently of submission-level coverage.
+**151 of the 209 previously unmatched entries now have evidence.** The remaining 58 include 48 in the 2019 collection and ten elsewhere. Partial results, related papers and discrepancies all count as evidence. The number of open mathematical problems cannot be inferred from this tally.
 
-| Combined evidence status (mutually exclusive) | Source entries | Meaning |
-|---|---:|---|
-| Public full-proof claim | **33** | Dated public source |
-| Public refutation claim | **1** | Dated public source |
-| Public clause refutation/correction | **1** | Not necessarily whole statement |
-| Public partial proof | **32** | Incomplete scope |
-| Public related result or candidate | **23** | Scope comparison pending |
-| Submitted proof claim (no prior public match in register) | **63** | 302-page submitted manuscript |
-| Submitted correction/refutation (no prior public match in register) | **2** | Original formula corrected or counterexample; scope varies |
-| Submitted partial proof only | **3** | Three additional rows; one overlap already counted under public full proof |
-| Submitted dependent proof claim | **6** | Hypotheses/comparisons remain |
-| Submitted scope match | **36** | Clause-level comparison pending |
-| Submitted version discrepancy | **2** | Original and published formula differ |
-| No linked public or submission-level match | **209** | Not a count of open conjectures |
-| **Total** | **411** | Source-numbered records, not distinct conjectures |
+The [302-page submission](docs/TRUNCATED_PERIODS.md) is included in the main table alongside public contributions, with a separate public status and the manuscript locator. The [230-entry audit](catalog/review_230.csv) covers all 100 numbers in the 2019 journal article and the 209 previously unmatched rows. These sets overlap in 79 identifiers. **Read each column separately.** Each row of a source edition receives one dashboard status. A conjecture can have many parts or reappear under a different number.
 
-**202 of 411 entries** have linked public literature or a submission-level mapping (90 public, 112 additional through the manuscript). **209** have neither in the current concordance, compared with 321 lacking a public match alone. The submission's 63 proof claims and two correction/refutation records are therefore visible in the principal progress table without being misrepresented as public priority or independently certified proofs. No result is counted twice in this table. An exact formula crosswalk to the 2019 journal collection remains outstanding; some source entries are duplicate statements in different editions and one is a remark.
+| Best documented evidence | All sources | Sun 2019 | Previously unmatched |
+| --- | --- | --- | --- |
+| Public full-proof claim | 40 | 1 | 4 |
+| Covered by combining public results | 3 | 2 | 1 |
+| Public refutation claim | 5 | 0 | 4 |
+| Public clause correction or refutation | 1 | 0 | 0 |
+| Exact discrepancy in a printed clause | 27 | 4 | 27 |
+| Submitted proof claim | 75 | 0 | 13 |
+| Submission plus finite checks | 1 | 1 | 0 |
+| Submitted correction or refutation | 2 | 0 | 0 |
+| Conditional deduction in this audit | 6 | 0 | 6 |
+| Public partial proof | 110 | 36 | 77 |
+| Related work, report or candidate | 33 | 7 | 16 |
+| Submitted partial proof | 4 | 1 | 1 |
+| Submitted dependent claim | 6 | 0 | 0 |
+| Versions differ | 2 | 0 | 0 |
+| Submitted scope comparison | 38 | 0 | 2 |
+| No result linked | 58 | 48 | 58 |
+| **Total** | 411 | 100 | 209 |
 
-| Original source family | Entries | Public literature linked | Submission mapping | Of which submission proof claims | Submission corrections | No public or submission match |
-|---|---:|---:|---:|---:|---:|---:|
-| Sun 2026 | 6 | 5 | 0 | 0 | 0 | 1 |
-| Liu 2024 | 4 | 2 | 0 | 0 | 0 | 2 |
-| Cui–Sun 2026 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Sun 2018 / PMD 2020 | 29 | 1 | 10 | 7 | 0 | 19 |
-| Sun 2020-A | 12 | 8 | 3 | 3 | 0 | 1 |
-| Sun 2020-B | 37 | 9 | 20 | 8 | 1 | 8 |
-| Sun 2020-C | 67 | 10 | 24 | 21 | 1 | 33 |
-| Sun 2021 | 72 | 17 | 32 | 0 | 0 | 23 |
-| Sun 2022 / AIMS | 83 | 16 | 24 | 24 | 0 | 43 |
-| Z.-W. Sun 2019 | 100 | 21 | 0 | 0 | 0 | 79 |
-| **Total** | **411** | **90** | **113** | **63** | **2** | **209** |
+There are **222** entries with at least one public record and **144** with a submission comparison. They overlap in **21** entries. Of the 66 without either, eight have a reproducible arithmetic discrepancy as their sole evidence. All 27 discrepancies are flagged separately in the combined table. See [counting rules and mathematical deductions](docs/AUDIT.md).
 
-The 113 submission-mapped rows overlap the public literature in one row, AT-040. Across both public registers there are 130 dated contribution records. The earlier 311-row public-only table and the 100-row public-only table remain available separately.
+## Which results changed the picture?
 
-## Submitted manuscript: truncated periods (302 pages)
+| Source | Earlier contributions and coverage | What is still separate |
+|---|---|---|
+| [Sun 2019, 29](docs/SUN2019.md#sun19-029) | [Z.-H. Sun](https://arxiv.org/abs/1012.3898v2) and [Sun–Ye](https://arxiv.org/abs/2408.09776v4) cover (i). [Theorem E](https://hexagonmath.org/2612.00907v1) covers (ii). | Combined implication, with credit by part. |
+| [Sun 2019, 55](docs/SUN2019.md#sun19-055) | [Wang–Sun](https://arxiv.org/abs/1910.06856) prove (i). [Beukers](https://arxiv.org/abs/2403.03301v3) and [Sun–Ye](https://arxiv.org/abs/2408.09776v4) give (ii). | The later submission also treats these values. |
+| [Sun 2019, 66](docs/SUN2019.md#sun19-066) | Earlier [Wang–Sun](https://arxiv.org/abs/1910.06850) and [Y. Zhang](https://doi.org/10.11845/sxjz.2020131b) results precede the general formula in [W. Zhang, Y. Zhang and J. Wu, 2025](https://doi.org/10.13471/j.cnki.acta.snus.ZR20240034). | Full claim follows by the multiplier substitution. |
+| [Sun 2019, 76](docs/SUN2019.md#sun19-076) | [K. Calderon](https://arxiv.org/abs/2610.04772) explicitly cites 76. [The submitted Theorem 14.4](docs/TRUNCATED_PERIODS.md#sun19-076) and [checks at 5 and 13](tools/verify_sun2019.py) give both sums. | The second base in Calderon's corollary could not be checked. Public priority for the complete pair remains unassigned. |
+| [Sun 2019, 20(ii)](docs/CHECKS.md#sun19-020), [45(ii)](docs/CHECKS.md#sun19-045), [68(ii)](docs/CHECKS.md#sun19-068), [99(i)](docs/CHECKS.md#sun19-099) | Exact discrepancies at 11, 7, 3 and 19, respectively. | Other parts and possible corrections require separate proofs. |
+| [AT-008](docs/PRIORITY.md#at-008), [AT-038](docs/PRIORITY.md#at-038), [AT-045](docs/PRIORITY.md#at-045), [AT-148](docs/PRIORITY.md#at-148) | Four full public matches in the baseline, respectively [Mao](https://doi.org/10.13140/RG.2.2.23378.73922), [Mao](https://doi.org/10.1007/s11464-024-0146-x), [Zheng](https://hexagonmath.org/2612.01552v1) and [Theorem 9.7 with Corollary 9.8](https://hexagonmath.org/2612.00906v1). | The fourth has preceding partial results. |
+| [AIMS 5.37](docs/PRIORITY.md#at-258) | [Sun–Ye, 1.22](https://arxiv.org/abs/2408.09776v4) and [Z.-H. Sun, 4.5](https://arxiv.org/abs/2611.16834) together cover the stated split classes. | The [endpoint correction](docs/AUDIT.md#other-source-editions) is needed. |
+| AIMS [5.50](docs/PRIORITY.md#at-271) and [5.51](docs/PRIORITY.md#at-272) · 2020-C [2.40](docs/PRIORITY.md#at-307) and [2.41](docs/PRIORITY.md#at-308) | [Corollary 5.4](https://hexagonmath.org/2612.08051v1) gives refutations in both editions. | Four source rows represent two predictions. |
 
-[**Supercongruences for Apéry-like sequences and truncated periods**](docs/TRUNCATED_PERIODS.md), S. Pineda Montoya and V. Menđušić, manuscript dated 25 December 2026, reported submitted to HexagonMath on 26 December. The public article URL has not yet been verified. Related code and data DOI: [10.5281/zenodo.25647404](https://doi.org/10.5281/zenodo.25647404) (as cited in the submission; not the paper DOI).
+### The submitted paper in the main table
 
-| Original source family | Catalogue entries addressed by submission |
-|---|---:|
-| Sun 2018 / PMD 2020 | 10 |
-| Sun 2020-A | 3 |
-| Sun 2020-B | 20 |
-| Sun 2020-C | 24 |
-| Sun 2021 | 32 |
-| Sun 2022 / AIMS | 24 |
-| **Total already in the 311-entry catalogue** | **113** |
+[*Supercongruences for Apéry-like sequences and truncated periods*](docs/TRUNCATED_PERIODS.md) was reported submitted to HexagonMath on 26 December 2026. A public article URL has yet to be verified. The [code DOI](https://doi.org/10.5281/zenodo.25647404) identifies the related reproducibility deposit. The [168 comparison records](catalog/submitted_truncated_periods.csv) include 144 primary and 24 supplementary items. The 144 include 76 proof claims before status precedence, six conditional deductions made in this audit, and comparisons at other levels of precision. They do not establish 144 new solutions.
 
-The [complete concordance](catalog/submitted_truncated_periods.csv) contains **137 scope records (113 primary + 24 supplementary)**; the latter are from the 2015 Domb/Almkvist–Zudilin paper (distinct from the dual-sequence paper), A9–A12, A26, Swisher, Cui–Gu–Tang, Beckwith et al. and the ternary equality. It distinguishes proof claims (63 existing catalogue entries), partial results (4), dependent claims (6), scope matches (36), corrections/refutations (2) and differences between original and published formulas (2). The 24 supplementary records comprise five proof claims (A26, Swisher E.3, F.3, SW-shifts and Cui–Gu–Tang 1.4), eight scope matches, six dependent claims (one a remark), two partial proofs and three explicitly open questions with partial advances. Across the full 137-record concordance: **68 proof claims and two correction/refutation claims**; not 70 distinct conjectures newly proved. SW-shifts is an extension and the simple cubic specialization requires the unit condition. Of the 68 proof-claim records, 67 refer to numbered conjectures and one (SW-shifts) to an extension. Section 31.1 explicitly pairs six preprint/journal entries (12 rows); grouping just those pairs yields 61 numbered proof-claim groups, plus the extension. This grouping is not an exact formula-equivalence classification (one inert assertion asks for different precision), and further overlap or prior proofs may reduce novelty.
+Of the six 2019 comparisons, [24](docs/SUN2019.md#sun19-024), [25](docs/SUN2019.md#sun19-025), [26](docs/SUN2019.md#sun19-026) and [27](docs/SUN2019.md#sun19-027) concern individual parts. The [A26 denominator](docs/TRUNCATED_PERIODS.md#ext-r26-17) matches **25(iv)** alone. Numbers 55 and 76 are detailed above. The register also records the general questions about the Swisher unit, Beckwith et al. 1.6 and unrestricted Almkvist–Zudilin uniqueness.
 
-| Problem | Submission's stated progress |
-|---|---|
-| A26 | Weighted congruence at all odd prime-power heights and exact denominator; earlier unweighted results credited |
-| Swisher E.3 / F.3 | All stated classes claimed, with earlier ordinary cases credited |
-| SW-shifts | Bounded-degree valuation law for nonnegative shifts; cubic special form under the unit condition |
-| Cui–Gu–Tang 1.4 | Three sharp congruences at every height claimed |
-| SW-unit | Equivalent class-group and local-power criteria; universal nonvanishing remains open |
-| IV-C | Stronger digit restrictions and finiteness criteria; unrestricted uniqueness remains open |
-| Beckwith 1.6 | Partial ranges and exceptional-prime bound; universal exclusion remains open |
+## Breakdown by edition
 
-The 113 mapped entries include one with earlier linked public literature. The integrated main table above includes these mappings, without upgrading any submission to publicly released status. The 302-page manuscript's §31 (pp. 282–284) explicitly distinguishes scope, corrected versions, remaining hypotheses and open questions. Prior dated public work takes precedence; no claim of new priority is made by the submission mapping.
+| Source | Entries | Previously unmatched | Now without evidence | With manuscript comparison |
+| --- | --- | --- | --- | --- |
+| Sun 2026 | 6 | 1 | 1 | 0 |
+| Liu 2024 | 4 | 2 | 0 | 0 |
+| Cui–Sun 2026 | 1 | 0 | 0 | 0 |
+| Sun 2018 / PMD 2020 | 29 | 19 | 0 | 17 |
+| Sun 2020-A | 12 | 1 | 0 | 3 |
+| Sun 2020-B | 37 | 8 | 3 | 21 |
+| Sun 2020-C | 67 | 33 | 3 | 30 |
+| Sun 2021 | 72 | 23 | 1 | 35 |
+| Sun 2022 / AIMS | 83 | 43 | 2 | 32 |
+| Z.-W. Sun 2019 | 100 | 79 | 48 | 6 |
+
+## How to use the register
+
+- [2019 article](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) · [100 comparisons](catalog/sun2019_progress.csv) · [dated contributions](catalog/sun2019_proof_history.csv)
+- [Other original editions](catalog/public_sources.csv) · [311 public status records](catalog/public_progress.csv) · [dated contributions](catalog/public_proof_history.csv) · [extended sources](docs/EXTENDED_CATALOG.md)
+- [Exact calculations](docs/CHECKS.md) · [27 witnesses](catalog/clause_checks.csv) · [conditional deductions for six source entries](docs/CONDITIONAL.md) · [consistency checks](tools/audit_catalog.py)
+- [Publication and code index](papers/README.md) · [selected proof literature](docs/PUBLIC_PROOFS.md)
 
 ## Priority and later contributions
 
-The table below illustrates the new chronology; **the complete 311-row table is [here](catalog/public_progress.csv)**, with individual detailed references and dates in the [statement-by-statement history](docs/PRIORITY.md). Earlier announcements without a publicly verified proof, weaker results and later stronger results are distinguished. Dates refer to the located public record, not receipt dates. First located does not mean absolute priority.
+The table below illustrates the chronology; **the complete 311-row table is [here](catalog/public_progress.csv)**, with individual detailed references and dates in the [statement-by-statement history](docs/PRIORITY.md). Earlier announcements without a publicly verified proof, weaker results and later stronger results are distinguished. Dates refer to the located public record, not receipt dates. First located does not mean absolute priority.
 
 | Original conjecture | Earliest located public contribution | Later proof / extension | Scope |
 |---|---|---|---|
@@ -93,39 +96,3 @@ The table below illustrates the new chronology; **the complete 311-row table is 
 | Liu 2024, 6.2 | [26 December 2026 preprint](https://hexagonmath.org/2612.08028v1) | — | All-n branches mod p⁴; higher-height input identified separately |
 | Sun 2021, 2.20–2.21 | [Z.-H. Sun, November 2026](https://arxiv.org/abs/2611.16834v1) | [S. Pineda Montoya, 9 December 2026](https://hexagonmath.org/2612.00907v1) | Earlier split evaluations; later claims of inert and full scope |
 | Sun 2021, 2.23–2.24 | [B. Chisholm et al., 2013](https://doi.org/10.3390/math1010009) | [S. Pineda Montoya, 9 December 2026](https://hexagonmath.org/2612.00906v1) | Earlier inert mod p² antecedent; later height-one and stronger affine claims |
-
-## Additional original collections
-
-The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourteen conjectures from Z.-W. Sun's *Supercongruences involving dual sequences*, selected A-numbered statements (including A26), and independently matched earlier/later proofs from other editions. These are not included in the 311-entry counts. The complete 2019 numbered collection now has its own register below; a formula-equivalence crosswalk between editions remains to be completed.
-
-## Sun 2019: all 100 original numbered conjectures
-
-[Readable catalogue and chronology](docs/SUN2019.md) · [100-row CSV](catalog/sun2019_progress.csv) · [Dated contributions CSV](catalog/sun2019_proof_history.csv) · [Search audit log](catalog/priority_search_2026-12-26.csv)
-
-| Public evidence status (2019 collection) | Entries |
-|---|---:|
-| related-only | 1 |
-| no-confirmed-match | 79 |
-| public-partial-proof | 16 |
-| public-full-proof-claim | 1 |
-| scope-candidate | 3 |
-| **Total** | **100** |
-
-**21 linked entries** and **33 contribution records**. Across the two primary registers, **90 of 411** have linked public literature; the sum is source-entry coverage, not a count of unique problems solved. Separate arXiv and HexagonMath searches were run for every 2019 number and the previous 243 unmatched entries were re-queried. [Sun 2019 original](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01). No-match rows are not certified open. The 2019 register includes preliminary scope candidates and is not exhaustive.
-
-## Public research papers and reproducibility
-
-- [Public preprint index](papers/README.md): 10 core preprints and 10 companion papers, attributed individually with links, authorship, page counts and reproducibility archives.
-- [Selected public proof literature](docs/PUBLIC_PROOFS.md): methods and references, including results not yet matched to a specific original clause.
-- [Code and reproducibility archive cited by December 2026 papers](https://doi.org/10.5281/zenodo.25642275).
-- [Stationary digit transfer and factorial-block code archive](https://doi.org/10.5281/zenodo.24996866).
-- [Companion period and reciprocal-π code archive](https://doi.org/10.5281/zenodo.25640132).
-
-## Open scope and next steps
-
-- The unrestricted Almkvist–Zudilin equality a(3n)=a(n) remains explicitly open in [HexagonMath 2612.08046v1](https://hexagonmath.org/2612.08046v1); a large finite exclusion does not settle the unbounded statement.
-- Separate higher-height Liu-type comparisons from the stated mod p⁴ result in [2612.08028v1](https://hexagonmath.org/2612.08028v1).
-- Check the 209 primary entries without any public or submission-level match (130 in the 311-row register and 79 in the 2019 register), and separately verify the 112 additional submission-mapped rows for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
-- Record subsequent proof versions and genuinely different proofs even when an earlier proof already exists. Preserve exact statement, prime range, truncation, modulus and all hypotheses.
-
-**How to contribute:** Link the original conjecture version and exact theorem or counterexample; provide the first publicly available date and subsequent versions; identify partial results and alternate proofs. A computation or a weaker congruence is not a proof of a universally quantified statement. No internal notes are used as public proof evidence.
