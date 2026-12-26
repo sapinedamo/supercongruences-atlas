@@ -41,6 +41,6 @@ The [submitted 302-page manuscript](TRUNCATED_PERIODS.md) has a dedicated statem
 | [Same 2018 article](https://doi.org/10.1080/10236198.2018.1515930) | 2.6 | [J.-C. Liu, August 2020](https://arxiv.org/abs/2008.02647) | Theorem 1.2: weighted Domb sum base −2 mod p⁴; explicitly identifies source conjecture. |
 | [Z.-W. Sun, Open Conjectures on Congruences, journal 2019 edition](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) | 77(i), (ii) | [J.-C. Liu, August 2020](https://arxiv.org/abs/2008.02647) | Theorems 1.1 and 1.3: weighted Domb congruence mod p⁴ and two divisibility results. The 2019 journal edition is distinct from v59; do not automatically equate their numbering. |
 
-The [2019 collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) contains 100 conjectures, some of which are not supercongruences. An exact-version crosswalk to the earlier 2009–2011 preprint, and a full audit of all relevant clauses, are future work. This supplementary table does not claim coverage of all 100.
+The [2019 collection](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01) contains 100 conjectures, some of which are not supercongruences. The complete numbered index, initial literature search and scope-level evidence register are now available in [SUN2019.md](SUN2019.md). The exact-version crosswalk to the earlier 2009–2011 preprint and exhaustive verification of all clauses remain future work.
 
 See also the [main 311-entry catalogue](../catalog/public_progress.csv) and [priority register](PRIORITY.md).
