@@ -1,17 +1,41 @@
 # Public manuscript and source index
 
-This page links to public mathematical records and their statement-level catalogues. The complete research archive is maintained separately by the owner. Manuscript proof claims are not certifications of correctness, priority, or peer review.
+**Authors:** Santiago Pineda Montoya and Vedran Menđušić, with individual records retaining their actual author order. This selected bibliography is based on the public [HexagonMath author profile](https://hexagonmath.org/users/user_c5dad3e6-440c-468a-9370-c9bd893d78db) and individual preprint pages, checked 26 December 2026. A public preprint is not a peer-reviewed certification.
 
-| Public record | Topic |
-| --- | --- |
-| [HexagonMath 2612.00906v1](https://hexagonmath.org/2612.00906v1) | Stationary digit transfer and supercongruences at double Hasse roots |
-| [HexagonMath 2612.00907v1](https://hexagonmath.org/2612.00907v1) | Factorial blocks at complex multiplication parameters |
-| [Zenodo 24996866](https://doi.org/10.5281/zenodo.24996866) | Reproducibility archive cited for the above papers |
-| [HexagonMath 2612.08028v1](https://hexagonmath.org/2612.08028v1) | Liu-type congruences |
-| [HexagonMath 2612.08046v1](https://hexagonmath.org/2612.08046v1) | Almkvist–Zudilin ternary equality |
-| [arXiv:2612.16252](https://arxiv.org/abs/2612.16252) | Higher Gessel–Lucas congruences |
-| [arXiv:2612.14385](https://arxiv.org/abs/2612.14385) | Quadratic total-degree truncations |
+## Supercongruences and related Apéry-like arithmetic: 10 public preprints
 
-Links are the public identifiers recorded in the project bibliography; availability and exact version may vary.
+| Authors (in publication order) | Preprint | Pages | Main topic | Code/data DOI cited by authors |
+| --- | --- | ---: | --- | --- |
+| S. Pineda Montoya | [2612.00906v1](https://hexagonmath.org/2612.00906v1) | 78 | Stationary digit transfer, double Hasse roots | [24996866](https://doi.org/10.5281/zenodo.24996866) |
+| S. Pineda Montoya | [2612.00907v1](https://hexagonmath.org/2612.00907v1) | 109 | Factorial blocks at CM parameters | [24996866](https://doi.org/10.5281/zenodo.24996866) |
+| S. Pineda Montoya, V. Menđušić | [2612.08013v1](https://hexagonmath.org/2612.08013v1) | 142 | Odd moments of Apéry-like polynomials | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08016v1](https://hexagonmath.org/2612.08016v1) | 21 | Turán determinant signs and counting laws | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08025v1](https://hexagonmath.org/2612.08025v1) | 14 | Legendre boundary identities and optimal truncation | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08028v1](https://hexagonmath.org/2612.08028v1) | 38 | Liu 6.2, both all-index branches | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08031v1](https://hexagonmath.org/2612.08031v1) | 44 | Binary and ternary valuation laws | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08046v1](https://hexagonmath.org/2612.08046v1) | 29 | Almkvist–Zudilin equality; unconditional restrictions; unrestricted uniqueness open in paper | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08050v1](https://hexagonmath.org/2612.08050v1) | 19 | Supersingular primes and CM detectors | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| S. Pineda Montoya, V. Menđušić | [2612.08051v1](https://hexagonmath.org/2612.08051v1) | 10 | Frobenius predictors, density gap and corrections | [25642275](https://doi.org/10.5281/zenodo.25642275) |
+| | **Total** | **504** | Eight joint papers (317 pages) and two solo papers (187 pages). | |
 
-See [source-numbered conjectures](../catalog/conjectures.csv), [other problems](../catalog/other_problems.csv), [external references](../docs/EXTERNAL_PROOFS.md), and [R26 trace index](../reproducibility/README.md). Consult the original mathematical statements and their exact hypotheses before citing a result.
+## Companion programme: ten public papers on Sun's series for reciprocal powers of π
+
+All ten are credited in the order **Vedran Menđušić, Santiago Pineda Montoya**. They concern real/complex period evaluations rather than being counted as additional supercongruences. Their reproducibility archive is cited as [10.5281/zenodo.25640132](https://doi.org/10.5281/zenodo.25640132).
+
+| Preprint | Pages | Topic |
+| --- | ---: | --- |
+| [2612.07946v1](https://hexagonmath.org/2612.07946v1) | 21 | Nine double sums; alternative proofs, companions, prior evaluations credited |
+| [2612.07947v1](https://hexagonmath.org/2612.07947v1) | 12 | Parametric double sums and a bilinear 1/π² identity |
+| [2612.07949v1](https://hexagonmath.org/2612.07949v1) | 23 | Seven series of types IX/X |
+| [2612.07950v1](https://hexagonmath.org/2612.07950v1) | 24 | Two outstanding type VII series and seven companions; Zudilin credited for five original evaluations |
+| [2612.07952v1](https://hexagonmath.org/2612.07952v1) | 20 | Cubes of trinomial coefficients; three alternative proofs and three companions |
+| [2612.07954v1](https://hexagonmath.org/2612.07954v1) | 30 | Twenty-one primed series and unprimed evaluations |
+| [2612.07956v1](https://hexagonmath.org/2612.07956v1) | 21 | Seven inverse central-binomial series; correction of one conjectural value |
+| [2612.07958v1](https://hexagonmath.org/2612.07958v1) | 30 | Binomial translation and modular certificates |
+| [2612.07959v1](https://hexagonmath.org/2612.07959v1) | 27 | Thirty-six modular-correspondence evaluations |
+| [2612.07960v1](https://hexagonmath.org/2612.07960v1) | 17 | Type VIII series, level-30 modular forms and companion identities |
+| **Total** | **225** | Related period work; not counted among the 504 core pages. |
+
+For the nine double sums, the public paper specifically acknowledges Jandhyala's four earlier evaluations and Park's formalizations of all nine; its contribution is alternative methods and extensions, not first priority for the nine values.
+
+See the [source-numbered catalogue](../catalog/public_sources.csv), [public proof literature](../docs/PUBLIC_PROOFS.md) and [progress dashboard](../README.md). The Zenodo identifiers above are drawn from public preprints; the actual download availability of the archives is not certified here.
