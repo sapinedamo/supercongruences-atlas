@@ -1,89 +1,71 @@
-# Supercongruences Research Atlas
+# Supercongruences Atlas
 
-**Santiago Pineda Montoya · Vedran Menđušić**  
-Research on Apéry-like sequences, binomial and hypergeometric sums, p-adic valuations, Frobenius and Cartier operators, and related arithmetic identities. The repository is maintained by Santiago Pineda Montoya. Authorship is assigned **paper by paper**, with the names and order in each public record; prior work by other researchers is credited separately.
+A public, source-numbered index of conjectures, proofs, counterexamples and refinements concerning Apéry-like sequences, binomial and hypergeometric sums, p-adic congruences and related arithmetic identities.
 
-**Public progress snapshot — 26 December 2026**
+**Literature audit — 26 December 2026**
 
-[Research papers and authorship](papers/README.md) · [Conjecture list](catalog/public_sources.csv) · [Statement-level progress](catalog/public_progress.csv) · [External proof literature](docs/PUBLIC_PROOFS.md)
+[All 311 entries and priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md)
 
-## Progress at a glance / Avance
+## Research progress at a glance
 
-| Metric | Count |
-| --- | ---: |
-| Source-numbered historical catalogue | **311** |
-| Original source families | **9** |
-| Selected public core preprints | **10** (8 joint + 2 solo) |
-| Pages of those core preprints | **504** |
-| Joint companion preprints on Sun's series for 1/π and related identities | **10** (225 pages) |
-| Public statement-to-preprint crosswalk (first audited tranche) | **11 / 311** |
-| Of those 11: public proof claims / original assertion refuted or clause corrected | **9 / 2** |
-| Explicit open problem highlighted below | **1** (IV C, not necessarily part of the 311-entry register) |
+| Public evidence status | Source entries |
+|---|---:|
+| Public full-proof claim located | **31** |
+| Public refutation claim located | **1** |
+| Public refutation/correction of a clause | **1** |
+| Public partial proof located | **16** |
+| Related result or scope match requiring closer comparison | **19** |
+| No statement-level match confirmed during this search pass | **243** |
+| **Total source-numbered entries** | **311** |
 
-The public crosswalk covers **11 of 311 source-numbered entries** (including one remark). This is catalogue coverage, **not the fraction of conjectures solved**. The other 300 entries are indexed but not yet assigned a verified public-source status here; they must not be counted as open. Related papers and clauses must not be counted twice as distinct conjectures.
+A targeted literature search was performed for every source-numbered entry. **68 entries now have linked public literature**, with **96 contribution records** in the chronological register. A full-proof claim identifies the scope asserted by the cited work, not independent certification. The remaining entries are not automatically open. Some entries are the same mathematical conjecture in different editions, and one is a remark; the figures are catalogue coverage, not counts of distinct mathematical problems solved.
 
-## Conjectures: public outcome, authors and exact scope
+| Original source family | Entries | Linked literature |
+|---|---:|---:|
+| Sun 2026 | 6 | 5 |
+| Liu 2024 | 4 | 2 |
+| Cui–Sun 2026 | 1 | 1 |
+| Sun 2018 / PMD 2020 | 29 | 1 |
+| Sun 2020-A | 12 | 7 |
+| Sun 2020-B | 37 | 9 |
+| Sun 2020-C | 67 | 10 |
+| Sun 2021 | 72 | 17 |
+| Sun 2022 / AIMS | 83 | 16 |
 
-🟢 = proof claimed in a public preprint; 🔴 = original formula refuted or a clause corrected; 🟡 = partial or dependent scope; ⚪ = an open question explicitly identified in the cited work. These labels report mathematical claims in cited records, not independent certification or journal peer review.
+## Priority and later contributions
 
-| Catalogue ID | Conjecture / original source | Status | Authors of the public contribution | Result and evidence |
-| --- | --- | --- | --- | --- |
-| AT-001 | Z.-H. Sun 2026, 4.1 | 🔴 Refuted generally | Pineda Montoya & Menđušić | Holds at m=1; counterexamples for every m≥2 and prime p>4m. Full modular classification in [08013](https://hexagonmath.org/2612.08013v1). |
-| AT-002 | Z.-H. Sun 2026, 4.2 | 🟢 Proof claim | Pineda Montoya & Menđušić | Cubic moment clauses; higher precision and earlier cases credited. [08013](https://hexagonmath.org/2612.08013v1) |
-| AT-003 | Z.-H. Sun 2026, 4.3 | 🟢 Proof claim | Pineda Montoya & Menđušić | Quintic moment clauses; see combined ten clauses and prior work below. [08013](https://hexagonmath.org/2612.08013v1) |
-| AT-004 | Z.-H. Sun 2026, Remark 4.3 | 🟢 Proof claim | Pineda Montoya & Menđušić | Five first-moment evaluations. [08013](https://hexagonmath.org/2612.08013v1) |
-| AT-009 | J.-C. Liu 2024, 6.2 (δ) | 🟢 Proof claim | Pineda Montoya & Menđušić | Almkvist–Zudilin branch mod p⁴ for all n≥1 and p≥5. [08028](https://hexagonmath.org/2612.08028v1) |
-| AT-010 | J.-C. Liu 2024, 6.2 (ζ) | 🟢 Proof claim | Pineda Montoya & Menđušić | Second branch mod p⁴ for all n≥1 and p≥5; boundary identity. [08028](https://hexagonmath.org/2612.08028v1) |
-| AT-162 | Z.-H. Sun 2021, 2.20 | 🟢 Proof claim | Pineda Montoya | New inert evaluations with earlier split results. [00907](https://hexagonmath.org/2612.00907v1) |
-| AT-163 | Z.-H. Sun 2021, 2.21 | 🟢 Proof claim | Pineda Montoya | New inert evaluations with earlier split results. [00907](https://hexagonmath.org/2612.00907v1) |
-| AT-164 | Z.-H. Sun 2021, 2.22 | 🔴 Clause corrected | Pineda Montoya | Corrected denominator for false split cubic clause; not a blanket classification of other clauses. [00907](https://hexagonmath.org/2612.00907v1) |
-| AT-165 | Z.-H. Sun 2021, 2.23 | 🟢 Proof claim | Pineda Montoya | Original height-one scope with stronger inert affine precision. [00906](https://hexagonmath.org/2612.00906v1) |
-| AT-166 | Z.-H. Sun 2021, 2.24 | 🟢 Proof claim | Pineda Montoya | Original height-one scope with stronger inert affine precision. [00906](https://hexagonmath.org/2612.00906v1) |
+The table below illustrates the new chronology; **the complete 311-row table is [here](catalog/public_progress.csv)**, with individual detailed references and dates in the [statement-by-statement history](docs/PRIORITY.md). Earlier announcements without a publicly verified proof, weaker results and later stronger results are distinguished. Dates refer to the located public record, not receipt dates. First located does not mean absolute priority.
 
-**Priority and dependencies.** The joint odd-moment paper attributes seven of its ten cubic/quintic original-precision evaluations to Li and Sun; it reports the three further original cases and stronger precisions. The Liu 6.2 paper's all-n mod p⁴ claims are distinguished from its higher-height extensions using three preprints by R. Blanco Gómez. For Sun's 2021 conjectures the earlier split-prime evaluations and the Chisholm–Deines–Long–Nebe–Swisher result are credited by the respective papers. The complete CSV preserves links to exact versions. For other authors and antecedents see [public proof literature](docs/PUBLIC_PROOFS.md).
+| Original conjecture | Earliest located public contribution | Later proof / extension | Scope |
+|---|---|---|---|
+| Sun 2018 / PMD 2020, 4.29 | [V. J. W. Guo, 2014](https://arxiv.org/abs/1404.6978) | [G.-S. Mao, 2021](https://arxiv.org/abs/2111.08778) | Earlier mod p³; later mod p⁴ |
+| Sun 2020-A, 2.1–2.2 | [J.-C. Liu and H.-X. Ni, 2021](https://doi.org/10.21136/CMJ.2021.0384-20) | — | Two G-number congruences |
+| Sun 2020-A, 3.2 | [G.-S. Mao, 2021](https://www.researchgate.net/publication/356474580_ON_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_APERY-LIKE_NUMBERS_V_n) | [Z.-H. Sun and D. Ye, 2024](https://arxiv.org/abs/2408.09776v4) | Base 32 and other ordinary branches; total scope not verified |
+| Sun 2020-B, 5.1 | [G.-S. Mao and L. Wang, 2024](https://www.cambridge.org/core/journals/proceedings-of-the-edinburgh-mathematical-society/article/abs/proof-of-some-conjectural-congruences-involving-apery-and-aperylike-numbers/379AFC672231F9B2710592698C35F222), candidate scope | [J.-C. Liu, March 2024](https://arxiv.org/abs/2403.19503); [April 2024](https://arxiv.org/abs/2404.16636) | Index congruences by sequence; partial coverage |
+| Sun 2021, 3.5–3.6 | [G.-S. Mao and Y. Liu, 2021](https://arxiv.org/abs/2112.00511v3), related | [G.-S. Mao and M. J. Schlosser, 23 December 2021](https://arxiv.org/abs/2112.12732v1) | Full proof claimed in the latter paper; check small-prime hypotheses |
+| Sun 2022 / AIMS, 3.5–3.7 | [O. Babanskyy, October 2026](https://hexagonmath.org/2610.00578v1) (earlier aiXiv deposit reported) | [3.6](https://hexagonmath.org/2611.00550v1), [3.7](https://hexagonmath.org/2611.00551v1) | Three separate proof claims; prior coefficient antecedents in history |
+| Sun 2022 / AIMS, 5.47–5.49 | [Z.-H. Sun, 2022](https://arxiv.org/abs/2204.10132), partial for 5.48 | [G.-S. Mao, 2025](https://www.researchgate.net/publication/397251915_Conjectural_congruences_involving_product_of_two_binomial_coefficients) | Three proof claims, with earlier partial results |
+| Sun 2026, 4.1 | [ElonSG / Omega, 6 November 2026](https://github.com/the-omega-institute/trureturing/issues/27219), reported announcement | [S. Pineda Montoya and V. Menđušić, 26 December 2026](https://hexagonmath.org/2612.08013v1) | Reported earlier announcement; later general refutation claim |
+| Sun 2026, 4.2–4.3 | [Y.-T. Li and Z.-H. Sun, 23 September 2026](https://arxiv.org/abs/2609.28098v1) | [S. Pineda Montoya and V. Menđušić, 26 December 2026](https://hexagonmath.org/2612.08013v1) | Seven earlier clauses; claims remaining three and stronger precision |
+| Sun 2026, 5.2 | [Omega Institute, 2026](https://www.trureturing.org/research/sun-lowercase-turan-conjecture-52/) | [26 December 2026 preprint](https://hexagonmath.org/2612.08016v1) | Formal proof record (exact public date unresolved) and proof/extension claims; sequence not asserted |
+| Cui–Sun 2026, 2.1 | [Omega Institute, October 2026](https://the-omega-institute.github.io/trureturing-mdbook/Library/Analytic/cuisun2026legendre.html) | [26 December 2026 preprint](https://hexagonmath.org/2612.08025v1) | Formal telescoper proof record; later classification and uniqueness |
+| Liu 2024, 6.2 | [26 December 2026 preprint](https://hexagonmath.org/2612.08028v1) | — | All-n branches mod p⁴; higher-height input identified separately |
+| Sun 2021, 2.20–2.21 | [Z.-H. Sun, November 2026](https://arxiv.org/abs/2611.16834v1) | [S. Pineda Montoya, 9 December 2026](https://hexagonmath.org/2612.00907v1) | Earlier split evaluations; later claims of inert and full scope |
+| Sun 2021, 2.23–2.24 | [B. Chisholm et al., 2013](https://doi.org/10.3390/math1010009) | [S. Pineda Montoya, 9 December 2026](https://hexagonmath.org/2612.00906v1) | Earlier inert mod p² antecedent; later height-one and stronger affine claims |
 
-## Research programme with Vedran Menđušić
+## Public research papers and reproducibility
 
-All eight preprints in this table are coauthored **Santiago Pineda Montoya, Vedran Menđušić** in that order. Published as preprints on 26 December 2026.
+- [Public preprint index](papers/README.md): 10 core preprints and 10 companion papers, attributed individually with links, authorship, page counts and reproducibility archives.
+- [Selected public proof literature](docs/PUBLIC_PROOFS.md): methods and references, including results not yet matched to a specific original clause.
+- [Code and reproducibility archive cited by December 2026 papers](https://doi.org/10.5281/zenodo.25642275).
+- [Stationary digit transfer and factorial-block code archive](https://doi.org/10.5281/zenodo.24996866).
+- [Companion period and reciprocal-π code archive](https://doi.org/10.5281/zenodo.25640132).
 
-| Problem family | Current public progress | Preprint |
-| --- | --- | --- |
-| Odd Apéry-like moments | 🟢🔴 Proof and counterexample families; all ten cubic/quintic clauses addressed, precision strengthened | [08013 · 142 pp.](https://hexagonmath.org/2612.08013v1) |
-| Turán determinants | 🟢 Sign thresholds, density laws and moving-gap extensions | [08016 · 21 pp.](https://hexagonmath.org/2612.08016v1) |
-| Legendre sums | 🟢 Boundary existence criteria, uniqueness and optimal truncation sets | [08025 · 14 pp.](https://hexagonmath.org/2612.08025v1) |
-| Liu 6.2 | 🟢 Both all-n branches; 🟡 higher-height input separately identified | [08028 · 38 pp.](https://hexagonmath.org/2612.08028v1) |
-| Sporadic sequences δ and ζ | 🟢 Binary valuation laws and ternary stabilization and deviations | [08031 · 44 pp.](https://hexagonmath.org/2612.08031v1) |
-| Almkvist–Zudilin ternary equality | 🟡 Strong finite exclusion and sparsity; ⚪ unrestricted uniqueness remains open | [08046 · 29 pp.](https://hexagonmath.org/2612.08046v1) |
-| Cubic/quartic binomial sums | 🟢 Claimed classification of finite detectors and infinitude of vanishing primes beyond CM parameters | [08050 · 19 pp.](https://hexagonmath.org/2612.08050v1) |
-| Frobenius density gap | 🟢🔴 Minimal detecting field, sharp gap 5/6 (or certainty), refutations of constant products and square prediction | [08051 · 10 pp.](https://hexagonmath.org/2612.08051v1) |
+## Open scope and next steps
 
-Code and reproducibility cited in those papers: [10.5281/zenodo.25642275](https://doi.org/10.5281/zenodo.25642275).
+- The unrestricted Almkvist–Zudilin equality a(3n)=a(n) remains explicitly open in [HexagonMath 2612.08046v1](https://hexagonmath.org/2612.08046v1); a large finite exclusion does not settle the unbounded statement.
+- Separate higher-height Liu-type comparisons from the stated mod p⁴ result in [2612.08028v1](https://hexagonmath.org/2612.08028v1).
+- Check the 243 unmatched entries for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
+- Record subsequent proof versions and genuinely different proofs even when an earlier proof already exists. Preserve exact statement, prime range, truncation, modulus and all hypotheses.
 
-## Individual work and companion series
-
-Santiago Pineda Montoya's [stationary digit transfer](https://hexagonmath.org/2612.00906v1) (78 pages) and [factorial blocks at CM parameters](https://hexagonmath.org/2612.00907v1) (109 pages) address Sun's conjectures and provide uniform block laws; the latter also treats Z.-W. Sun's conjectures 5.3 and 21 and the Euler-number family at base 648. Code archive cited: [10.5281/zenodo.24996866](https://doi.org/10.5281/zenodo.24996866).
-
-A separate series of ten papers is coauthored in the order **Vedran Menđušić, Santiago Pineda Montoya**. It studies Sun's series for 1/π, binomial double sums, companion identities and modular transfer. These are related period results, **not 10 additional supercongruences**. See the [complete companion paper list and attribution](papers/README.md#companion-programme-ten-public-papers-on-suns-series-for-reciprocal-powers-of-π); [code archive cited](https://doi.org/10.5281/zenodo.25640132).
-
-## Open problems and roadmap
-
-| Priority | Problem | Public state and next step |
-| ---: | --- | --- |
-| 1 | IV C / Almkvist–Zudilin equality, Conjecture 1.1 | ⚪ Show that a(3n)=a(n) has no positive solutions other than n=1. [08046](https://hexagonmath.org/2612.08046v1) reports exclusion through 10^(10,000,000), very sparse potential solutions and necessary digit/phase restrictions. Seek an unbounded exclusion, not a larger finite search alone. |
-| 2 | Higher-height Liu-type comparisons | 🟡 The cited preprint separates the proof at p⁴ from higher-height input. Trace the integral Frobenius inputs and test the exact scope of the generalization. |
-| 3 | Complete source-to-result concordance | The 311 original entries remain a research catalogue. Extend the 11 public mappings, including outside proofs and counterexamples, at the level of individual clauses. |
-| 4 | Other public literature | Check exact formulations and later proofs in the Swisher, Cui–Gu–Tang and Beckwith et al. literature before assigning closure or priority; see [references](docs/PUBLIC_PROOFS.md). A missing public status is not proof that a problem is globally open. |
-
-## How to use the list
-
-- [All 311 source-numbered entries](catalog/public_sources.csv): original version, conjecture number and public source link.
-- [Public progress in CSV](catalog/public_progress.csv): exact statement, authors, proof status, scope and public preprint.
-- [Public paper index](papers/README.md): authorship, pages and reproducibility references for 20 selected preprints.
-- [Prior proof literature](docs/PUBLIC_PROOFS.md): public articles including work by Liu, Ni, Mao, Schlosser, Wang, Sun, Ye, Beukers, Straub and Swisher.
-- [HexagonMath author profile](https://hexagonmath.org/users/user_c5dad3e6-440c-468a-9370-c9bd893d78db): source for the public record.
-
-## Reproducibility and updates
-
-Use the exact original theorem/conjecture version, prime range, modulus, finite certificate where relevant, and reference to the source of every proof or counterexample. Distinguish previous proofs, new proof claims, refinements, counterexamples, conditional results and numerical evidence. Finite GPU or CPU checks are not a substitute for a proof of a universally quantified assertion. DOI links are as stated in the public manuscripts; their download availability is not independently certified.
-
-The public index is restricted to publicly documented material. The fuller research archive is maintained separately; manuscript versions that are not public are not classified here.
+**How to contribute:** Link the original conjecture version and exact theorem or counterexample; provide the first publicly available date and subsequent versions; identify partial results and alternate proofs. A computation or a weaker congruence is not a proof of a universally quantified statement. No internal notes are used as public proof evidence.
