@@ -18,6 +18,14 @@ This selected bibliography records each preprint individually, in the author ord
 | S. Pineda Montoya, V. Menđušić | [2612.08051v1](https://hexagonmath.org/2612.08051v1) | 10 | Frobenius predictors, density gap and corrections | [25642275](https://doi.org/10.5281/zenodo.25642275) |
 | | **Total** | **504** | Eight joint papers (317 pages) and two solo papers (187 pages). | |
 
+## Submitted manuscript awaiting public release
+
+| Authors (manuscript order) | Title and submission status | Pages | Reproducibility DOI cited |
+|---|---|---:|---|
+| S. Pineda Montoya, V. Menđušić | [Supercongruences for Apéry-like sequences and truncated periods](../docs/TRUNCATED_PERIODS.md) — reported submitted to HexagonMath 26 December 2026; public article record not yet verified | 302 | [25647404](https://doi.org/10.5281/zenodo.25647404) |
+
+The 302 pages are not included in the 504 publicly released core pages. The related code DOI is not an article identifier and its download access has not been verified. [Statement-by-statement coverage and priority notes](../docs/TRUNCATED_PERIODS.md).
+
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 
 These papers concern real/complex period evaluations rather than being counted as additional supercongruences. Their reproducibility archive is cited as [10.5281/zenodo.25640132](https://doi.org/10.5281/zenodo.25640132).
