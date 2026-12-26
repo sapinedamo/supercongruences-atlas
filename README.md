@@ -8,17 +8,19 @@ A public, source-numbered index of conjectures, proofs, counterexamples and refi
 
 ## Research progress at a glance
 
+**411 source-numbered entries** in the two primary registers: the previous 311 entries plus the complete [Sun 2019 collection (100 entries)](docs/SUN2019.md). The two registers are counted separately below to preserve original edition numbering.
+
 | Public evidence status | Source entries |
 |---|---:|
-| Public full-proof claim located | **31** |
+| Public full-proof claim located | **32** |
 | Public refutation claim located | **1** |
 | Public refutation/correction of a clause | **1** |
 | Public partial proof located | **16** |
 | Related result or scope match requiring closer comparison | **19** |
-| No statement-level match confirmed during this search pass | **243** |
+| No statement-level match confirmed during this search pass | **242** |
 | **Total source-numbered entries** | **311** |
 
-A targeted literature search was performed for every source-numbered entry. **68 entries now have linked public literature**, with **96 contribution records** in the chronological register. A full-proof claim identifies the scope asserted by the cited work, not independent certification. The remaining entries are not automatically open. Some entries are the same mathematical conjecture in different editions, and one is a remark; the figures are catalogue coverage, not counts of distinct mathematical problems solved.
+A targeted literature search was performed for every source-numbered entry. **69 entries now have linked public literature**, with **97 contribution records** in the chronological register. A full-proof claim identifies the scope asserted by the cited work, not independent certification. The remaining entries are not automatically open. Some entries are the same mathematical conjecture in different editions, and one is a remark; the figures are catalogue coverage, not counts of distinct mathematical problems solved.
 
 | Original source family | Entries | Linked literature |
 |---|---:|---:|
@@ -26,7 +28,7 @@ A targeted literature search was performed for every source-numbered entry. **68
 | Liu 2024 | 4 | 2 |
 | Cui–Sun 2026 | 1 | 1 |
 | Sun 2018 / PMD 2020 | 29 | 1 |
-| Sun 2020-A | 12 | 7 |
+| Sun 2020-A | 12 | 8 |
 | Sun 2020-B | 37 | 9 |
 | Sun 2020-C | 67 | 10 |
 | Sun 2021 | 72 | 17 |
@@ -58,7 +60,7 @@ The [complete concordance](catalog/submitted_truncated_periods.csv) also contain
 | IV-C | Stronger digit restrictions and finiteness criteria; unrestricted uniqueness remains open |
 | Beckwith 1.6 | Partial ranges and exceptional-prime bound; universal exclusion remains open |
 
-The 113 mapped entries include one with earlier linked public literature. **180 of the 311 entries now have either a linked public contribution or a submission-level mapping.** Public proof counts above remain unchanged pending the public release. Prior dated public work takes precedence; no claim of new priority is made by the submission mapping.
+The 113 mapped entries include one with earlier linked public literature. **181 of the 311 entries now have either a linked public contribution or a submission-level mapping.** The submission is excluded from public-proof counts pending public release. Prior dated public work takes precedence; no claim of new priority is made by the submission mapping.
 
 ## Priority and later contributions
 
@@ -68,6 +70,7 @@ The table below illustrates the new chronology; **the complete 311-row table is 
 |---|---|---|---|
 | Sun 2018 / PMD 2020, 4.29 | [V. J. W. Guo, 2014](https://arxiv.org/abs/1404.6978) | [G.-S. Mao, 2021](https://arxiv.org/abs/2111.08778) | Earlier mod p³; later mod p⁴ |
 | Sun 2020-A, 2.1–2.2 | [J.-C. Liu and H.-X. Ni, 2021](https://doi.org/10.21136/CMJ.2021.0384-20) | — | Two G-number congruences |
+| Sun 2020-A, 2.3 | [Huimin Zheng, 18 December 2026](https://hexagonmath.org/2612.03955v1) | — | All six branches modulo p² claimed; Lean check reported, source not included |
 | Sun 2020-A, 3.2 | [G.-S. Mao, 2021](https://www.researchgate.net/publication/356474580_ON_SOME_CONJECTURAL_CONGRUENCES_INVOLVING_APERY-LIKE_NUMBERS_V_n) | [Z.-H. Sun and D. Ye, 2024](https://arxiv.org/abs/2408.09776v4) | Base 32 and other ordinary branches; total scope not verified |
 | Sun 2020-B, 5.1 | [G.-S. Mao and L. Wang, 2024](https://www.cambridge.org/core/journals/proceedings-of-the-edinburgh-mathematical-society/article/abs/proof-of-some-conjectural-congruences-involving-apery-and-aperylike-numbers/379AFC672231F9B2710592698C35F222), candidate scope | [J.-C. Liu, March 2024](https://arxiv.org/abs/2403.19503); [April 2024](https://arxiv.org/abs/2404.16636) | Index congruences by sequence; partial coverage |
 | Sun 2021, 3.5–3.6 | [G.-S. Mao and Y. Liu, 2021](https://arxiv.org/abs/2112.00511v3), related | [G.-S. Mao and M. J. Schlosser, 23 December 2021](https://arxiv.org/abs/2112.12732v1) | Full proof claimed in the latter paper; check small-prime hypotheses |
@@ -83,7 +86,22 @@ The table below illustrates the new chronology; **the complete 311-row table is 
 
 ## Additional original collections
 
-The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourteen conjectures from Z.-W. Sun's *Supercongruences involving dual sequences*, selected A-numbered statements (including A26), and independently matched earlier/later proofs from other editions. These are not included in the 311-entry counts. A full crosswalk of the 2019 100-conjecture collection remains to be checked.
+The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourteen conjectures from Z.-W. Sun's *Supercongruences involving dual sequences*, selected A-numbered statements (including A26), and independently matched earlier/later proofs from other editions. These are not included in the 311-entry counts. The complete 2019 numbered collection now has its own register below; a formula-equivalence crosswalk between editions remains to be completed.
+
+## Sun 2019: all 100 original numbered conjectures
+
+[Readable catalogue and chronology](docs/SUN2019.md) · [100-row CSV](catalog/sun2019_progress.csv) · [Dated contributions CSV](catalog/sun2019_proof_history.csv) · [Search audit log](catalog/priority_search_2026-12-26.csv)
+
+| Public evidence status (2019 collection) | Entries |
+|---|---:|
+| related-only | 1 |
+| no-confirmed-match | 79 |
+| public-partial-proof | 16 |
+| public-full-proof-claim | 1 |
+| scope-candidate | 3 |
+| **Total** | **100** |
+
+**21 linked entries** and **33 contribution records**. Across the two primary registers, **90 of 411** have linked public literature; the sum is source-entry coverage, not a count of unique problems solved. Separate arXiv and HexagonMath searches were run for every 2019 number and the previous 243 unmatched entries were re-queried. [Sun 2019 original](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01). No-match rows are not certified open. The 2019 register includes preliminary scope candidates and is not exhaustive.
 
 ## Public research papers and reproducibility
 
@@ -97,7 +115,7 @@ The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourtee
 
 - The unrestricted Almkvist–Zudilin equality a(3n)=a(n) remains explicitly open in [HexagonMath 2612.08046v1](https://hexagonmath.org/2612.08046v1); a large finite exclusion does not settle the unbounded statement.
 - Separate higher-height Liu-type comparisons from the stated mod p⁴ result in [2612.08028v1](https://hexagonmath.org/2612.08028v1).
-- Check the 243 entries without a confirmed public statement-level match (112 have a submission-level mapping) for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
+- Check the 242 entries without a confirmed public statement-level match (112 have a submission-level mapping) for exact-equivalent formulas, older preprints, journal versions, formal proofs and different conjecture numbering. Also verify the 19 scope candidates before treating them as proof matches.
 - Record subsequent proof versions and genuinely different proofs even when an earlier proof already exists. Preserve exact statement, prime range, truncation, modulus and all hypotheses.
 
 **How to contribute:** Link the original conjecture version and exact theorem or counterexample; provide the first publicly available date and subsequent versions; identify partial results and alternate proofs. A computation or a weaker congruence is not a proof of a universally quantified statement. No internal notes are used as public proof evidence.
