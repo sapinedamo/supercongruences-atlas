@@ -4,7 +4,7 @@ A public, source-numbered index of conjectures, proofs, counterexamples and refi
 
 **Literature audit — 26 December 2026**
 
-[All 311 entries and priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md)
+[All 311 entries and priority](catalog/public_progress.csv) · [Readable chronological proof history](docs/PRIORITY.md) · [All dated contributions (CSV)](catalog/public_proof_history.csv) · [Original sources](catalog/public_sources.csv) · [Public preprints](papers/README.md) · [Extended Sun catalogue](docs/EXTENDED_CATALOG.md)
 
 ## Research progress at a glance
 
@@ -52,6 +52,10 @@ The table below illustrates the new chronology; **the complete 311-row table is 
 | Liu 2024, 6.2 | [26 December 2026 preprint](https://hexagonmath.org/2612.08028v1) | — | All-n branches mod p⁴; higher-height input identified separately |
 | Sun 2021, 2.20–2.21 | [Z.-H. Sun, November 2026](https://arxiv.org/abs/2611.16834v1) | [S. Pineda Montoya, 9 December 2026](https://hexagonmath.org/2612.00907v1) | Earlier split evaluations; later claims of inert and full scope |
 | Sun 2021, 2.23–2.24 | [B. Chisholm et al., 2013](https://doi.org/10.3390/math1010009) | [S. Pineda Montoya, 9 December 2026](https://hexagonmath.org/2612.00906v1) | Earlier inert mod p² antecedent; later height-one and stronger affine claims |
+
+## Additional original collections
+
+The [extended public-source register](docs/EXTENDED_CATALOG.md) adds the fourteen conjectures from Z.-W. Sun's *Supercongruences involving dual sequences*, selected A-numbered statements (including A26), and independently matched earlier/later proofs from other editions. These are not included in the 311-entry counts. A full crosswalk of the 2019 100-conjecture collection remains to be checked.
 
 ## Public research papers and reproducibility
 
