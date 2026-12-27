@@ -311,6 +311,9 @@ def comment(row):
     return result
 
 
+proof_review={v:record for record in read('comparison_28') for v in record['records'].split(' / ')}
+assert len(proof_review)==34 and len({r['family'] for r in proof_review.values()})==28
+
 def entry(row):
     i = row['id']
     label = row['original_number']
@@ -364,6 +367,16 @@ def entry(row):
     if i=='DUAL-13':
         title = 'Eight square-sum congruences for Catalan transforms at −16, −27, −64 and −432'
         refs += '<br>' + link('Parameter extension','docs/CATALAN_82.md')
+    if i in proof_review:
+        review_item=proof_review[i]
+        refs+='<br>'+link('Complete proof candidate · '+review_item['paper'],'docs/COMPARISON_REVIEW.md')
+    if i in {'AT-256','AT-257'}:
+        refs+='<br>'+link('Complete proof candidate · X, D','docs/VI_XD_review.md')
+        details+=' The proposed proof includes the exceptional primes of the journal version.'
+    if i=='AT-255':
+        refs+='<br>'+link('Proposed proof of (i) · (ii) partial','docs/CM19.md')
+    if i=='SUN19-082':
+        refs='<br>'.join([link('Earlier Lean reports · '+k,'https://lefttosolve.com/p/oeis-'+k.lower()) for k in ('A278415','A275027','A278405')]+[refs])
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
@@ -388,6 +401,22 @@ def make_index():
     sections = ['# Supercongruences Atlas',
         '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
         '[Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        '''## Review of 28 proof candidates
+
+**28 families across 34 source entries have complete proof candidates in the indicated editions.** The 20 comparison cases and eight additional cases are already in the two registers below. Repeated editions count once. This is a review of proposed arguments, with no claim of priority or independent certification.
+
+| Group | Families | Statements | Verification |
+| --- | ---: | --- | --- |
+| IV | 4 | PMD 4.8 and AIMS 5.20–5.22 | [Marked periods and the septic unit](docs/IV_V_review.md) |
+| V | 13 | Z.-W. Sun 2019, 85–97 | [Conjugate endpoints and signs](docs/IV_V_review.md) |
+| VI | 2 | Z.-W. Sun 2019, 25 and 27 | [All multipliers and branch primes](docs/VI_XD_review.md) |
+| X, D | 1 | Z.-H. Sun 2020-C, 2.35 | [Sextic comparison at −43](docs/VI_XD_review.md) |
+| IX | 4 | AIMS 5.28, 5.30 and 2021, 2.30–2.31 | [Cartier traces and modular derivatives](docs/IX_X_review.md) |
+| X, B–C | 4 | AIMS 5.6, 5.23, 5.24, 5.31 | [Reciprocal moments](docs/IX_X_review.md) |
+
+[All 28 families and original links](docs/COMPARISON_REVIEW.md) · [CSV](catalog/comparison_28.csv) · [Exact checks and CUDA replay](tools/period_jets/README.md)
+
+**Outside the 28.** AIMS 5.34(i) has a [split proof candidate](docs/CM19.md). The floor-binomial evaluation in 5.34(ii) remains open in this review. The 2,569 inert tests support that evaluation. They do not prove it.''',
         '## Factorial blocks and truncated periods',
         '**15 further records in 11 families have proposed proofs outside the review of 81.** The [crosswalk](catalog/period_comparisons.csv) includes previously covered statements, corrections and related results. Only the rows marked yes in its additional proposal column enter this count.',
         table(['Argument','Additional records','Families','Catalogue IDs'],[

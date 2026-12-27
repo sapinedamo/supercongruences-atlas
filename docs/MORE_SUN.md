@@ -2,7 +2,7 @@
 
 [2019 source, pp. 13–14](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) · [earlier formulation of (ii), Conjecture 5.5](https://arxiv.org/pdf/0911.2415#page=21) · [exact checks](../tools/check_sun82extra.py)
 
-The four parts now have proposed proofs or earlier coverage. The [block argument](SUN15III.md) supplies both assertions of (iii), for all three bases and all positive lengths, with the weak valuation bound. A strict reading of the extracted inequality fails at length one. This note supplies the remaining arguments. No priority claim is made for the method or the result. Part (iv) was already a direct consequence of two evaluations by Z.-H. Sun.
+The four parts now have proposed proofs or earlier coverage. The [block argument](SUN15III.md) supplies both assertions of (iii), for all three bases and all positive lengths, with the non-strict valuation bound printed on [page 13](https://www.researchgate.net/profile/Zhi-Wei-Sun/publication/336577970_Open_Conjectures_on_Congruences/links/5da8771092851caa1babda58/Open-Conjectures-on-Congruences.pdf#page=13). Equality occurs at length one and at all even prime powers. This note supplies the remaining arguments. No priority claim is made for the method or the result. Part (iv) was already a direct consequence of two evaluations by Z.-H. Sun.
 
 Let $p$ be an odd prime, $h=(p-1)/2$, $B_k=\binom{2k}k$, $H_n=\sum_{j=1}^n 1/j$, $q=(2^{p-1}-1)/p$. Expansion of $2^p$ modulo $p^2$ gives $2q\equiv \sum_{j=1}^{p-1}(-1)^{j-1}/j=-H_h\bmod p$, since $H_{p-1}=0\bmod p$.
 

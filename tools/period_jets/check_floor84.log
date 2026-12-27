@@ -1,0 +1,7 @@
+All eighteen rational carry coefficients verified.
+q 7 split checks mod p^3 45 inert primes counted 47
+q 11 split checks mod p^3 45 inert primes counted 47
+q 19 split checks mod p^3 46 inert normalizations tested for q=19 46
+q 43 split checks mod p^3 48 inert primes counted 44
+q 67 split checks mod p^3 50 inert primes counted 42
+q 163 split checks mod p^3 38 inert primes counted 54

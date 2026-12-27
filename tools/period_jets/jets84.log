@@ -1,0 +1,1 @@
+{"primes": 52, "last_prime": 251, "direct_primes": 52, "checks": {"lucas": 1759, "gram": 978, "transfer_n1": 467, "sextic": 197, "cubic_inert": 25, "branch_products": 7, "split_or_inert": 190}, "residue_slots": 5876, "failures": 0, "digest": "7365593a8a94296bdc82eaf8010ac1428453b6bcedc137cf0d7001da629c64a3"}

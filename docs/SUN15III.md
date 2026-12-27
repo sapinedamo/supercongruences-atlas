@@ -1,6 +1,6 @@
 # A proposed proof of Sun 15(iii)
 
-The numbering is from [Z.-W. Sun, Open Conjectures on Congruences, 2019, pp. 13–14](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences). This is a repository argument for review. For all four parts see the [complete argument](MORE_SUN.md). The valuation bound uses the weak inequality. If an extracted greater-than sign is read strictly, length one already contradicts it since both sides then equal zero.
+The numbering is from [Z.-W. Sun, Open Conjectures on Congruences, 2019, pp. 13–14](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences). This is a repository argument for review. For all four parts see the [complete argument](MORE_SUN.md). The [printed inequality on page 13](https://www.researchgate.net/profile/Zhi-Wei-Sun/publication/336577970_Open_Conjectures_on_Congruences/links/5da8771092851caa1babda58/Open-Conjectures-on-Congruences.pdf#page=13) is non-strict. Equality holds already at length one.
 
 Let $p\equiv3\pmod4$ be prime, $m\in\{8,-16,32\}$ and $c_k=\binom{2k}k^2/m^k$. For every $n\ge1$ we claim
 
