@@ -29,6 +29,21 @@ This selected bibliography records each preprint individually, in the author ord
 
 The 14 core preprints total **1,038 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes ten companion papers. See the [priority review](../docs/PRIORITY_79.md) and [scope notes](../docs/AUDIT.md).
 
+## R10 companion series — five submitted manuscripts
+
+S. Pineda Montoya and V. Menđušić submitted the following manuscripts to HexagonMath on 26 December 2026 local time (27 December UTC). Identifiers are assigned; processing and moderation are separate from public publication. Page counts refer to the prepared PDFs.
+
+| Assigned identifier | Manuscript | Pages |
+| --- | --- | ---: |
+| `2612.08950` | Liu’s Two Supercongruences, Integral Transfers and Defects at Every Height | 53 |
+| `2612.08951` | Optimal Recovery of p-Adic Defect Limits and Meromorphic Tests for a 5-Adic Root | 74 |
+| `2612.08953` | Small Almkvist–Zudilin Coefficients, Moving Indices and Isolated Equalities | 36 |
+| `2612.08954` | Dense Fibres and Uniform Pole Counts for the Almkvist–Zudilin Numbers | 60 |
+| `2612.08956` | Joint Residue Laws and Zeros on Shifted Powers for the Almkvist–Zudilin Numbers | 70 |
+| | **Total submitted pages** | **293** |
+
+[Relationship to the historical papers, scope, and reproducibility](../docs/R10_APERY_LIKE.md) · [10.5281/zenodo.25673406](https://doi.org/10.5281/zenodo.25673406). The historical public-preprint subtotal above is preserved; these five have not yet been counted as public preprints.
+
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 
 These papers concern real/complex period evaluations rather than being counted as additional supercongruences. Their reproducibility archive is cited as [10.5281/zenodo.25640132](https://doi.org/10.5281/zenodo.25640132).

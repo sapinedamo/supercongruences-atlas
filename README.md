@@ -19,6 +19,10 @@
 
 [Every decision and remaining step](docs/PARTIAL_REVIEW.md) · [CSV](catalog/partial_review_30.csv) · [Reproduction and GPU checks](tools/partial_review/README.md)
 
+## R10 companion series (submitted)
+
+Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF pages) have been submitted to HexagonMath. [Assigned identifiers, relationship to AT-009/AT-010 and EXT-R26-24, and reproducibility](docs/R10_APERY_LIKE.md) · [R10 supplement DOI](https://doi.org/10.5281/zenodo.25673406) · [Release verifier](tools/check_r10_release.py). The series extends existing atlas entries; public-preprint and conjecture counts are unchanged pending publication and a separate statement-level audit.
+
 ## Review of 28 proof candidates
 
 **28 families across 34 source entries have complete proof candidates in the indicated editions.** The 20 comparison cases and eight additional cases are already in the two registers below. Repeated editions count once. This is a review of proposed arguments, with no claim of priority or independent certification.
