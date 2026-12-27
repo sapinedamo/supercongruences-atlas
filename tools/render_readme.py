@@ -386,6 +386,7 @@ def entry(row):
         flag=r5.coverage_labels[rr['coverage']]
         name='S. Pineda Montoya & V. Menđušić · R5 '+rr['paper']+' · '+flag
         if rr['deposit_status']!='Published': name+=' (reserved; under review)'
+        else: name+=' (published '+r5.public_dates[rr['identifier']]+' UTC)'
         refs='<br>'.join(x for x in (refs,link(name,rr['url'])) if x)
         details += ' '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
     return ['<br>'.join([head, safe(title), *original]), refs, details]
@@ -431,7 +432,7 @@ Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF page
 
 [All 28 families and original links](docs/COMPARISON_REVIEW.md) · [CSV](catalog/comparison_28.csv) · [Exact checks and CUDA replay](tools/period_jets/README.md)
 
-**Outside the 28.** AIMS 5.34 now has a [complete proof candidate in R5 X](https://hexagonmath.org/2612.09029v1), under review. The [earlier split result and 2,569 inert tests](docs/CM19.md) remain historical evidence; the proposed inert tensor comparison requires independent verification.''',
+**Outside the 28.** AIMS 5.34 now has a [complete proof candidate in R5 X](https://hexagonmath.org/2612.09029v1), published on 27 December 2026 UTC. The [earlier split result and 2,569 inert tests](docs/CM19.md) remain historical evidence; the proposed inert tensor comparison requires independent verification.''',
         '## Factorial blocks and truncated periods',
         '**15 further records in 11 families have proposed proofs outside the review of 81.** The [crosswalk](catalog/period_comparisons.csv) includes previously covered statements, corrections and related results. Only the rows marked yes in its additional proposal column enter this count.',
         table(['Argument','Additional records','Families','Catalogue IDs'],[

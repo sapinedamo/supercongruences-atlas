@@ -7,6 +7,7 @@ def read(name):
  with (ROOT/'catalog'/(name+'.csv')).open(encoding='utf8',newline='') as f:
   return list(csv.DictReader(f))
 papers=read('r5_preprints')
+public_dates={p['identifier']:p['public_date'] for p in papers if p['deposit_status']=='Published'}
 rows=read('r5_conjecture_links')
 ledger=read('effective_status_r5')
 by_id=defaultdict(list)
@@ -16,6 +17,7 @@ statuslabels={'earlier-full-claim':'Earlier complete claim or combined coverage'
 def validate():
  assert len(papers)==14 and len({x['identifier'] for x in papers})==14
  assert sum(int(x['prepared_pages']) for x in papers)==166
+ assert all((x['deposit_status']=='Published') == bool(x['public_date']) for x in papers)
  p={x['paper']:x for x in papers}
  assert len(rows)==len({(x['id'],x['paper']) for x in rows})==65
  assert all(r['identifier']==p[r['paper']]['identifier'] and r['url']==p[r['paper']]['url'] and r['deposit_status']==p[r['paper']]['deposit_status'] and r['coverage'] in coverage_labels and r['priority_note'] for r in rows)
@@ -32,8 +34,12 @@ def opening(table,link):
  a=validate()
  groups=[[x for x in ledger if x['catalogue']=='main'],[x for x in ledger if x['catalogue']=='supplementary'],ledger,[x for x in ledger if x['id'].startswith('SUN19-')]]
  counts=[Counter(x['status'] for x in g) for g in groups]
+ public=[p for p in papers if p['deposit_status']=='Published']
+ pending=[p for p in papers if p['deposit_status']!='Published']
+ public_pages=sum(int(p['prepared_pages']) for p in public)
+ status_checked=papers[0]['status_checked']
  return ['## R5 supercongruence series',
-  '**14 deposited manuscripts, 166 prepared PDF pages.** HexagonMath snapshot checked 27 December 2026 UTC: one public preprint and thirteen under review with reserved identifiers. The latter links may become accessible only upon publication. The new deposits repeat, extend or complete earlier arguments; they are not fourteen new conjectures. The full-scope proposals await independent verification.',
+  f'**14 deposited manuscripts, 166 prepared PDF pages.** HexagonMath snapshot checked {status_checked}: **{len(public)} public preprints** ({public_pages} prepared pages) and **{len(pending)} under review** with reserved identifiers. The pending links may become accessible only upon publication. The new deposits repeat, extend or complete earlier arguments; they are not fourteen new conjectures. The full-scope proposals await independent verification.',
   table(['Paper','HexagonMath','Deposit state','Pages','Scope'],[[x['paper']+' · '+x['title'],link(x['identifier'],x['url']),x['deposit_status'],x['prepared_pages'],x['scope']] for x in papers]),
   '[Code and reproducibility: Zenodo 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [65 statement links and credit](docs/R5_SUPERCONGRUENCES.md) · [CSV](catalog/r5_conjecture_links.csv). Prior public dates and author attributions remain in the existing history; reserved identifiers establish no public priority.',
   '## Current catalogue status (R5)',

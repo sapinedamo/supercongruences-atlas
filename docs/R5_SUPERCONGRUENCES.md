@@ -2,7 +2,7 @@
 
 [Atlas](../README.md) · [Assigned public identifiers](../catalog/r5_preprints.csv) · [Exact source crosswalk](../catalog/r5_conjecture_links.csv) · [Current evidence ledger](../catalog/effective_status_r5.csv)
 
-This series comprises fourteen joint research manuscripts, 166 prepared PDF pages. Snapshot checked 27 December 2026 UTC (26 December in Colombia). Paper I was published according to the HexagonMath account; the other thirteen were under review with reserved identifiers. Their canonical destination links may not resolve until public release. Submission does not establish public priority. Neither a preprint deposit nor arithmetic checks constitute independent verification of a proof. The authors acknowledge mixed human and AI-assisted text; some portions have been reviewed by a human. The proposed arguments, especially their crystalline and comparison inputs, require independent verification.
+This series comprises fourteen joint research manuscripts, 166 prepared PDF pages. Snapshot checked 27 December 2026 UTC (26 December in Colombia). Twelve papers were published according to the HexagonMath account; XIII and XV were still under review with reserved identifiers. The two pending canonical destination links may not resolve until public release. Twelve published manuscripts account for 136 prepared PDF pages. Submission does not establish public priority. Neither a preprint deposit nor arithmetic checks constitute independent verification of a proof. The authors acknowledge mixed human and AI-assisted text; some portions have been reviewed by a human. The proposed arguments, especially their crystalline and comparison inputs, require independent verification.
 
 [Code and reproducibility: Zenodo 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100). The DOI is the one cited in the manuscripts; download availability is not independently certified here. The archive indexes theorem-level derivations, checks and dependencies in Review/All_results.csv and contains the prepared manuscript collection, reproducibility scripts and SHA256SUMS. This atlas records only the indexed conjecture scope, not the count of all theorem-level results.
 
@@ -11,18 +11,18 @@ This series comprises fourteen joint research manuscripts, 166 prepared PDF page
 | Paper | HexagonMath | Deposit state | Prepared pages | Scope |
 | --- | --- | --- | --- | --- |
 | I · Reflection modulo the cube of a prime and prime-power truncations of central binomial squares | [2612.09016v1](https://hexagonmath.org/2612.09016v1) | Published | 10 | Sun 15 |
-| III · Quadratic sums of Catalan transforms of dual binomial sequences | [2612.09019v1](https://hexagonmath.org/2612.09019v1) | Under review (reserved identifier) | 6 | Dual 6.13 |
-| IV · Finite pairings for binomial cubes and harmonic sums at complex multiplication parameters | [2612.09020v1](https://hexagonmath.org/2612.09020v1) | Under review (reserved identifier) | 17 | Includes a refutation |
-| V · Lucas weights at quadratic arguments and three moments of truncated elliptic periods | [2612.09022v1](https://hexagonmath.org/2612.09022v1) | Under review (reserved identifier) | 17 | Sun 85–97 |
-| VI · Multiplier transfer and exact denominators for cubic and quartic factorial sums | [2612.09021v1](https://hexagonmath.org/2612.09021v1) | Under review (reserved identifier) | 19 | Sun 24, 25, 27 |
-| VII · Weighted binomial dilations from two Lucas sums and the p-adic dilogarithm | [2612.09026v1](https://hexagonmath.org/2612.09026v1) | Under review (reserved identifier) | 8 | Sun 82 |
-| VIII · Split recurrences for three Apéry-like binomial transforms via Jacobi sums | [2612.09027v1](https://hexagonmath.org/2612.09027v1) | Under review (reserved identifier) | 6 | Sun 3.9 |
-| IX · Cartier coefficients of a genus-six curve and truncated periods at discriminant -24 | [2612.09028v1](https://hexagonmath.org/2612.09028v1) | Under review (reserved identifier) | 11 | AIMS 5.28–5.30 |
-| X · Reciprocal weights for cubic and sextic periods and a comparison with the Fermat curve of degree nineteen | [2612.09029v1](https://hexagonmath.org/2612.09029v1) | Under review (reserved identifier) | 22 | Includes AIMS 5.34 |
-| XI · Binomial transforms of Delannoy polynomials on residue discs and a cubic trace | [2612.09030v1](https://hexagonmath.org/2612.09030v1) | Under review (reserved identifier) | 5 | Dual 6.5 |
-| XII · Two cyclic binomial congruences and Sun's two-thirds truncation | [2612.09031v1](https://hexagonmath.org/2612.09031v1) | Under review (reserved identifier) | 8 | Sun 21(iii) |
+| III · Quadratic sums of Catalan transforms of dual binomial sequences | [2612.09019v1](https://hexagonmath.org/2612.09019v1) | Published | 6 | Dual 6.13 |
+| IV · Finite pairings for binomial cubes and harmonic sums at complex multiplication parameters | [2612.09020v1](https://hexagonmath.org/2612.09020v1) | Published | 17 | Includes a refutation |
+| V · Lucas weights at quadratic arguments and three moments of truncated elliptic periods | [2612.09022v1](https://hexagonmath.org/2612.09022v1) | Published | 17 | Sun 85–97 |
+| VI · Multiplier transfer and exact denominators for cubic and quartic factorial sums | [2612.09021v1](https://hexagonmath.org/2612.09021v1) | Published | 19 | Sun 24, 25, 27 |
+| VII · Weighted binomial dilations from two Lucas sums and the p-adic dilogarithm | [2612.09026v1](https://hexagonmath.org/2612.09026v1) | Published | 8 | Sun 82 |
+| VIII · Split recurrences for three Apéry-like binomial transforms via Jacobi sums | [2612.09027v1](https://hexagonmath.org/2612.09027v1) | Published | 6 | Sun 3.9 |
+| IX · Cartier coefficients of a genus-six curve and truncated periods at discriminant -24 | [2612.09028v1](https://hexagonmath.org/2612.09028v1) | Published | 11 | AIMS 5.28–5.30 |
+| X · Reciprocal weights for cubic and sextic periods and a comparison with the Fermat curve of degree nineteen | [2612.09029v1](https://hexagonmath.org/2612.09029v1) | Published | 22 | Includes AIMS 5.34 |
+| XI · Binomial transforms of Delannoy polynomials on residue discs and a cubic trace | [2612.09030v1](https://hexagonmath.org/2612.09030v1) | Published | 5 | Dual 6.5 |
+| XII · Two cyclic binomial congruences and Sun's two-thirds truncation | [2612.09031v1](https://hexagonmath.org/2612.09031v1) | Published | 8 | Sun 21(iii) |
 | XIII · Transfer matrices, midpoint supercongruences and weighted sums for Apéry-like sequences | [2612.09033v1](https://hexagonmath.org/2612.09033v1) | Under review (reserved identifier) | 17 | Includes Sun 3.8 |
-| XIV · Square sums of central binomial transforms at two reciprocal parameters | [2612.09035v1](https://hexagonmath.org/2612.09035v1) | Under review (reserved identifier) | 7 | Sun 18 and Dual 6.7 |
+| XIV · Square sums of central binomial transforms at two reciprocal parameters | [2612.09035v1](https://hexagonmath.org/2612.09035v1) | Published | 7 | Sun 18 and Dual 6.7 |
 | XV · Hankel determinants of Catalan and trinomial transforms | [2612.09034v1](https://hexagonmath.org/2612.09034v1) | Under review (reserved identifier) | 13 | Sun 80 and 81 |
 
 ## Priority and scope

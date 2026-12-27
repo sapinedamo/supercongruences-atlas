@@ -44,28 +44,28 @@ S. Pineda Montoya and V. Menđušić submitted the following manuscripts to Hexa
 
 [Relationship to the historical papers, scope, and reproducibility](../docs/R10_APERY_LIKE.md) · [10.5281/zenodo.25673406](https://doi.org/10.5281/zenodo.25673406). The historical public-preprint subtotal above is preserved; these five have not yet been counted as public preprints.
 
-## R5 research manuscripts (14 deposits; one public at snapshot)
+## R5 research manuscripts (14 deposits; twelve public at snapshot)
 
-S. Pineda Montoya and V. Menđušić (author order in the manuscripts). The series contains 166 prepared PDF pages; only paper I was published at the snapshot. Other identifiers are reserved; the links may not resolve until publication.
+S. Pineda Montoya and V. Menđušić (author order in the manuscripts). The series contains 166 prepared PDF pages; twelve papers (136 prepared pages) were published at the 27 December 2026 UTC snapshot. Only XIII and XV remained under review; their reserved links may not resolve until publication.
 
 | Paper | HexagonMath | Deposit state | Prepared pages | Scope |
 | --- | --- | --- | --- | --- |
 | I · Reflection modulo the cube of a prime and prime-power truncations of central binomial squares | [2612.09016v1](https://hexagonmath.org/2612.09016v1) | Published | 10 | Sun 15 |
-| III · Quadratic sums of Catalan transforms of dual binomial sequences | [2612.09019v1](https://hexagonmath.org/2612.09019v1) | Under review (reserved identifier) | 6 | Dual 6.13 |
-| IV · Finite pairings for binomial cubes and harmonic sums at complex multiplication parameters | [2612.09020v1](https://hexagonmath.org/2612.09020v1) | Under review (reserved identifier) | 17 | Includes a refutation |
-| V · Lucas weights at quadratic arguments and three moments of truncated elliptic periods | [2612.09022v1](https://hexagonmath.org/2612.09022v1) | Under review (reserved identifier) | 17 | Sun 85–97 |
-| VI · Multiplier transfer and exact denominators for cubic and quartic factorial sums | [2612.09021v1](https://hexagonmath.org/2612.09021v1) | Under review (reserved identifier) | 19 | Sun 24, 25, 27 |
-| VII · Weighted binomial dilations from two Lucas sums and the p-adic dilogarithm | [2612.09026v1](https://hexagonmath.org/2612.09026v1) | Under review (reserved identifier) | 8 | Sun 82 |
-| VIII · Split recurrences for three Apéry-like binomial transforms via Jacobi sums | [2612.09027v1](https://hexagonmath.org/2612.09027v1) | Under review (reserved identifier) | 6 | Sun 3.9 |
-| IX · Cartier coefficients of a genus-six curve and truncated periods at discriminant -24 | [2612.09028v1](https://hexagonmath.org/2612.09028v1) | Under review (reserved identifier) | 11 | AIMS 5.28–5.30 |
-| X · Reciprocal weights for cubic and sextic periods and a comparison with the Fermat curve of degree nineteen | [2612.09029v1](https://hexagonmath.org/2612.09029v1) | Under review (reserved identifier) | 22 | Includes AIMS 5.34 |
-| XI · Binomial transforms of Delannoy polynomials on residue discs and a cubic trace | [2612.09030v1](https://hexagonmath.org/2612.09030v1) | Under review (reserved identifier) | 5 | Dual 6.5 |
-| XII · Two cyclic binomial congruences and Sun's two-thirds truncation | [2612.09031v1](https://hexagonmath.org/2612.09031v1) | Under review (reserved identifier) | 8 | Sun 21(iii) |
+| III · Quadratic sums of Catalan transforms of dual binomial sequences | [2612.09019v1](https://hexagonmath.org/2612.09019v1) | Published | 6 | Dual 6.13 |
+| IV · Finite pairings for binomial cubes and harmonic sums at complex multiplication parameters | [2612.09020v1](https://hexagonmath.org/2612.09020v1) | Published | 17 | Includes a refutation |
+| V · Lucas weights at quadratic arguments and three moments of truncated elliptic periods | [2612.09022v1](https://hexagonmath.org/2612.09022v1) | Published | 17 | Sun 85–97 |
+| VI · Multiplier transfer and exact denominators for cubic and quartic factorial sums | [2612.09021v1](https://hexagonmath.org/2612.09021v1) | Published | 19 | Sun 24, 25, 27 |
+| VII · Weighted binomial dilations from two Lucas sums and the p-adic dilogarithm | [2612.09026v1](https://hexagonmath.org/2612.09026v1) | Published | 8 | Sun 82 |
+| VIII · Split recurrences for three Apéry-like binomial transforms via Jacobi sums | [2612.09027v1](https://hexagonmath.org/2612.09027v1) | Published | 6 | Sun 3.9 |
+| IX · Cartier coefficients of a genus-six curve and truncated periods at discriminant -24 | [2612.09028v1](https://hexagonmath.org/2612.09028v1) | Published | 11 | AIMS 5.28–5.30 |
+| X · Reciprocal weights for cubic and sextic periods and a comparison with the Fermat curve of degree nineteen | [2612.09029v1](https://hexagonmath.org/2612.09029v1) | Published | 22 | Includes AIMS 5.34 |
+| XI · Binomial transforms of Delannoy polynomials on residue discs and a cubic trace | [2612.09030v1](https://hexagonmath.org/2612.09030v1) | Published | 5 | Dual 6.5 |
+| XII · Two cyclic binomial congruences and Sun's two-thirds truncation | [2612.09031v1](https://hexagonmath.org/2612.09031v1) | Published | 8 | Sun 21(iii) |
 | XIII · Transfer matrices, midpoint supercongruences and weighted sums for Apéry-like sequences | [2612.09033v1](https://hexagonmath.org/2612.09033v1) | Under review (reserved identifier) | 17 | Includes Sun 3.8 |
-| XIV · Square sums of central binomial transforms at two reciprocal parameters | [2612.09035v1](https://hexagonmath.org/2612.09035v1) | Under review (reserved identifier) | 7 | Sun 18 and Dual 6.7 |
+| XIV · Square sums of central binomial transforms at two reciprocal parameters | [2612.09035v1](https://hexagonmath.org/2612.09035v1) | Published | 7 | Sun 18 and Dual 6.7 |
 | XV · Hankel determinants of Catalan and trinomial transforms | [2612.09034v1](https://hexagonmath.org/2612.09034v1) | Under review (reserved identifier) | 13 | Sun 80 and 81 |
 
-[Code and reproducibility: 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [Source concordance and priority notes](../docs/R5_SUPERCONGRUENCES.md). The historical subtotal is not the current public-preprint count. R5 submissions are individually tracked to avoid prematurely adding thirteen under-review manuscripts to the public subtotal.
+[Code and reproducibility: 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [Source concordance and priority notes](../docs/R5_SUPERCONGRUENCES.md). The historical subtotal is not the current public-preprint count. R5 submissions are individually tracked to avoid prematurely adding two under-review manuscripts to the public subtotal.
 
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 
