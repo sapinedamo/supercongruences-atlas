@@ -45,8 +45,10 @@ def main():
                          if r['combined_evidence_status'] == 'no-public-or-submission-match'}
     assert set(left) <= set(pending)
     assert all((ROOT / w['script']).is_file() for w in witnesses.values())
-    papers = set(re.findall(r'\[(2612\.\d+v\d+)\]', (ROOT / 'papers/README.md').read_text(encoding='utf8')))
-    assert len(papers) == 24
+    indexed_papers = set(re.findall(r'\[(2612\.\d+v\d+)\]', (ROOT / 'papers/README.md').read_text(encoding='utf8')))
+    # The original Sun 2019 matrix has a fixed 24-paper historical scope.
+    papers = set(next(iter(matrix.values()))) - {'id', 'topic'}
+    assert len(papers) == 24 and papers <= indexed_papers
     pid_ms = '2612.08173v1'
     assert pid_ms in papers
     assert all(r['article_url'] == 'https://hexagonmath.org/' + pid_ms for r in submitted.values())
@@ -119,6 +121,10 @@ def main():
     import review_81
     review_81.validate()
     print('Validated the separate review of 81 entries and two additional records.')
+    import r5_release
+    r5_release.validate()
+    assert {p['identifier'] for p in r5_release.papers} <= indexed_papers
+    print('Validated the R5 statement crosswalk and effective evidence ledger.')
     print('All catalogue consistency checks passed.')
 
 

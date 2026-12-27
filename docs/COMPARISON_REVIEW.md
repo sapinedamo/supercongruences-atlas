@@ -2,7 +2,7 @@
 
 [Atlas](../README.md) · [Machine-readable review](../catalog/comparison_28.csv) · [Reproducibility](../tools/period_jets/README.md)
 
-These rows identify the stated domain and precision in the linked editions. They are proposals for independent review. The new comparison arguments replace reliance on an assumed identification in the earlier drafts. They do not change the historical dates of earlier proofs. The paper labels refer to working manuscripts, not new preprint identifiers.
+These rows identify the stated domain and precision in the linked editions. They are proposals for independent review. The new comparison arguments replace reliance on an assumed identification in the earlier drafts. They do not change the historical dates of earlier proofs. The paper labels refer to the working manuscripts checked at that stage. See the [R5 concordance](R5_SUPERCONGRUENCES.md) for assigned identifiers and the current scope; this 28-family count is historical.
 
 The common issue in the first 20 cases was whether the digit matrix is the geometric map in the required basis, direction and normalization. On the regular locus the candidate proof verifies the hypotheses of [Étesse, Theorem 3.1](https://arxiv.org/abs/0910.4435) and [Kedlaya, Lemma 2.3.6 and Remark 2.3.7](https://arxiv.org/abs/1912.13073). Uniqueness gives an inverse symmetric square up to a scalar. The determinant controls its sixth power. A trace or a signed mixed line fixes the factor used in each evaluation. The branch argument in VI uses a separate analytic continuation. The sextic application in X needs only prime length, with seven exceptional pairs summed directly. The remaining eight families use modular or Cartier comparisons and exact boundary terms.
 

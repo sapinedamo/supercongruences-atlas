@@ -2,6 +2,7 @@
 import argparse
 import priority_review as audit
 import review_81 as review
+import r5_release as r5
 import csv
 import html
 import re
@@ -376,9 +377,17 @@ def entry(row):
         refs+='<br>'+link('Complete proof candidate · X, D','docs/VI_XD_review.md')
         details+=' The proposed proof includes the exceptional primes of the journal version.'
     if i=='AT-255':
-        refs+='<br>'+link('Proposed proof of (i) · (ii) partial','docs/CM19.md')
+        refs+='<br>'+link('Earlier split candidate and inert tests','docs/CM19.md')
+        details=safe(r5.by_id[i][0]['scope'])
     if i=='SUN19-082':
         refs='<br>'.join([link('Earlier Lean reports · '+k,'https://lefttosolve.com/p/oeis-'+k.lower()) for k in ('A278415','A275027','A278405')]+[refs])
+    for rr in r5.by_id[i]:
+        if refs in ('No proposal located','No confirmed proposal'): refs=''
+        flag=r5.coverage_labels[rr['coverage']]
+        name='S. Pineda Montoya & V. Menđušić · R5 '+rr['paper']+' · '+flag
+        if rr['deposit_status']!='Published': name+=' (reserved; under review)'
+        refs='<br>'.join(x for x in (refs,link(name,rr['url'])) if x)
+        details += ' '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
@@ -402,8 +411,8 @@ def make_index():
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     sections = ['# Supercongruences Atlas',
         '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[Partial results](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
-        '## Follow-up on partial entries\n\n**8 of the 29 previously partial entries now have proposed proofs covering every clause.** The updated 81-entry register has **34 complete proposals, 21 partial results, 13 unresolved entries, 11 entries with a refuted clause, one earlier solution and one domain issue**. One additional partial result, AIMS 5.34, sits outside the 81.\n\n| Research manuscript | Scope of the new work |\n|---|---|\n| [XII · Two-thirds cutoff](docs/TOWERS_85.md) | Sun 21(iii) at all heights. Sun 24(ii) still needs a second digit. |\n| [XIII · Apéry-like sequences](docs/GAUSS_85.md) | Three G-sequence entries and the weighted W sums of PMD 4.29. PMD 4.20 includes the correction for the unweighted W sum. Both PMD claims use comparison inputs. |\n| [XIV · Reciprocal parameters](docs/TRANSFORMS_85.md) | Sun 18 and Dual 6.7. The two first-block square sums overlap. |\n| [XV · Hankel determinants](docs/HANKEL_85.md) | Sun 80 except the split second digit. [Sun 81(ii)](docs/SUN81_SECOND.md) has a separate coefficient criterion. |\n\n**New full-scope candidates** — SUN19-018, SUN19-021, AT-005, AT-031, AT-040, AT-058, AT-059, DUAL-07. These drafts await independent review. Coverage combines earlier and current arguments. Dates and prior authors remain in the source tables.\n\n[Every decision and remaining step](docs/PARTIAL_REVIEW.md) · [CSV](catalog/partial_review_30.csv) · [Reproduction and GPU checks](tools/partial_review/README.md)',
+        '[R5 preprints](#r5-supercongruence-series) · [Current balance](#current-catalogue-status-r5) · [Partial results](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        *r5.opening(table, link),
         '''## R10 companion series (submitted)
 
 Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF pages) have been submitted to HexagonMath. [Assigned identifiers, relationship to AT-009/AT-010 and EXT-R26-24, and reproducibility](docs/R10_APERY_LIKE.md) · [R10 supplement DOI](https://doi.org/10.5281/zenodo.25673406) · [Release verifier](tools/check_r10_release.py). The series extends existing atlas entries; public-preprint and conjecture counts are unchanged pending publication and a separate statement-level audit.''',
@@ -422,7 +431,7 @@ Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF page
 
 [All 28 families and original links](docs/COMPARISON_REVIEW.md) · [CSV](catalog/comparison_28.csv) · [Exact checks and CUDA replay](tools/period_jets/README.md)
 
-**Outside the 28.** AIMS 5.34(i) has a [split proof candidate](docs/CM19.md). The floor-binomial evaluation in 5.34(ii) remains open in this review. The 2,569 inert tests support that evaluation. They do not prove it.''',
+**Outside the 28.** AIMS 5.34 now has a [complete proof candidate in R5 X](https://hexagonmath.org/2612.09029v1), under review. The [earlier split result and 2,569 inert tests](docs/CM19.md) remain historical evidence; the proposed inert tensor comparison requires independent verification.''',
         '## Factorial blocks and truncated periods',
         '**15 further records in 11 families have proposed proofs outside the review of 81.** The [crosswalk](catalog/period_comparisons.csv) includes previously covered statements, corrections and related results. Only the rows marked yes in its additional proposal column enter this count.',
         table(['Argument','Additional records','Families','Catalogue IDs'],[
@@ -478,7 +487,7 @@ Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF page
     cols.append(['**Total**',len(main),len(sun),len(original)])
     nms = sum(i in submitted and submitted[i]['submitted_result_type'] in ('submitted-proof-claim','submitted-proposed-proof') for i in in_main)
     sections.extend(['## Progress',
-        '**Pre-review counts.** For current decisions see [the comparisons](#factorial-blocks-and-truncated-periods) and the [81-entry review](#review-of-81-entries).',
+        '**Pre-review counts.** For current decisions see the [R5 evidence ledger](#current-catalogue-status-r5) and the [81-entry review](#review-of-81-entries).',
         f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} entries then unmatched, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently. The seven supplementary proposals in the [scope review](docs/PROPOSED_PROOFS.md) fall outside this table.',
         table(['Evidence before the latest review','Main entries','Sun 2019','Previously unmatched'],cols),
         f'The main catalogue has public records for {a} entries. The 302-page preprint is compared with {b} of them, including {both} with another public reference. Of the {len(main)-a} entries without a linked paper, {len(main)-a-missing} have an exact arithmetic check only. In the main catalogue, {nms} entries have direct proof proposals in the preprint, including overlapping editions and prior results. The dashboard counts each source entry once.',

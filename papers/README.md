@@ -2,7 +2,7 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, checked 26 December 2026. A public preprint is not a peer-reviewed certification.
 
-## Supercongruences and related Apéry-like arithmetic (14 public preprints)
+## Historical core: supercongruences and related Apéry-like arithmetic (14 public preprints)
 
 | Authors (in publication order) | Preprint | Pages | Main topic | Code/data DOI cited by authors |
 | --- | --- | ---: | --- | --- |
@@ -27,7 +27,7 @@ This selected bibliography records each preprint individually, in the author ord
 | S. Pineda Montoya | [2612.16252v1](https://arxiv.org/abs/2612.16252v1) | 140 | 2026-12-10 | Higher Gessel–Lucas congruences and logarithmic columns for the fifteen sporadic Apéry-like sequences · [code](https://doi.org/10.5281/zenodo.25034836) |
 | V. Menđušić, S. Pineda Montoya | [2612.30971v1](https://arxiv.org/abs/2612.30971v1) | 54 | 2026-12-18 | Integral difference quotients and cubic Fricke supercongruences |
 
-The 14 core preprints total **1,038 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes ten companion papers. See the [priority review](../docs/PRIORITY_79.md) and [scope notes](../docs/AUDIT.md).
+The historical 14 core preprints total **1,038 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes ten companion papers. See the [priority review](../docs/PRIORITY_79.md) and [scope notes](../docs/AUDIT.md).
 
 ## R10 companion series — five submitted manuscripts
 
@@ -43,6 +43,29 @@ S. Pineda Montoya and V. Menđušić submitted the following manuscripts to Hexa
 | | **Total submitted pages** | **293** |
 
 [Relationship to the historical papers, scope, and reproducibility](../docs/R10_APERY_LIKE.md) · [10.5281/zenodo.25673406](https://doi.org/10.5281/zenodo.25673406). The historical public-preprint subtotal above is preserved; these five have not yet been counted as public preprints.
+
+## R5 research manuscripts (14 deposits; one public at snapshot)
+
+S. Pineda Montoya and V. Menđušić (author order in the manuscripts). The series contains 166 prepared PDF pages; only paper I was published at the snapshot. Other identifiers are reserved; the links may not resolve until publication.
+
+| Paper | HexagonMath | Deposit state | Prepared pages | Scope |
+| --- | --- | --- | --- | --- |
+| I · Reflection modulo the cube of a prime and prime-power truncations of central binomial squares | [2612.09016v1](https://hexagonmath.org/2612.09016v1) | Published | 10 | Sun 15 |
+| III · Quadratic sums of Catalan transforms of dual binomial sequences | [2612.09019v1](https://hexagonmath.org/2612.09019v1) | Under review (reserved identifier) | 6 | Dual 6.13 |
+| IV · Finite pairings for binomial cubes and harmonic sums at complex multiplication parameters | [2612.09020v1](https://hexagonmath.org/2612.09020v1) | Under review (reserved identifier) | 17 | Includes a refutation |
+| V · Lucas weights at quadratic arguments and three moments of truncated elliptic periods | [2612.09022v1](https://hexagonmath.org/2612.09022v1) | Under review (reserved identifier) | 17 | Sun 85–97 |
+| VI · Multiplier transfer and exact denominators for cubic and quartic factorial sums | [2612.09021v1](https://hexagonmath.org/2612.09021v1) | Under review (reserved identifier) | 19 | Sun 24, 25, 27 |
+| VII · Weighted binomial dilations from two Lucas sums and the p-adic dilogarithm | [2612.09026v1](https://hexagonmath.org/2612.09026v1) | Under review (reserved identifier) | 8 | Sun 82 |
+| VIII · Split recurrences for three Apéry-like binomial transforms via Jacobi sums | [2612.09027v1](https://hexagonmath.org/2612.09027v1) | Under review (reserved identifier) | 6 | Sun 3.9 |
+| IX · Cartier coefficients of a genus-six curve and truncated periods at discriminant -24 | [2612.09028v1](https://hexagonmath.org/2612.09028v1) | Under review (reserved identifier) | 11 | AIMS 5.28–5.30 |
+| X · Reciprocal weights for cubic and sextic periods and a comparison with the Fermat curve of degree nineteen | [2612.09029v1](https://hexagonmath.org/2612.09029v1) | Under review (reserved identifier) | 22 | Includes AIMS 5.34 |
+| XI · Binomial transforms of Delannoy polynomials on residue discs and a cubic trace | [2612.09030v1](https://hexagonmath.org/2612.09030v1) | Under review (reserved identifier) | 5 | Dual 6.5 |
+| XII · Two cyclic binomial congruences and Sun's two-thirds truncation | [2612.09031v1](https://hexagonmath.org/2612.09031v1) | Under review (reserved identifier) | 8 | Sun 21(iii) |
+| XIII · Transfer matrices, midpoint supercongruences and weighted sums for Apéry-like sequences | [2612.09033v1](https://hexagonmath.org/2612.09033v1) | Under review (reserved identifier) | 17 | Includes Sun 3.8 |
+| XIV · Square sums of central binomial transforms at two reciprocal parameters | [2612.09035v1](https://hexagonmath.org/2612.09035v1) | Under review (reserved identifier) | 7 | Sun 18 and Dual 6.7 |
+| XV · Hankel determinants of Catalan and trinomial transforms | [2612.09034v1](https://hexagonmath.org/2612.09034v1) | Under review (reserved identifier) | 13 | Sun 80 and 81 |
+
+[Code and reproducibility: 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [Source concordance and priority notes](../docs/R5_SUPERCONGRUENCES.md). The historical subtotal is not the current public-preprint count. R5 submissions are individually tracked to avoid prematurely adding thirteen under-review manuscripts to the public subtotal.
 
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 
