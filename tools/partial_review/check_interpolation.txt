@@ -1,0 +1,5 @@
+SymPy 1.14.0
+Symbolic certificate, compatibility and both initial factors passed.
+Prime-case residues at 5 and 7: 620 and 1379.
+All four nodes, shifted product, first digit and reduction passed at 50 primes from 11 to 251.
+Open congruence passed the same finite sample.

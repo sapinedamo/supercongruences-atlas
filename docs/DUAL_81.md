@@ -1,5 +1,7 @@
 # Nine dual-sequence entries
 
+> **Earlier scope.** [Draft XIV](TRANSFORMS_85.md) now covers all seven formulas in 6.7.
+
 [Review](REVIEW_81.md) · [Source, §6, pp. 27–32](https://arxiv.org/pdf/1512.00712v5#page=27) · [Exact checks](../tools/check_frontier_81.py)
 
 These are the numbers of Z.-W. Sun's *Supercongruences involving dual sequences*. The same section numbers occur in other papers on different sequences. Below $p$ is an odd prime, $h=(p-1)/2$, and $\chi$ is the Legendre symbol at $p$. Write

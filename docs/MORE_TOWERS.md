@@ -1,5 +1,7 @@
 # The two-thirds truncation at the prime 2
 
+> **Earlier scope.** The last digit in Sun 21(iii) now has a [proof candidate](TOWERS_85.md).
+
 **Proposed proof of the binary case of SUN19-021(iii).** In [Z.-W. Sun, Conjecture 21](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01), the exponent of the modulus is $a+5+(-1)^p$. At $p=2$ one needs six extra digits, and the admissible heights are $a=2r$. For every $r\ge1$ we obtain
 $$
 \sum_{k=0}^{\lfloor 2\cdot 4^r/3\rfloor}(21k+8)\binom{2k}k^3

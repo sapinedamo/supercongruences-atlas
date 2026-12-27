@@ -1,5 +1,7 @@
 # Remaining branches and lower bounds
 
+> **Earlier scope.** The [follow-up](PARTIAL_REVIEW.md) supersedes the scope for Sun 18 and the finite bounds where indicated.
+
 [Review](REVIEW_81.md) · [Sun 2019](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) · [Additional exact tests](../tools/check_remaining_81.py)
 
 ## First digits and divisibility

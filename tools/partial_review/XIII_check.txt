@@ -1,0 +1,11 @@
+d=3, index <= 6600, odd primes <= 113: A=372, B=68
+d=4, index <= 6600, odd primes <= 113: A=372, B=79
+d=6, index <= 6600, odd primes <= 113: A=372, B=90
+5 <= p <= 401: C split=38, inert=39
+Defining transforms at indices 0 to 80: 324 comparisons across four signatures
+D at 5 <= p <= 251: 362 sums, 704 block comparisons
+Polynomial transformation at 7 <= p <= 71: 17 primes
+Exceptional triples (b,p,residue): [(8, 5, 10), (54, 5, 15), (-44, 5, 15), (-108, 5, 15), (243, 5, 20), (-972, 5, 0), (-5292, 5, 20), (54, 11, 99), (-5292, 11, 33), (243, 17, 136)]
+E at 7 <= p <= 401: 39 inert primes, including 11
+p=7 raw residues (66^3,648,W54) 49 196 147
+Full inert chain, primes through 401 excluding 3,11: 38

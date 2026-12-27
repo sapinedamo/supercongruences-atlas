@@ -1,5 +1,7 @@
 # Hankel determinants in Sun 80 and 81
 
+> **Earlier scope.** See [Sun 80](HANKEL_85.md) and [Sun 81](SUN81_SECOND.md) for the subsequent congruences and outstanding second digits.
+
 [2019 source, pp. 67–68](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) · [Checks](../tools/check_hankel_81.py) · [Review](REVIEW_81.md)
 
 Both entries have partial results. We prove positivity and parity in 80(i), the first prime digit, 80(ii) for inert primes, and a one-coefficient criterion in the other case. We give a proof proposal for 81(i) and the first digit of 81(ii). The modulo-eight exclusion and general second digits remain.

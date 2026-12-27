@@ -28,6 +28,16 @@ sun = [r for r in batch if r['id'].startswith('SUN19-')]
 
 def validate():
     assert len(records)==len(index)==83 and len(batch)==81 and len(sun)==55
+    follow=read('partial_review_30')
+    assert len(follow)==len({x['id'] for x in follow})==30
+    assert {r['id'] for r in follow if r['selection']=='outside the 81'}=={'AT-255'}
+    for row in follow:
+        if row['id']!='AT-255':
+            current=index[row['id']]
+            assert current['status']==row['status'] and current['argument']==row['argument']
+        assert (ROOT/row['earlier_note']).is_file() and (ROOT/row['argument']).is_file()
+    assert sum(r['status']=='proposed-proof' for r in follow)==8
+    assert sum(r['status']=='partial' for r in batch)==21
     base={r['id']:r for r in read('combined_progress')+read('supplementary_sources')}
     old={r['group_id'] for r in read('proposal_groups') if r['classification']=='partial'}
     prev={r['id'] for r in read('unlinked')}|{f'DUAL-{i:02}' for i in (*range(2,10),13)}
@@ -78,12 +88,13 @@ def document(table,link):
         'Sun 29 was already covered and was left as a cross-reference. AT-032 was already a recorded discrepancy. Sun 65 is kept apart because the last comparison and its table suggest different prime domains. A false component does not resolve the surviving components. Statements depending on the transfer or crystalline comparison arguments retain those dependencies in their proof notes.',
         'The non-strict bound in Sun 15(iii) agrees with the [author copy, page 13](https://www.researchgate.net/profile/Zhi-Wei-Sun/publication/336577970_Open_Conjectures_on_Congruences/links/5da8771092851caa1babda58/Open-Conjectures-on-Congruences.pdf#page=13). See [new derivations](MORE_SUN.md), [the two-thirds cutoff](MORE_TOWERS.md) and [the correction to Sun 54](HEXAGON_00907.md). The [additional period comparisons](../catalog/period_comparisons.csv) are counted separately.',
         '## Reading order',
-        'Start with the direct [counterexamples and device results](COMPUTATION_81.md), [Sun 82](SUN82.md) and the [two dual-sequence proofs](DUAL_81.md). The main dependencies to check in the other proposals are the [CM transfer](TOWERS_81.md), [quadratic endpoints](LUCAS_81.md), [Cartier calculation](R24_81.md), [inert comparison](MOMENTS_81.md) and [formal parameter](G_81.md). See [remaining bounds](RESIDUAL_81.md) for the first digits and unrestricted problems.',
+        'The [follow-up review](PARTIAL_REVIEW.md) identifies the eight promotions, the remaining partial results and the overlap between 18 and 6.7. The [three device checks](../tools/partial_review/README.md) include the extension to ten million for SW-unit.',
+        'For the earlier scope, start with the direct [counterexamples and device results](COMPUTATION_81.md), [Sun 82](SUN82.md) and the [two dual-sequence proofs](DUAL_81.md). The main dependencies to check in the other proposals are the [CM transfer](TOWERS_81.md), [quadratic endpoints](LUCAS_81.md), [Cartier calculation](R24_81.md), [inert comparison](MOMENTS_81.md) and [formal parameter](G_81.md). See [remaining bounds](RESIDUAL_81.md) for the first digits and unrestricted problems.',
         '## Source decisions']
     def row(r):
         url=r['original_url']
         if url.endswith('1803.10051'):url+='v7'
-        return [link(r['id'],url),link(LABELS[r['status']],r['argument'][5:]),r['summary'],link('Source',r['reference'])]
+        return [link(r['id'],url),link(LABELS[r['status']],r['argument'][5:] if r['argument'].startswith('docs/') else '../'+r['argument']),r['summary'],link('Source',r['reference'])]
     for caption,rows in [('Sun 2019',sun),('Other source entries',[r for r in batch if r not in sun]),('Additional coverage outside the 81',extra)]:
         blocks.extend(['### '+caption,table(['Original statement','Argument or check','Scope','Reference'],[row(r) for r in rows])])
     blocks+=['## Reproduction',

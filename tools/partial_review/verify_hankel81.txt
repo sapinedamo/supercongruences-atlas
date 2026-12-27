@@ -1,0 +1,2 @@
+PASS 80 prime checks to 1000, 9 direct determinants
+PASS example at p=5

@@ -1,0 +1,4 @@
+Rational product identity: m = 1..40
+5..43: lower triples 1173, upper triples 897, rectangles 6
+p^a <= 2000: binary 5, split 155, odd inert 7
+All assertions passed.
