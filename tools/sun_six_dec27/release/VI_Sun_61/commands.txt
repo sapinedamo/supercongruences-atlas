@@ -1,0 +1,15 @@
+python3 check61.py > check61.txt.new
+python3 verify_height61.py > verify_height61.txt.new
+python3 verify_cubic61.py > verify_cubic61.txt.new
+python3 verify_harmonic61.py > verify_harmonic61.txt.new
+python3 check_h261.py > check_h261.txt.new
+python3 dilog61.py > dilog61.txt.new
+python3 third_digit.py > third_digit.txt.new
+python3 six.py > six.txt.new
+python3 digit.py > digit.txt.new
+python3 height_certificate.py > height_certificate.txt.new
+python3 audit61.py > audit61.txt.new
+python3 heights.py 150000 > heights.csv.new
+python3 grid_cubic.py > grid_cubic.txt.new
+python3 controls.py > controls.txt.new
+python3 verify_lift.py > verify_lift.txt.new

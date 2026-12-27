@@ -1,0 +1,2 @@
+Cubic polynomial certificate passed.
+All 15 exterior coefficients agree over the integers.

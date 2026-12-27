@@ -1,0 +1,1 @@
+166 prime pairs of coefficient totals; 1132 single interior terms; 24 direct Catalan sums and sets of 990 colour relations plus target.

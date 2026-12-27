@@ -1,0 +1,2 @@
+python3 verify17.py > verify17.txt.new
+python3 exceptional.py > exceptional.txt.new

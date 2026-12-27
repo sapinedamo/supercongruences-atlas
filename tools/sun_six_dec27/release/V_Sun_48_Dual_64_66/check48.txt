@@ -1,0 +1,1 @@
+first, mod 12, inert mod 3, second, inert mod 7, first zero classes [166, 44, 86, 165, 85, 129]

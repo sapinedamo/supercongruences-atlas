@@ -1,0 +1,4 @@
+python3 jets31.py > jets31.txt.new
+python3 diagonal31.py > diagonal31.txt.new
+python3 last31.py > last31.csv.new
+python3 checkW.py > checkW.txt.new

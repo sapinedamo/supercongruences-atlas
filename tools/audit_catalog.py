@@ -125,6 +125,12 @@ def main():
     r5_release.validate()
     assert {p['identifier'] for p in r5_release.papers} <= indexed_papers
     print('Validated the R5 statement crosswalk and effective evidence ledger.')
+    import sun_six_release as six
+    import render_readme
+    six.validate()
+    for path, body in six.outputs(render_readme.table).items():
+        assert (ROOT / path).read_text(encoding='utf8') == body, path
+    print('Validated 6 submissions, 8 unique status transitions, 73 mirrored files and 31 reference programs.')
     print('All catalogue consistency checks passed.')
 
 

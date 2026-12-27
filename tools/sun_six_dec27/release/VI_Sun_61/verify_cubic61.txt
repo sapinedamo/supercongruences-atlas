@@ -1,0 +1,17 @@
+Rational coordinates, differential, twelve determinant ratios: OK
+q = 5 : 27 coefficients divisible by q
+q = 25 : 27 coefficients divisible by q
+q = 125 : 27 coefficients divisible by q
+q = 7 : 27 coefficients divisible by q
+q = 49 : 27 coefficients divisible by q
+q = 11 : 27 coefficients divisible by q
+q = 13 : 27 coefficients divisible by q
+p = 5: all n <= 150, max v_p(n) = 3
+p = 7: all n <= 107, max v_p(n) = 2
+p = 11: all n <= 68, max v_p(n) = 1
+p = 13: all n <= 57, max v_p(n) = 1
+p = 17: all n <= 44, max v_p(n) = 1
+p = 19: all n <= 39, max v_p(n) = 1
+p = 23: all n <= 32, max v_p(n) = 1
+p = 29: all n <= 25, max v_p(n) = 0
+p = 31: all n <= 24, max v_p(n) = 0

@@ -1,6 +1,6 @@
 # Public manuscript and source index
 
-This selected bibliography records each preprint individually, in the author order of the public record, checked 26 December 2026. A public preprint is not a peer-reviewed certification.
+This selected bibliography records each preprint individually, in the author order of the public record, with the historical core checked 26 December 2026 and later receipts dated separately. A public preprint is not a peer-reviewed certification.
 
 ## Historical core: supercongruences and related Apéry-like arithmetic (14 public preprints)
 
@@ -28,6 +28,21 @@ This selected bibliography records each preprint individually, in the author ord
 | V. Menđušić, S. Pineda Montoya | [2612.30971v1](https://arxiv.org/abs/2612.30971v1) | 54 | 2026-12-18 | Integral difference quotients and cubic Fricke supercongruences |
 
 The historical 14 core preprints total **1,038 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes ten companion papers. See the [priority review](../docs/PRIORITY_79.md) and [scope notes](../docs/AUDIT.md).
+
+## Six Sun manuscripts — 27 December 2026 (submitted)
+
+Santiago Pineda Montoya and Vedran Menđušić. All six compilation previews and submission receipts succeeded. The identifiers are assigned, but public publication dates have not been established by these receipts. The 115 prepared pages are not added to a public-preprint subtotal.
+
+| Paper | Assigned HexagonMath ID | Deposit state | Pages | Scope |
+| --- | --- | --- | --- | --- |
+| I · Two interpolation formulas for central binomial sums modulo a prime cube | `2612.09697` | Submitted; receipt confirmed | 7 | Sun 6 |
+| II · A terminating deformation and the normalized dilation law at base forty-eight | `2612.09698` | Submitted; receipt confirmed | 10 | Sun 17 |
+| III · A fourth-order dilation congruence for a factorial sum at base eight | `2612.09699` | Submitted; receipt confirmed | 12 | Sun 26 |
+| IV · Normalized dilations and Bernoulli corrections for two binomial sums of Sun | `2612.09700` | Submitted; receipt confirmed | 17 | Sun 31 |
+| V · Delannoy transforms and weighted binomial convolutions modulo prime powers | `2612.09701` | Submitted; receipt confirmed | 23 | Sun 48; Dual 6.4 and 6.6 |
+| VI · Franel and Catalan supercongruences at arbitrary prime-power heights | `2612.09702` | Submitted; receipt confirmed | 46 | Sun 61 |
+
+[Public reproducibility DOI: 10.5281/zenodo.25699830](https://doi.org/10.5281/zenodo.25699830) · [Eight existing source entries and attribution](../docs/SUN_SIX_DEC27.md). Independent proof review remains pending.
 
 ## R10 companion series — five submitted manuscripts
 

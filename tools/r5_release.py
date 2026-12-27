@@ -43,9 +43,11 @@ def opening(table,link):
   table(['Paper','HexagonMath','Deposit state','Pages','Scope'],[[x['paper']+' · '+x['title'],link(x['identifier'],x['url']),x['deposit_status'],x['prepared_pages'],x['scope']] for x in papers]),
   '[Code and reproducibility: Zenodo 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [65 statement links and credit](docs/R5_SUPERCONGRUENCES.md) · [CSV](catalog/r5_conjecture_links.csv). Prior public dates and author attributions remain in the existing history; reserved identifiers establish no public priority.',
   '## Current catalogue status (R5)',
+  '**Historical snapshot at R5.** For the later eight transitions see the [27 December balance](#current-catalogue-status-27-december-2026).',
   table(['Current evidence status','Main (411)','Supplement (42)','All (453)','Sun 2019 (100)'],[[v,*[c[k] for c in counts]] for k,v in statuslabels.items()]+[['**Total**',*[len(g) for g in groups]]]),
   'Source records are counted once by ID, not as unique mathematical conjectures; some are overlapping editions or individual clauses. Scope-only records have no confirmed exact proof or partial result and are separated from explicitly unresolved entries. Refuted clauses can leave surviving problems. An unresolved or scope-only classification is not proof that the conjecture remains open in the literature. [Machine-readable evidence ledger](catalog/effective_status_r5.csv).',
   '## Follow-up on partial entries',
+  '**R5 snapshot:** the next six manuscripts supersede eight of these partial decisions; refer to the current ledger above.',
   '**11 of the 29 previously partial entries in the 81-entry selection now have complete proof candidates; 18 remain partial.** The updated 81-entry register has **37 complete candidates, 18 partial, 13 unresolved, 11 entries with a refuted clause, one earlier solution and one domain issue**. AIMS 5.34 (AT-255) is an additional complete candidate, outside the 81. The four new promotions relative to the previous snapshot are Sun 24, 80, 81 and AIMS 5.34. Prior contributions and historical groups are not counted again.',
   '[Every follow-up decision and remaining step](docs/PARTIAL_REVIEW.md) · [CSV](catalog/partial_review_30.csv) · [Reproduction and GPU checks](tools/partial_review/README.md)']
 if __name__=='__main__':

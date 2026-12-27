@@ -1,0 +1,2 @@
+python3 moments26.py > moments26.txt.new
+python3 verify26.py > verify26.txt.new

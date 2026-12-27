@@ -1,5 +1,7 @@
 # R5 source-conjecture concordance and preprints
 
+> **Later update (27 December 2026):** eight earlier partial entries have full-scope submitted proof candidates. See the [six-manuscript concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
+
 [Atlas](../README.md) · [Assigned public identifiers](../catalog/r5_preprints.csv) · [Exact source crosswalk](../catalog/r5_conjecture_links.csv) · [Current evidence ledger](../catalog/effective_status_r5.csv)
 
 This series comprises fourteen joint research manuscripts, 166 prepared PDF pages. Snapshot checked 27 December 2026 UTC (26 December in Colombia). Twelve papers were published according to the HexagonMath account; XIII and XV were still under review with reserved identifiers. The two pending canonical destination links may not resolve until public release. Twelve published manuscripts account for 136 prepared PDF pages. Submission does not establish public priority. Neither a preprint deposit nor arithmetic checks constitute independent verification of a proof. The authors acknowledge mixed human and AI-assisted text; some portions have been reviewed by a human. The proposed arguments, especially their crystalline and comparison inputs, require independent verification.

@@ -1,0 +1,12 @@
+Taylor matrix determinant 16, leading four columns independent at five
+prime 5 16 shift and quotient tests, 2 Taylor tests
+prime 7 16 shift and quotient tests, 2 Taylor tests
+prime 11 16 shift and quotient tests, 2 Taylor tests
+prime 13 16 shift and quotient tests, 2 Taylor tests
+polynomial basis and 5-adic bounds through N=7 checked
+dilation 5 124 W = 3
+dilation 5 624 W = 4
+dilation 5 625 W = 4
+dilation 7 342 W = 3
+dilation 11 120 W = 2
+dilation 13 168 W = 2

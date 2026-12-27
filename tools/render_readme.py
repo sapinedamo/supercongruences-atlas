@@ -3,6 +3,7 @@ import argparse
 import priority_review as audit
 import review_81 as review
 import r5_release as r5
+import sun_six_release as six
 import csv
 import html
 import re
@@ -389,6 +390,10 @@ def entry(row):
         else: name+=' (published '+r5.public_dates[rr['identifier']]+' UTC)'
         refs='<br>'.join(x for x in (refs,link(name,rr['url'])) if x)
         details += ' '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
+    if i in six.by_id:
+        rr=six.by_id[i]
+        refs='<br>'.join(x for x in (refs,link('Complete proof candidate · 27 Dec '+rr['paper']+' · '+rr['identifier']+' (submitted)',six.DOC)) if x)
+        details='Earlier R5 scope: '+details+' Latest submitted candidate: '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
@@ -410,9 +415,12 @@ def make_index():
     a = sum(bool(history[i]) for i in in_main)
     b = sum(i in submitted for i in in_main)
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
+    review_section = review.opening(table)
+    review_section.insert(1, '**R5 snapshot.** The latest balance is 45 proposed proofs and 10 partial results; see the [27 December current register](catalog/review_81_dec27.csv).')
     sections = ['# Supercongruences Atlas',
-        '**26 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[R5 preprints](#r5-supercongruence-series) · [Current balance](#current-catalogue-status-r5) · [Partial results](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        '**27 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
+        '[Six Sun manuscripts](#six-sun-manuscripts-27-december-2026) · [Current balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        *six.opening(table, link),
         *r5.opening(table, link),
         '''## R10 companion series (submitted)
 
@@ -441,7 +449,7 @@ Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF page
             [link('Quartic moments at 2304','docs/QUARTIC_82.md'),3,2,'AT-173, 251, 297']]),
         'The [109-page preprint](https://hexagonmath.org/pdf/2612.00907v1) proves polynomial moment statements. The reciprocal-weight conclusions also use earlier results and the derivations linked above. The 2020 versions AT-109, 111 and 112 have false clauses. Their journal counterparts are counted separately. Independent review of the transfer and comparison inputs is pending.',
         '[Sun 15](docs/MORE_SUN.md) · [Sun 17](docs/BASE48.md) · [Sun 21](docs/MORE_TOWERS.md) · [Sun 27](docs/SUN27_82.md) · [Sun 54(i)–(ii)](docs/HARMONIC_54.md) · [Sun 54(iii)](docs/HEXAGON_00907.md#a-universal-correction-of-sun19-054iii) · [Catalan transforms](docs/CATALAN_82.md) · [Five-base CUDA run](docs/PERIODS_82.md)',
-        *review.opening(table), '## Programme scope', '**Historical baseline before the 81-entry review**', *audit.programme_section()[1:], *audit.priority_section(), '## Source index']
+        *review_section, '## Programme scope', '**Historical baseline before the 81-entry review**', *audit.programme_section()[1:], *audit.priority_section(), '## Source index']
     index = []
     for source in sources:
         if source not in primary:
@@ -488,7 +496,7 @@ Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF page
     cols.append(['**Total**',len(main),len(sun),len(original)])
     nms = sum(i in submitted and submitted[i]['submitted_result_type'] in ('submitted-proof-claim','submitted-proposed-proof') for i in in_main)
     sections.extend(['## Progress',
-        '**Pre-review counts.** For current decisions see the [R5 evidence ledger](#current-catalogue-status-r5) and the [81-entry review](#review-of-81-entries).',
+        '**Pre-review counts.** For current decisions see the [27 December evidence ledger](#current-catalogue-status-27-december-2026) and the [current 81-entry CSV](catalog/review_81_dec27.csv).',
         f'**{len(original)-counts[2]["no-public-or-submission-match"]} of the {len(original)} previously unmatched entries have evidence.** Of the {missing} entries then unmatched, {counts[1]["no-public-or-submission-match"]} are in the 2019 journal collection. An entry can contain several separate clauses. The columns overlap and should be read independently. The seven supplementary proposals in the [scope review](docs/PROPOSED_PROOFS.md) fall outside this table.',
         table(['Evidence before the latest review','Main entries','Sun 2019','Previously unmatched'],cols),
         f'The main catalogue has public records for {a} entries. The 302-page preprint is compared with {b} of them, including {both} with another public reference. Of the {len(main)-a} entries without a linked paper, {len(main)-a-missing} have an exact arithmetic check only. In the main catalogue, {nms} entries have direct proof proposals in the preprint, including overlapping editions and prior results. The dashboard counts each source entry once.',
@@ -507,7 +515,10 @@ if __name__ == '__main__':
     args = parser.parse_args()
     generated = audit.outputs()
     generated['README.md'] = make_index()
-    generated['docs/REVIEW_81.md'] = review.document(table, link)
+    old_review = review.document(table, link)
+    first, rest = old_review.split('\n\n', 1)
+    generated['docs/REVIEW_81.md'] = first+'\n\n'+six.review_notice()+rest
+    generated.update(six.outputs(table))
     for path, result in generated.items():
         target = ROOT / path
         if args.check:

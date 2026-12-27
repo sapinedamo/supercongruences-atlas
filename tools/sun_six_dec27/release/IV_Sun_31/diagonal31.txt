@@ -1,0 +1,18 @@
+5 three shifts and deformed quotient OK, Q mod p = 3
+7 three shifts and deformed quotient OK, Q mod p = 2
+11 three shifts and deformed quotient OK, Q mod p = 4
+13 three shifts and deformed quotient OK, Q mod p = 9
+17 three shifts and deformed quotient OK, Q mod p = 8
+19 three shifts and deformed quotient OK, Q mod p = 14
+5 rectangle OK, negative returned quotient mod p = 1
+7 rectangle OK, negative returned quotient mod p = 0
+11 rectangle OK, negative returned quotient mod p = 6
+13 rectangle OK, negative returned quotient mod p = 11
+17 rectangle OK, negative returned quotient mod p = 5
+19 rectangle OK, negative returned quotient mod p = 3
+5 [12, 24, 25, 124, 125] normalized digits OK
+7 [24, 48, 49, 342, 343] normalized digits OK
+11 [60, 120, 121] normalized digits OK
+13 [84, 168, 169] normalized digits OK
+Half shift endpoint and interior OK, all 7 <= p <= 199
+Reduction to W and half harmonic sums OK, all 7 <= p <= 199

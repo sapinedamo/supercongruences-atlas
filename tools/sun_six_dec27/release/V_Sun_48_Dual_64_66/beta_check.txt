@@ -1,0 +1,1 @@
+Checked 1136 inert primes, 5 <= p <= 20000.

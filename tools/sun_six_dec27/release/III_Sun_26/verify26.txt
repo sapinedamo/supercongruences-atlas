@@ -1,0 +1,6 @@
+unweighted 3 7
+unweighted 5 0
+unweighted 7 0
+unweighted 13 0
+unweighted 47 0
+Unweighted primes 24 weighted pairs 202 multipliers divisible by p 32

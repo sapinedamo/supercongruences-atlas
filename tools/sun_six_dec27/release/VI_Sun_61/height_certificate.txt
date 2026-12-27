@@ -1,0 +1,7 @@
+Mixed slopes checked 48
+Harmonic 45/2 -13/2 4 -3 -1 6 -2 3
+Floor -15/2 -3/2 3 -6 -4 3/2 -29/2 6
+Direct mixed-variable cubic comparisons 24
+Horizontal convolution checks 222
+Harmonic cutoffs 384
+Six-step recurrences 64

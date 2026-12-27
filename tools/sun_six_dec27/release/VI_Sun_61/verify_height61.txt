@@ -1,0 +1,9 @@
+Pencil, three linear factors, coordinates, differential, six functions, cyclotomic preimages: OK
+Two bounds at the ramified prime, small cases: [1, 1, 1, 3] [0, 1, 1, 2]
+p=3, max v_p(n)=4, verified 114 coefficient congruences
+p=5, max v_p(n)=3, verified 109 coefficient congruences
+p=7, max v_p(n)=2, verified 76 coefficient congruences
+p=11, max v_p(n)=1, verified 60 coefficient congruences
+p=13, max v_p(n)=1, verified 60 coefficient congruences
+p=17, max v_p(n)=1, verified 34 coefficient congruences
+p=19, max v_p(n)=1, verified 34 coefficient congruences

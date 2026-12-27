@@ -1,0 +1,2 @@
+Endpoint identity: 240 checks. Integrality: 119 checks.
+24 prime checks for the transforms and the polynomial. All checks passed.

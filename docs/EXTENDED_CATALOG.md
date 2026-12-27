@@ -1,5 +1,7 @@
 # Extended public-source register
 
+> **Later update (27 December 2026):** eight earlier partial entries have full-scope submitted proof candidates. See the [six-manuscript concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
+
 > This register preserves the earlier source comparison. The [81-entry review](REVIEW_81.md) gives the latest decisions for the revisited entries.
 
 This supplementary register preserves additional publicly numbered conjectures outside the original 311-row atlas. The two Sun authors are distinguished: Z.-H. Sun (Zhi-Hong) and Z.-W. Sun (Zhi-Wei). This register is not included in the main dashboard totals. Matching is by formula, modulus and source version, not by number alone.

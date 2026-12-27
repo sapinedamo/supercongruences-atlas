@@ -1,0 +1,227 @@
+[
+  {
+    "paper": 1,
+    "directory": "I_Sun_06",
+    "script": "verify6.py",
+    "arguments": [],
+    "record": "verify6.txt"
+  },
+  {
+    "paper": 2,
+    "directory": "II_Sun_17",
+    "script": "verify17.py",
+    "arguments": [],
+    "record": "verify17.txt"
+  },
+  {
+    "paper": 2,
+    "directory": "II_Sun_17",
+    "script": "exceptional.py",
+    "arguments": [],
+    "record": "exceptional.txt"
+  },
+  {
+    "paper": 3,
+    "directory": "III_Sun_26",
+    "script": "moments26.py",
+    "arguments": [],
+    "record": "moments26.txt"
+  },
+  {
+    "paper": 3,
+    "directory": "III_Sun_26",
+    "script": "verify26.py",
+    "arguments": [],
+    "record": "verify26.txt"
+  },
+  {
+    "paper": 4,
+    "directory": "IV_Sun_31",
+    "script": "jets31.py",
+    "arguments": [],
+    "record": "jets31.txt"
+  },
+  {
+    "paper": 4,
+    "directory": "IV_Sun_31",
+    "script": "diagonal31.py",
+    "arguments": [],
+    "record": "diagonal31.txt"
+  },
+  {
+    "paper": 4,
+    "directory": "IV_Sun_31",
+    "script": "last31.py",
+    "arguments": [],
+    "record": "last31.csv"
+  },
+  {
+    "paper": 4,
+    "directory": "IV_Sun_31",
+    "script": "checkW.py",
+    "arguments": [],
+    "record": "checkW.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "verify.py",
+    "arguments": [],
+    "record": "verify.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "verify64.py",
+    "arguments": [
+      "10000"
+    ],
+    "record": "verify64.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "beta_check.py",
+    "arguments": [
+      "20000"
+    ],
+    "record": "beta_check.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "verify_steinberg.py",
+    "arguments": [],
+    "record": "verify_steinberg.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "check48.py",
+    "arguments": [],
+    "record": "check48.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "lift48.py",
+    "arguments": [
+      "997"
+    ],
+    "record": "lift48.txt"
+  },
+  {
+    "paper": 5,
+    "directory": "V_Sun_48_Dual_64_66",
+    "script": "squares.py",
+    "arguments": [],
+    "record": "squares.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "check61.py",
+    "arguments": [],
+    "record": "check61.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "verify_height61.py",
+    "arguments": [],
+    "record": "verify_height61.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "verify_cubic61.py",
+    "arguments": [],
+    "record": "verify_cubic61.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "verify_harmonic61.py",
+    "arguments": [],
+    "record": "verify_harmonic61.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "check_h261.py",
+    "arguments": [],
+    "record": "check_h261.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "dilog61.py",
+    "arguments": [],
+    "record": "dilog61.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "third_digit.py",
+    "arguments": [],
+    "record": "third_digit.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "six.py",
+    "arguments": [],
+    "record": "six.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "digit.py",
+    "arguments": [],
+    "record": "digit.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "height_certificate.py",
+    "arguments": [],
+    "record": "height_certificate.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "audit61.py",
+    "arguments": [],
+    "record": "audit61.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "heights.py",
+    "arguments": [
+      "150000"
+    ],
+    "record": "heights.csv"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "grid_cubic.py",
+    "arguments": [],
+    "record": "grid_cubic.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "controls.py",
+    "arguments": [],
+    "record": "controls.txt"
+  },
+  {
+    "paper": 6,
+    "directory": "VI_Sun_61",
+    "script": "verify_lift.py",
+    "arguments": [],
+    "record": "verify_lift.txt"
+  }
+]

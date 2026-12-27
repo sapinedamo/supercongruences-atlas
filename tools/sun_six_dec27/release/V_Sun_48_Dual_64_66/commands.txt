@@ -1,0 +1,7 @@
+python3 verify.py > verify.txt.new
+python3 verify64.py 10000 > verify64.txt.new
+python3 beta_check.py 20000 > beta_check.txt.new
+python3 verify_steinberg.py > verify_steinberg.txt.new
+python3 check48.py > check48.txt.new
+python3 lift48.py 997 > lift48.txt.new
+python3 squares.py > squares.txt.new

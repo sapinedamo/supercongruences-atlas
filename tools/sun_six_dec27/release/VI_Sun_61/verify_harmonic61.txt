@@ -1,0 +1,1 @@
+44 primes checked from 5 through 199. Exact transform and all residue checks passed.

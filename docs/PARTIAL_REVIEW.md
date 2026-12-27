@@ -1,5 +1,7 @@
 # Follow-up on the partial entries
 
+> **Later update (27 December 2026):** eight earlier partial entries have full-scope submitted proof candidates. See the [six-manuscript concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
+
 [Atlas](../README.md) · [All 30 decisions](../catalog/partial_review_30.csv) · [Updated 81-entry register](REVIEW_81.md) · [R5 manuscripts and priority](R5_SUPERCONGRUENCES.md) · [Code and device records](../tools/partial_review/README.md)
 
 Of 29 formerly partial entries in the 81-entry selection, **11 now have complete proof candidates and 18 remain partial**. AIMS 5.34 (AT-255), outside the 81, is another complete proof candidate; the separate 30-entry follow-up therefore contains 12 complete candidates and 18 partial results. The 81-entry balance is 37 complete candidates, 18 partial, 13 unresolved, 11 with a refuted clause, one earlier solution and one domain issue. The two squares in Sun 18 and Dual 6.7 overlap. All proposals await independent verification; prior partial results remain credited. The extended VI investigation is not in the fourteen deposited manuscripts.

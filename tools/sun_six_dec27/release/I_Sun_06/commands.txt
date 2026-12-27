@@ -1,0 +1,1 @@
+python3 verify6.py > verify6.txt.new

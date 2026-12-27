@@ -1,5 +1,7 @@
 # Review of the 14 partial and 67 previously unlinked entries
 
+> **27 December 2026 update:** the [six-manuscript series](SUN_SIX_DEC27.md) supersedes eight of the partial decisions below. The current 81-entry balance is 45 proposed proofs and 10 partial results, with other categories unchanged. See [the current machine-readable review](../catalog/review_81_dec27.csv). The original R5 table is retained as a dated comparison.
+
 [Atlas](../README.md#review-of-81-entries) · [Register](../catalog/review_81.csv) · [Source tables](../README.md#source-index)
 
 26 December 2026. The selection consists of the 14 partial groups of the earlier register, each with a single ID, plus the 58 previously unlinked main entries and nine supplementary dual-sequence entries. Sun’s 2019 collection accounts for 55 of the 81. The comparison uses the original numbers, prime domains, weights, cutoffs and precision. The register preserves earlier dated contributions in the main tables. Literature searches and the manuscript comparisons cannot establish that no other proof exists.

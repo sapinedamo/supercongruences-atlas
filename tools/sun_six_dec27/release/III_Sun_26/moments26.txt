@@ -1,0 +1,6 @@
+R(X) residues at 0,1,2,3 modulo 27: [1, 10, 19, 1]
+p=3, B_3 determinant order and minimum cofactor order: 13 4
+p=5, transpose of digit matrix modulo 125: [[50, 100], [9, 75]]
+p=5, both digit quotients zero modulo 125
+p=3, D=36, remainder zero, quotient modulo p^5 = 108 X
+p=5, D=60, remainder zero, quotient modulo p^5 = 1250 X

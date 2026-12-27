@@ -1,0 +1,3 @@
+Rational chamber certificate and all unit classes agree.
+All edge identities and the reduced diagonal agree.
+All twelve Laurent coefficients agree.

@@ -1,0 +1,2 @@
+Exact W shifts and I products verified for all 12 primes from 7 through 47.
+Harmonic reductions verified for all 666 primes from 7 through 4999.

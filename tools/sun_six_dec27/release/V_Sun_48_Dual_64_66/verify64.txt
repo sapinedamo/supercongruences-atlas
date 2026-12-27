@@ -1,0 +1,1 @@
+Primes through 10000 split 611 inert 616 all checks passed
