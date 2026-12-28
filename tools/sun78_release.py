@@ -1,4 +1,4 @@
-"""28 December 2026 Sun 78 update: a full-scope candidate, deposits pending.
+"""28 December 2026 Sun 78 update: a full-scope candidate and published supplement.
 
 Keep the 27 December two-series ledgers intact. Derive the new snapshots
 from that baseline without changing original IDs, attributions or scopes
@@ -11,7 +11,7 @@ ID = 'SUN19-078'
 DOI = 'https://doi.org/10.5281/zenodo.25719697'
 TITLE = "On weighted Domb sums and Sun's Conjecture 78"
 DOC = 'docs/SUN78_R16.md'
-STATUS = 'Prepared; external deposits pending'
+STATUS = 'Zenodo supplement published; HexagonMath submission pending'
 LOCATOR = 'R16, Main Theorem; Sections 15–18'
 SCOPE = ('Proposed full-scope argument for the normalized weighted Domb dilation, '
          'the prime-length congruence modulo p^5, and positive integrality. '
@@ -28,8 +28,8 @@ INTRO = [
     'version is a supplement, not an additional preprint. All complete candidates '
     'remain subject to independent mathematical review.',
     '**Sun 78 — ' + TITLE + '.** Santiago Pineda Montoya (Colombia) and Vedran Menđušić '
-    '(Croatia). [Scope and deposit status](' + DOC + '). Zenodo reserved the identifier '
-    '10.5281/zenodo.25719697; file transfer and DOI activation are pending. '
+    '(Croatia). [Scope and deposit status](' + DOC + '). Zenodo assigned the DOI '
+    '10.5281/zenodo.25719697; the [supplement and reproducibility code](' + DOI + ') were published on 28 December 2026. '
     'HexagonMath submission has not been completed, so no publication identifier is asserted.',
     '[Current 18-entry register](catalog/project_18.csv) · '
     '[28 December evidence ledger](catalog/effective_status_dec28.csv) · '
@@ -59,13 +59,13 @@ def project():
     return update(six.project(), dict(
         coverage='complete-candidate', paper='R16 Sun 78',
         deposit_status=STATUS, locator=LOCATOR, hexagon_url='', pdf='',
-        code_doi=DOI, remaining='Independent review and external deposits pending'))
+        code_doi=DOI, remaining='Independent review and HexagonMath submission pending'))
 
 
 def effective():
     return update(six.effective(), dict(
         status='complete-candidate',
-        basis='28 December 2026 R16 complete proof candidate; independent review and external deposits pending. Zenodo DOI reserved, not active.',
+        basis='28 December 2026 R16 complete proof candidate; Zenodo supplement published; independent review and HexagonMath submission pending.',
         six_paper='R16 Sun 78', six_identifier='', six_deposit_status=STATUS, six_code_doi=DOI))
 
 

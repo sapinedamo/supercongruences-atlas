@@ -4,7 +4,7 @@ This selected bibliography records each preprint individually, in the author ord
 
 ## Sun 78 — R16 (28 December 2026)
 
-Santiago Pineda Montoya, Vedran Menđušić. *On weighted Domb sums and Sun's Conjecture 78* (46 pages), with a 105-page extended technical supplement. [Proof-candidate scope and status](../docs/SUN78_R16.md). Zenodo DOI `10.5281/zenodo.25719697` reserved; file transfer and DOI activation pending. HexagonMath submission has not been completed. This prepared article is not counted as a public HexagonMath preprint.
+Santiago Pineda Montoya, Vedran Menđušić. *On weighted Domb sums and Sun's Conjecture 78* (46 pages), with a 105-page extended technical supplement. [Proof-candidate scope and status](../docs/SUN78_R16.md). [Zenodo DOI 10.5281/zenodo.25719697](https://doi.org/10.5281/zenodo.25719697) — extended supplement and reproducibility code published on 28 December 2026 under CC BY 4.0. HexagonMath submission has not been completed. This prepared article is not counted as a public HexagonMath preprint.
 
 [Updated balance of the 18 entries](../catalog/project_18.csv).
 

@@ -400,8 +400,8 @@ def entry(row):
         refs='<br>'.join(x for x in (refs,title_ref,pdf,link('Scope and credit',six.DOC)) if x)
         details='Earlier R5 scope: '+details+' Latest proof candidate: '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
     if i == sun78.ID:
-        refs='<br>'.join(x for x in (refs,link('R16 full-scope proof candidate (external deposits pending)',sun78.DOC)) if x)
-        details='Earlier scope: '+details+' R16 presents a proposed argument for all three assertions, including the small primes and a second normalized digit. Independent review and external deposits remain pending.'
+        refs='<br>'.join(x for x in (refs,link('R16 full-scope proof candidate (HexagonMath submission pending)',sun78.DOC)) if x)
+        details='Earlier scope: '+details+' R16 presents a proposed argument for all three assertions, including the small primes and a second normalized digit. Independent review and HexagonMath submission remain pending.'
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 

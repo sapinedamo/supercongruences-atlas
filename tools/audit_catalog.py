@@ -138,7 +138,7 @@ def main():
     sun78.validate()
     for path, body in sun78.outputs(render_readme.table).items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
-    print('Validated R16: 15 complete proof candidates, 3 partial results, deposits pending.')
+    print('Validated R16: 15 complete proof candidates, 3 partial results, Zenodo supplement published.')
     print('All catalogue consistency checks passed.')
 
 
