@@ -1,6 +1,6 @@
 # R5 source-conjecture concordance and preprints
 
-> **Later update (27 December 2026):** eight earlier partial entries have full-scope submitted proof candidates. See the [six-manuscript concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
+> **Later update (27 December 2026):** fourteen entries now have full-scope proof candidates and four of the 18 remain partial. See the [two-series concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
 
 [Atlas](../README.md) · [Assigned public identifiers](../catalog/r5_preprints.csv) · [Exact source crosswalk](../catalog/r5_conjecture_links.csv) · [Current evidence ledger](../catalog/effective_status_r5.csv)
 

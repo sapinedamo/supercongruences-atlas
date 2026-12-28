@@ -1,6 +1,6 @@
 # Follow-up on the partial entries
 
-> **Later update (27 December 2026):** eight earlier partial entries have full-scope submitted proof candidates. See the [six-manuscript concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
+> **Later update (27 December 2026):** fourteen entries now have full-scope proof candidates and four of the 18 remain partial. See the [two-series concordance](SUN_SIX_DEC27.md) and [current evidence ledger](../catalog/effective_status_dec27.csv). The historical decisions and dated attributions below describe the earlier snapshot.
 
 [Atlas](../README.md) · [All 30 decisions](../catalog/partial_review_30.csv) · [Updated 81-entry register](REVIEW_81.md) · [R5 manuscripts and priority](R5_SUPERCONGRUENCES.md) · [Code and device records](../tools/partial_review/README.md)
 

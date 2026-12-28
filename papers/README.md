@@ -29,20 +29,37 @@ This selected bibliography records each preprint individually, in the author ord
 
 The historical 14 core preprints total **1,038 pages** in the versions listed. The [2019 crosswalk](../catalog/sun2019_papers.csv) also includes ten companion papers. See the [priority review](../docs/PRIORITY_79.md) and [scope notes](../docs/AUDIT.md).
 
-## Six Sun manuscripts — 27 December 2026 (submitted)
+## Six new Sun preprints
 
-Santiago Pineda Montoya and Vedran Menđušić. All six compilation previews and submission receipts succeeded. The identifiers are assigned, but public publication dates have not been established by these receipts. The 115 prepared pages are not added to a public-preprint subtotal.
+Santiago Pineda Montoya and Vedran Menđušić · 27 December 2026 (Bogotá). HexagonMath compiled the six new manuscripts and reserved their v1 identifiers. The **134 pages** are available here under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The HexagonMath links for papers under review may remain unavailable until moderation is complete.
 
-| Paper | Assigned HexagonMath ID | Deposit state | Pages | Scope |
+| Scope | Preprint | HexagonMath | Status | Pages |
 | --- | --- | --- | --- | --- |
-| I · Two interpolation formulas for central binomial sums modulo a prime cube | `2612.09697` | Submitted; receipt confirmed | 7 | Sun 6 |
-| II · A terminating deformation and the normalized dilation law at base forty-eight | `2612.09698` | Submitted; receipt confirmed | 10 | Sun 17 |
-| III · A fourth-order dilation congruence for a factorial sum at base eight | `2612.09699` | Submitted; receipt confirmed | 12 | Sun 26 |
-| IV · Normalized dilations and Bernoulli corrections for two binomial sums of Sun | `2612.09700` | Submitted; receipt confirmed | 17 | Sun 31 |
-| V · Delannoy transforms and weighted binomial convolutions modulo prime powers | `2612.09701` | Submitted; receipt confirmed | 23 | Sun 48; Dual 6.4 and 6.6 |
-| VI · Franel and Catalan supercongruences at arbitrary prime-power heights | `2612.09702` | Submitted; receipt confirmed | 46 | Sun 61 |
+| Sun 23 | VII · Sun's Conjecture 23 via quartic transfer and logarithms of torsion values [PDF](../papers/sun-23-30-32-49-67-74/Sun_23.pdf) | [2612.09975v1](https://hexagonmath.org/2612.09975v1) | Under review | 40 |
+| Sun 30 | VIII · A Watson boundary and normalized prime dilations for a weighted binomial sum at negative sixty-four [PDF](../papers/sun-23-30-32-49-67-74/Sun_30.pdf) | [2612.09977v1](https://hexagonmath.org/2612.09977v1) | Under review | 13 |
+| Sun 32 | IX · Normalized dilations of seventh powers of central binomial coefficients at reciprocal arguments [PDF](../papers/sun-23-30-32-49-67-74/Sun_32.pdf) | [2612.09978v1](https://hexagonmath.org/2612.09978v1) | Under review | 25 |
+| Sun 49 | X · Normalized dilations of fourth Franel sums at all prime-power depths [PDF](../papers/sun-23-30-32-49-67-74/Sun_49.pdf) | [2612.09979v1](https://hexagonmath.org/2612.09979v1) | Under review | 25 |
+| Sun 67 | XI · A pairing of rational primitives and the normalized dilation of a central trinomial sum [PDF](../papers/sun-23-30-32-49-67-74/Sun_67.pdf) | [2612.09980v1](https://hexagonmath.org/2612.09980v1) | Under review | 10 |
+| Sun 74 | XII · Sun's Conjecture 74 on trinomial squares and a congruence for translated blocks [PDF](../papers/sun-23-30-32-49-67-74/Sun_74.pdf) | [2612.09976v1](https://hexagonmath.org/2612.09976v1) | Under review | 21 |
 
-[Public reproducibility DOI: 10.5281/zenodo.25699830](https://doi.org/10.5281/zenodo.25699830) · [Eight existing source entries and attribution](../docs/SUN_SIX_DEC27.md). Independent proof review remains pending.
+[Computational supplement · Zenodo 10.5281/zenodo.25704917](https://doi.org/10.5281/zenodo.25704917) · [PDF checksums and metadata](../catalog/sun_additional_preprints.csv) · [Theorems and prior work](../catalog/sun_additional_conjecture_links.csv)
+
+## Six Sun manuscripts (27 December 2026)
+
+HexagonMath lists all six earlier papers as published. Their 115 prepared pages cover eight entries. Paper V treats Sun 48 and both dual-sequence conjectures.
+
+| Scope | Preprint | HexagonMath | Status | Pages |
+| --- | --- | --- | --- | --- |
+| Sun 6 | I · Two interpolation formulas for central binomial sums modulo a prime cube | [2612.09697v1](https://hexagonmath.org/2612.09697v1) | Published | 7 |
+| Sun 17 | II · A terminating deformation and the normalized dilation law at base forty-eight | [2612.09698v1](https://hexagonmath.org/2612.09698v1) | Published | 10 |
+| Sun 26 | III · A fourth-order dilation congruence for a factorial sum at base eight | [2612.09699v1](https://hexagonmath.org/2612.09699v1) | Published | 12 |
+| Sun 31 | IV · Normalized dilations and Bernoulli corrections for two binomial sums of Sun | [2612.09700v1](https://hexagonmath.org/2612.09700v1) | Published | 17 |
+| Sun 48; Dual 6.4 and 6.6 | V · Delannoy transforms and weighted binomial convolutions modulo prime powers | [2612.09701v1](https://hexagonmath.org/2612.09701v1) | Published | 23 |
+| Sun 61 | VI · Franel and Catalan supercongruences at arbitrary prime-power heights | [2612.09702v1](https://hexagonmath.org/2612.09702v1) | Published | 46 |
+
+[Computational supplement · Zenodo 10.5281/zenodo.25699830](https://doi.org/10.5281/zenodo.25699830) · [First code archive](../tools/sun_six_dec27/) · [First six preprints](../catalog/sun_six_preprints.csv) · [Eight-entry concordance](../catalog/sun_six_conjecture_links.csv)
+
+[18-entry balance](../catalog/project_18.csv) · [Theorem concordance and prior results](../docs/SUN_SIX_DEC27.md). The two series cover 14 of the 18 entries left partial at R5.
 
 ## R10 companion series — five submitted manuscripts
 

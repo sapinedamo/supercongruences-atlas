@@ -130,7 +130,7 @@ def main():
     six.validate()
     for path, body in six.outputs(render_readme.table).items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
-    print('Validated 6 submissions, 8 unique status transitions, 73 mirrored files and 31 reference programs.')
+    print('Validated 12 papers, 6 PDF digests, 14 proof candidates, 4 open entries and the first code mirror.')
     print('All catalogue consistency checks passed.')
 
 

@@ -1,6 +1,6 @@
 # Review of the 14 partial and 67 previously unlinked entries
 
-> **27 December 2026 update:** the [six-manuscript series](SUN_SIX_DEC27.md) supersedes eight of the partial decisions below. The current 81-entry balance is 45 proposed proofs and 10 partial results, with other categories unchanged. See [the current machine-readable review](../catalog/review_81_dec27.csv). The original R5 table is retained as a dated comparison.
+> **27 December 2026 update.** The [two series](SUN_SIX_DEC27.md) cover fourteen of the eighteen entries left partial at R5. The current 81-entry selection has 51 proposed proofs and four partial results. See the [current review](../catalog/review_81_dec27.csv) and [18-entry register](../catalog/project_18.csv). The original R5 assessment follows.
 
 [Atlas](../README.md#review-of-81-entries) · [Register](../catalog/review_81.csv) · [Source tables](../README.md#source-index)
 

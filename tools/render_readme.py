@@ -392,8 +392,12 @@ def entry(row):
         details += ' '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
     if i in six.by_id:
         rr=six.by_id[i]
-        refs='<br>'.join(x for x in (refs,link('Complete proof candidate · 27 Dec '+rr['paper']+' · '+rr['identifier']+' (submitted)',six.DOC)) if x)
-        details='Earlier R5 scope: '+details+' Latest submitted candidate: '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
+        if refs in ('No proposal located','No confirmed proposal'): refs=''
+        paper=six.paper_map[rr['paper']]
+        title_ref=link('Complete proof candidate · '+rr['paper']+' · '+rr['identifier']+'v1 ('+rr['deposit_status'].lower()+')',six.hexagon(paper))
+        pdf=link('PDF',paper['pdf']) if paper.get('pdf') else ''
+        refs='<br>'.join(x for x in (refs,title_ref,pdf,link('Scope and credit',six.DOC)) if x)
+        details='Earlier R5 scope: '+details+' Latest proof candidate: '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
@@ -416,10 +420,10 @@ def make_index():
     b = sum(i in submitted for i in in_main)
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     review_section = review.opening(table)
-    review_section.insert(1, '**R5 snapshot.** The latest balance is 45 proposed proofs and 10 partial results; see the [27 December current register](catalog/review_81_dec27.csv).')
+    review_section.insert(1, '**R5 snapshot.** The latest balance is 51 proposed proofs and 4 partial results. see the [27 December current register](catalog/review_81_dec27.csv).')
     sections = ['# Supercongruences Atlas',
         '**27 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[Six Sun manuscripts](#six-sun-manuscripts-27-december-2026) · [Current balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        '[Six new Sun preprints](#six-new-sun-preprints) · [18-entry balance](#the-18-entry-project) · [Current balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
         *six.opening(table, link),
         *r5.opening(table, link),
         '''## R10 companion series (submitted)
