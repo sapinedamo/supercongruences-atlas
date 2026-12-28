@@ -1,14 +1,30 @@
 # Supercongruences Atlas
 
-**27 December 2026** · 411 main entries · 42 supplementary records
+**28 December 2026** · 411 main entries · 42 supplementary records
 
-[Six new Sun preprints](#six-new-sun-preprints) · [18-entry balance](#the-18-entry-project) · [Current balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)
+[Six new Sun preprints](#six-new-sun-preprints) · [Current 18-entry balance](#sun-78-and-the-current-18-entry-project-28-december-2026) · [27 December snapshot](#the-18-entry-project-27-december-snapshot) · [27 December catalogue balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)
 
-## The 18-entry project
+## Sun 78 and the current 18-entry project (28 December 2026)
+
+**15 complete proof candidates and 3 partial results.** R16 adds a full-scope proposed argument for Sun 78. The six earlier manuscripts cover eight entries and the next six cover another six. The new 46-page article adds one entry (295 prepared main-article pages across 13 manuscripts); the 105-page extended version is a supplement, not an additional preprint. All complete candidates remain subject to independent mathematical review.
+
+**Sun 78 — On weighted Domb sums and Sun's Conjecture 78.** Santiago Pineda Montoya (Colombia) and Vedran Menđušić (Croatia). [Scope and deposit status](docs/SUN78_R16.md). Zenodo reserved the identifier 10.5281/zenodo.25719697; file transfer and DOI activation are pending. HexagonMath submission has not been completed, so no publication identifier is asserted.
+
+[Current 18-entry register](catalog/project_18.csv) · [28 December evidence ledger](catalog/effective_status_dec28.csv) · [81-entry review](catalog/review_81_dec28.csv) · [30-entry follow-up](catalog/partial_review_dec28.csv).
+
+The three remaining partial entries are Almkvist–Zudilin IV-C / 1.1, SW-unit (Swisher extension), and Beckwith et al. 1.6. The 27 December snapshot below records the state before R16.
+
+| Remaining partial entry | Remaining problem |
+| --- | --- |
+| Almkvist–Zudilin, IV-C / 1.1 | Show that the only positive integer n satisfying a(3n) = a(n) is n = 1. |
+| SW-unit (Swisher extension) | Prove that 9 times the sum of the inverse squares from 1 to floor(p/3) is nonzero modulo p for every prime p ≡ 5 (mod 6). |
+| Beckwith et al. 1.6 | Settle the remaining nontrivial coloured-partition congruences in the zero and negative sectors. Bounds on possible exceptions still allow exceptions. |
+
+## The 18-entry project (27 December snapshot)
 
 **14 complete proof candidates and 4 partial results** across the 18 entries left partial at R5. The first six preprints cover eight entries and the six new papers cover another six. The two series total 249 prepared pages. Coverage records the scope claimed by the authors. Independent verification remains open.
 
-[All 18 entries](catalog/project_18.csv) · [Theorems, earlier work and open questions](docs/SUN_SIX_DEC27.md) · [Manuscript index](papers/README.md)
+[All 18 entries on 27 December](catalog/project_18_dec27.csv) · [Theorems, earlier work and open questions](docs/SUN_SIX_DEC27.md) · [Manuscript index](papers/README.md)
 
 ## Six new Sun preprints
 
@@ -40,7 +56,7 @@ HexagonMath lists all six earlier papers as published. Their 115 prepared pages 
 
 [Computational supplement · Zenodo 10.5281/zenodo.25699830](https://doi.org/10.5281/zenodo.25699830) · [First code archive](tools/sun_six_dec27/) · [First six preprints](catalog/sun_six_preprints.csv) · [Eight-entry concordance](catalog/sun_six_conjecture_links.csv)
 
-## Four open entries
+## Four partial entries (27 December snapshot)
 
 | Open entry | Remaining problem |
 | --- | --- |
@@ -151,7 +167,7 @@ The [109-page preprint](https://hexagonmath.org/pdf/2612.00907v1) proves polynom
 
 ## Review of 81 entries
 
-**R5 snapshot.** The latest balance is 51 proposed proofs and 4 partial results. see the [27 December current register](catalog/review_81_dec27.csv).
+**R5 snapshot.** The latest balance is 52 proposed proofs and 3 partial results. See the [28 December current register](catalog/review_81_dec28.csv).
 
 **37 entries have proposed proofs across 35 families.** Of these, 22 are in Sun’s 2019 collection. [Read all decisions](docs/REVIEW_81.md) · [Download the register](catalog/review_81.csv) · [GPU calculations](docs/COMPUTATION_81.md)
 
@@ -369,7 +385,7 @@ Zhi-Wei Sun · [Open Conjectures on Congruences](https://doi.org/10.3969/j.issn.
 | --- | --- | --- |
 | **[No. 76](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-076](docs/SUN2019.md#sun19-076)<br>Domb sums at 1 and 1/64 in the quadratic-form classes for −15 | [Zhi-Hong Sun (2013-02-07)](https://arxiv.org/abs/1302.1715v8) · Partial<br>[Frits Beukers (2024-03-05)](https://arxiv.org/abs/2403.03301v3) · Related<br>[Kevin Calderon (2026-10-03)](https://arxiv.org/abs/2610.04772) · Partial<br>[Pineda Montoya &amp; Menđušić (2026-12-26)](https://hexagonmath.org/2612.08173v1) · Complete with checks · [Scope](docs/TRUNCATED_PERIODS.md#sun19-076) | [Priority · Earlier cases or components](docs/PRIORITY_90.md#sun19-076)<br>Calderon explicitly identifies No. 76. Corollary 1.2 gives only the ordinary Domb sum for p &gt; 5. Theorem 14.4 of 2612.08173v1 covers both sums for p &gt; 3 except 5 and 13. The extra checks at 5 and 13 give (5, 5) and (0, 0) modulo p². [Derivation](docs/DOMB_76.md) · [Checks](tools/verify_sun2019.py) |
 | **[No. 77](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-077](docs/SUN2019.md#sun19-077)<br>Six Domb integrality claims, six prime sums and six multiplier congruences | [Ji-Cai Liu (2020-08-06)](https://arxiv.org/abs/2008.02647) · Partial<br>[Roberto Blanco Gómez (2026-10-29)](https://aixiv.online/abs/2610.03131) · Partial | Liu and Blanco Gómez cover specific clauses. In §7, (D6) of the 302-page preprint, the two rows give the base −32 and −2 moments modulo p³. The p⁴ corrections in (ii) and general n in (iii) are separate requirements. |
-| **[No. 78](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-078](docs/SUN2019.md#sun19-078)<br>Domb times binomial squares at −256 with 40k²+26k+5 | [Partial result](docs/MIDDLE_81.md) | For n ≥ 2 the quotient is positive and 2-integral. Odd-prime integrality, dilation and the fifth-power refinement remain. |
+| **[No. 78](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-078](docs/SUN2019.md#sun19-078)<br>Domb times binomial squares at −256 with 40k²+26k+5 | [Partial result](docs/MIDDLE_81.md)<br>[R16 full-scope proof candidate (external deposits pending)](docs/SUN78_R16.md) | Earlier scope: For n ≥ 2 the quotient is positive and 2-integral. Odd-prime integrality, dilation and the fifth-power refinement remain. R16 presents a proposed argument for all three assertions, including the small primes and a second normalized digit. Independent review and external deposits remain pending. |
 | **[No. 79](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-079](docs/SUN2019.md#sun19-079)<br>Reciprocal Domb sum, (3n²+n) at base 16 and Hankel determinant (4.21) | [Yan-Ping Mu, Zhi-Wei Sun (2016-01-14)](https://arxiv.org/abs/1601.03952) · Partial<br>[Zhi-Wei Sun (2026-07-08)](https://arxiv.org/abs/2607.07638) · Partial | Sun treats (i). Mu and Sun reach p⁵ in (ii), which asks for p⁶. A scalar Domb period does not determine the p by p determinant in (iii). |
 | **[No. 80](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-080](docs/SUN2019.md#sun19-080)<br>Hankel determinants of h&#95;n and of the shifted central-binomial transform | [Proposed proof](docs/R5_SUPERCONGRUENCES.md)<br>[S. Pineda Montoya &amp; V. Menđušić · R5 XV · Complete proof candidate (reserved; under review)](https://hexagonmath.org/2612.09034v1) | XV, Theorems A–C. The split second digit is obtained by the level-six lift and norm. All-size and other prime assertions are covered by A and B. Stienstra and Vlasenko for formal-group and lift inputs; the complete argument awaits independent review. XV, Theorems A–C. XV, Theorems A–C. The split second digit is obtained by the level-six lift and norm. All-size and other prime assertions are covered by A and B. Stienstra and Vlasenko for formal-group and lift inputs; the complete argument awaits independent review. Prior credit: Stienstra and Vlasenko for formal-group and lift inputs; the complete argument awaits independent review. |
 | **[No. 81](https://doi.org/10.3969/j.issn.0469-5097.2019.01.01)** · [SUN19-081](docs/SUN2019.md#sun19-081)<br>Hankel determinant of the signed trinomial transform w&#95;n | [Trure Turing · earlier work on (i)](https://www.trureturing.org/research/sun-a006077-hankel-determinants/)<br>[Proposed proof](docs/R5_SUPERCONGRUENCES.md)<br>[S. Pineda Montoya &amp; V. Menđušić · R5 XV · Complete proof candidate (reserved; under review)](https://hexagonmath.org/2612.09034v1) | XV, Theorem D. Part (i) has earlier coverage. Part (ii) uses a level-nine norm, factorial blocks and a Jacobi sum for the sign. Trure Turing for earlier positivity and parity, C. Krattenthaler for zeros; prime-order proof candidate awaits independent review. XV, Theorem D. XV, Theorem D. Part (i) has earlier coverage. Part (ii) uses a level-nine norm, factorial blocks and a Jacobi sum for the sign. Trure Turing for earlier positivity and parity, C. Krattenthaler for zeros; prime-order proof candidate awaits independent review. Prior credit: Trure Turing for earlier positivity and parity, C. Krattenthaler for zeros; prime-order proof candidate awaits independent review. |

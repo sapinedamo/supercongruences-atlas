@@ -1,6 +1,8 @@
 # Review of the 14 partial and 67 previously unlinked entries
 
-> **27 December 2026 update.** The [two series](SUN_SIX_DEC27.md) cover fourteen of the eighteen entries left partial at R5. The current 81-entry selection has 51 proposed proofs and four partial results. See the [current review](../catalog/review_81_dec27.csv) and [18-entry register](../catalog/project_18.csv). The original R5 assessment follows.
+> **28 December 2026 update.** The [R16 proof candidate for Sun 78](SUN78_R16.md) raises the 18-entry count to 15 complete proof candidates and 3 partial results. The current 81-entry selection has 52 proposed proofs and three partial results. See the [current review](../catalog/review_81_dec28.csv) and [current 18-entry register](../catalog/project_18.csv). The Dec27 and R5 assessments are historical.
+
+> **27 December 2026 update.** The [two series](SUN_SIX_DEC27.md) cover fourteen of the eighteen entries left partial at R5. The current 81-entry selection has 51 proposed proofs and four partial results. See the [current review](../catalog/review_81_dec27.csv) and [18-entry register](../catalog/project_18_dec27.csv). The original R5 assessment follows.
 
 [Atlas](../README.md#review-of-81-entries) · [Register](../catalog/review_81.csv) · [Source tables](../README.md#source-index)
 

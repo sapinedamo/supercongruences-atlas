@@ -4,6 +4,7 @@ import priority_review as audit
 import review_81 as review
 import r5_release as r5
 import sun_six_release as six
+import sun78_release as sun78
 import csv
 import html
 import re
@@ -398,6 +399,9 @@ def entry(row):
         pdf=link('PDF',paper['pdf']) if paper.get('pdf') else ''
         refs='<br>'.join(x for x in (refs,title_ref,pdf,link('Scope and credit',six.DOC)) if x)
         details='Earlier R5 scope: '+details+' Latest proof candidate: '+safe(rr['locator']+'. '+rr['scope']+' Prior credit: '+rr['priority_note'])
+    if i == sun78.ID:
+        refs='<br>'.join(x for x in (refs,link('R16 full-scope proof candidate (external deposits pending)',sun78.DOC)) if x)
+        details='Earlier scope: '+details+' R16 presents a proposed argument for all three assertions, including the small primes and a second normalized digit. Independent review and external deposits remain pending.'
     return ['<br>'.join([head, safe(title), *original]), refs, details]
 
 
@@ -420,11 +424,12 @@ def make_index():
     b = sum(i in submitted for i in in_main)
     both = sum(any(e['url'] != PREPRINT for e in history[i]) and i in submitted for i in in_main)
     review_section = review.opening(table)
-    review_section.insert(1, '**R5 snapshot.** The latest balance is 51 proposed proofs and 4 partial results. see the [27 December current register](catalog/review_81_dec27.csv).')
+    review_section.insert(1, '**R5 snapshot.** The latest balance is 52 proposed proofs and 3 partial results. See the [28 December current register](catalog/review_81_dec28.csv).')
     sections = ['# Supercongruences Atlas',
-        '**27 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
-        '[Six new Sun preprints](#six-new-sun-preprints) · [18-entry balance](#the-18-entry-project) · [Current balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
-        *six.opening(table, link),
+        '**28 December 2026** · ' + str(len(main)) + ' main entries · ' + str(len(extra)) + ' supplementary records',
+        '[Six new Sun preprints](#six-new-sun-preprints) · [Current 18-entry balance](#sun-78-and-the-current-18-entry-project-28-december-2026) · [27 December snapshot](#the-18-entry-project-27-december-snapshot) · [27 December catalogue balance](#current-catalogue-status-27-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)',
+        *sun78.opening(table),
+        *sun78.historical_opening(table, link),
         *r5.opening(table, link),
         '''## R10 companion series (submitted)
 
@@ -521,8 +526,10 @@ if __name__ == '__main__':
     generated['README.md'] = make_index()
     old_review = review.document(table, link)
     first, rest = old_review.split('\n\n', 1)
-    generated['docs/REVIEW_81.md'] = first+'\n\n'+six.review_notice()+rest
+    generated['docs/REVIEW_81.md'] = first+'\n\n'+sun78.review_notice()+six.review_notice().replace('../catalog/project_18.csv','../catalog/project_18_dec27.csv')+rest
     generated.update(six.outputs(table))
+    generated[six.DOC] = generated[six.DOC].replace('../catalog/project_18.csv','../catalog/project_18_dec27.csv')
+    generated.update(sun78.outputs(table))
     for path, result in generated.items():
         target = ROOT / path
         if args.check:

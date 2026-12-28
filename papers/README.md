@@ -2,6 +2,12 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, with the historical core checked 26 December 2026 and later receipts dated separately. A public preprint is not a peer-reviewed certification.
 
+## Sun 78 — R16 (28 December 2026)
+
+Santiago Pineda Montoya, Vedran Menđušić. *On weighted Domb sums and Sun's Conjecture 78* (46 pages), with a 105-page extended technical supplement. [Proof-candidate scope and status](../docs/SUN78_R16.md). Zenodo DOI `10.5281/zenodo.25719697` reserved; file transfer and DOI activation pending. HexagonMath submission has not been completed. This prepared article is not counted as a public HexagonMath preprint.
+
+[Updated balance of the 18 entries](../catalog/project_18.csv).
+
 ## Historical core: supercongruences and related Apéry-like arithmetic (14 public preprints)
 
 | Authors (in publication order) | Preprint | Pages | Main topic | Code/data DOI cited by authors |
@@ -59,7 +65,7 @@ HexagonMath lists all six earlier papers as published. Their 115 prepared pages 
 
 [Computational supplement · Zenodo 10.5281/zenodo.25699830](https://doi.org/10.5281/zenodo.25699830) · [First code archive](../tools/sun_six_dec27/) · [First six preprints](../catalog/sun_six_preprints.csv) · [Eight-entry concordance](../catalog/sun_six_conjecture_links.csv)
 
-[18-entry balance](../catalog/project_18.csv) · [Theorem concordance and prior results](../docs/SUN_SIX_DEC27.md). The two series cover 14 of the 18 entries left partial at R5.
+[27 December 18-entry balance](../catalog/project_18_dec27.csv) · [Theorem concordance and prior results](../docs/SUN_SIX_DEC27.md). The two series cover 14 of the 18 entries left partial at R5.
 
 ## R10 companion series — five submitted manuscripts
 

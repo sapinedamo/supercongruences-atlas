@@ -1,6 +1,6 @@
 # Two six-paper series and the 18-entry project
 
-[Atlas](../README.md) · [Manuscripts](../papers/README.md) · [Project register](../catalog/project_18.csv) · [Evidence ledger](../catalog/effective_status_dec27.csv)
+[Atlas](../README.md) · [Manuscripts](../papers/README.md) · [Project register](../catalog/project_18_dec27.csv) · [Evidence ledger](../catalog/effective_status_dec27.csv)
 
 These 18 entries were partial in the R5 review. Twelve preprints now present full arguments for fourteen entries, with four remaining partial. Each original entry counts once. Roman numerals identify papers within the atlas.
 

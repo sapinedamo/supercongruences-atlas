@@ -128,9 +128,17 @@ def main():
     import sun_six_release as six
     import render_readme
     six.validate()
-    for path, body in six.outputs(render_readme.table).items():
+    import sun78_release as sun78
+    historic = six.outputs(render_readme.table)
+    historic['catalog/project_18_dec27.csv'] = historic.pop('catalog/project_18.csv')
+    historic[six.DOC] = historic[six.DOC].replace('../catalog/project_18.csv','../catalog/project_18_dec27.csv')
+    for path, body in historic.items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
-    print('Validated 12 papers, 6 PDF digests, 14 proof candidates, 4 open entries and the first code mirror.')
+    print('Validated the 27 December historical register and code mirror.')
+    sun78.validate()
+    for path, body in sun78.outputs(render_readme.table).items():
+        assert (ROOT / path).read_text(encoding='utf8') == body, path
+    print('Validated R16: 15 complete proof candidates, 3 partial results, deposits pending.')
     print('All catalogue consistency checks passed.')
 
 
