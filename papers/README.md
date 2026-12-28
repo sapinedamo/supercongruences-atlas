@@ -4,7 +4,7 @@ This selected bibliography records each preprint individually, in the author ord
 
 ## Sun 78 — R16 (28 December 2026)
 
-Santiago Pineda Montoya, Vedran Menđušić. *On weighted Domb sums and Sun's Conjecture 78* (46 pages), with a 105-page extended technical supplement. [Proof-candidate scope and status](../docs/SUN78_R16.md). [Zenodo DOI 10.5281/zenodo.25719697](https://doi.org/10.5281/zenodo.25719697) — extended supplement and reproducibility code published on 28 December 2026 under CC BY 4.0. HexagonMath submission has not been completed. This prepared article is not counted as a public HexagonMath preprint.
+Santiago Pineda Montoya, Vedran Menđušić. *On weighted Domb sums and Sun's Conjecture 78* (46 pages), with a 105-page extended technical supplement. [Proof-candidate scope and status](../docs/SUN78_R16.md). [Zenodo DOI 10.5281/zenodo.25719697](https://doi.org/10.5281/zenodo.25719697) — extended supplement and reproducibility code published on 28 December 2026 under CC BY 4.0. HexagonMath published [2612.10443v1](https://hexagonmath.org/2612.10443v1) on 28 December 2026.
 
 [Updated balance of the 18 entries](../catalog/project_18.csv).
 
@@ -37,16 +37,16 @@ The historical 14 core preprints total **1,038 pages** in the versions listed. T
 
 ## Six new Sun preprints
 
-Santiago Pineda Montoya and Vedran Menđušić · 27 December 2026 (Bogotá). HexagonMath compiled the six new manuscripts and reserved their v1 identifiers. The **134 pages** are available here under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The HexagonMath links for papers under review may remain unavailable until moderation is complete.
+Santiago Pineda Montoya and Vedran Menđušić · HexagonMath published all six preprints on 28 December 2026. The **134 pages** are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 | Scope | Preprint | HexagonMath | Status | Pages |
 | --- | --- | --- | --- | --- |
-| Sun 23 | VII · Sun's Conjecture 23 via quartic transfer and logarithms of torsion values [PDF](../papers/sun-23-30-32-49-67-74/Sun_23.pdf) | [2612.09975v1](https://hexagonmath.org/2612.09975v1) | Under review | 40 |
-| Sun 30 | VIII · A Watson boundary and normalized prime dilations for a weighted binomial sum at negative sixty-four [PDF](../papers/sun-23-30-32-49-67-74/Sun_30.pdf) | [2612.09977v1](https://hexagonmath.org/2612.09977v1) | Under review | 13 |
-| Sun 32 | IX · Normalized dilations of seventh powers of central binomial coefficients at reciprocal arguments [PDF](../papers/sun-23-30-32-49-67-74/Sun_32.pdf) | [2612.09978v1](https://hexagonmath.org/2612.09978v1) | Under review | 25 |
-| Sun 49 | X · Normalized dilations of fourth Franel sums at all prime-power depths [PDF](../papers/sun-23-30-32-49-67-74/Sun_49.pdf) | [2612.09979v1](https://hexagonmath.org/2612.09979v1) | Under review | 25 |
-| Sun 67 | XI · A pairing of rational primitives and the normalized dilation of a central trinomial sum [PDF](../papers/sun-23-30-32-49-67-74/Sun_67.pdf) | [2612.09980v1](https://hexagonmath.org/2612.09980v1) | Under review | 10 |
-| Sun 74 | XII · Sun's Conjecture 74 on trinomial squares and a congruence for translated blocks [PDF](../papers/sun-23-30-32-49-67-74/Sun_74.pdf) | [2612.09976v1](https://hexagonmath.org/2612.09976v1) | Under review | 21 |
+| Sun 23 | VII · Sun's Conjecture 23 via quartic transfer and logarithms of torsion values [PDF](../papers/sun-23-30-32-49-67-74/Sun_23.pdf) | [2612.09975v1](https://hexagonmath.org/2612.09975v1) | Published | 40 |
+| Sun 30 | VIII · A Watson boundary and normalized prime dilations for a weighted binomial sum at negative sixty-four [PDF](../papers/sun-23-30-32-49-67-74/Sun_30.pdf) | [2612.09977v1](https://hexagonmath.org/2612.09977v1) | Published | 13 |
+| Sun 32 | IX · Normalized dilations of seventh powers of central binomial coefficients at reciprocal arguments [PDF](../papers/sun-23-30-32-49-67-74/Sun_32.pdf) | [2612.09978v1](https://hexagonmath.org/2612.09978v1) | Published | 25 |
+| Sun 49 | X · Normalized dilations of fourth Franel sums at all prime-power depths [PDF](../papers/sun-23-30-32-49-67-74/Sun_49.pdf) | [2612.09979v1](https://hexagonmath.org/2612.09979v1) | Published | 25 |
+| Sun 67 | XI · A pairing of rational primitives and the normalized dilation of a central trinomial sum [PDF](../papers/sun-23-30-32-49-67-74/Sun_67.pdf) | [2612.09980v1](https://hexagonmath.org/2612.09980v1) | Published | 10 |
+| Sun 74 | XII · Sun's Conjecture 74 on trinomial squares and a congruence for translated blocks [PDF](../papers/sun-23-30-32-49-67-74/Sun_74.pdf) | [2612.09976v1](https://hexagonmath.org/2612.09976v1) | Published | 21 |
 
 [Computational supplement · Zenodo 10.5281/zenodo.25704917](https://doi.org/10.5281/zenodo.25704917) · [PDF checksums and metadata](../catalog/sun_additional_preprints.csv) · [Theorems and prior work](../catalog/sun_additional_conjecture_links.csv)
 
@@ -82,9 +82,9 @@ S. Pineda Montoya and V. Menđušić submitted the following manuscripts to Hexa
 
 [Relationship to the historical papers, scope, and reproducibility](../docs/R10_APERY_LIKE.md) · [10.5281/zenodo.25673406](https://doi.org/10.5281/zenodo.25673406). The historical public-preprint subtotal above is preserved; these five have not yet been counted as public preprints.
 
-## R5 research manuscripts (14 deposits; twelve public at snapshot)
+## R5 research manuscripts (14 public preprints)
 
-S. Pineda Montoya and V. Menđušić (author order in the manuscripts). The series contains 166 prepared PDF pages; twelve papers (136 prepared pages) were published at the 27 December 2026 UTC snapshot. Only XIII and XV remained under review; their reserved links may not resolve until publication.
+S. Pineda Montoya and V. Menđušić (author order in the manuscripts). All fourteen R5 preprints are public on HexagonMath (166 prepared pages). Papers XIII and XV carry a publication date of 27 December 2026.
 
 | Paper | HexagonMath | Deposit state | Prepared pages | Scope |
 | --- | --- | --- | --- | --- |
@@ -99,11 +99,11 @@ S. Pineda Montoya and V. Menđušić (author order in the manuscripts). The seri
 | X · Reciprocal weights for cubic and sextic periods and a comparison with the Fermat curve of degree nineteen | [2612.09029v1](https://hexagonmath.org/2612.09029v1) | Published | 22 | Includes AIMS 5.34 |
 | XI · Binomial transforms of Delannoy polynomials on residue discs and a cubic trace | [2612.09030v1](https://hexagonmath.org/2612.09030v1) | Published | 5 | Dual 6.5 |
 | XII · Two cyclic binomial congruences and Sun's two-thirds truncation | [2612.09031v1](https://hexagonmath.org/2612.09031v1) | Published | 8 | Sun 21(iii) |
-| XIII · Transfer matrices, midpoint supercongruences and weighted sums for Apéry-like sequences | [2612.09033v1](https://hexagonmath.org/2612.09033v1) | Under review (reserved identifier) | 17 | Includes Sun 3.8 |
+| XIII · Transfer matrices, midpoint supercongruences and weighted sums for Apéry-like sequences | [2612.09033v1](https://hexagonmath.org/2612.09033v1) | Published | 17 | Includes Sun 3.8 |
 | XIV · Square sums of central binomial transforms at two reciprocal parameters | [2612.09035v1](https://hexagonmath.org/2612.09035v1) | Published | 7 | Sun 18 and Dual 6.7 |
-| XV · Hankel determinants of Catalan and trinomial transforms | [2612.09034v1](https://hexagonmath.org/2612.09034v1) | Under review (reserved identifier) | 13 | Sun 80 and 81 |
+| XV · Hankel determinants of Catalan and trinomial transforms | [2612.09034v1](https://hexagonmath.org/2612.09034v1) | Published | 13 | Sun 80 and 81 |
 
-[Code and reproducibility: 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [Source concordance and priority notes](../docs/R5_SUPERCONGRUENCES.md). The historical subtotal is not the current public-preprint count. R5 submissions are individually tracked to avoid prematurely adding two under-review manuscripts to the public subtotal.
+[Code and reproducibility: 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [Source concordance and priority notes](../docs/R5_SUPERCONGRUENCES.md). The historical subtotal is not the current public-preprint count.
 
 ## Companion programme: ten public papers on Sun's series for reciprocal powers of π
 

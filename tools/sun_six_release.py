@@ -39,7 +39,7 @@ old_review = read('review_81')
 old_partial = read('partial_review_30')
 
 
-def effective():
+def effective(*, dec27=False):
     rows = []
     for old in r5:
         row = dict(old)
@@ -53,6 +53,12 @@ def effective():
         if link:
             row['status'] = 'complete-candidate'
             row['basis'] = '27 December 2026 series ' + link['paper'] + ' · ' + link['deposit_status'] + '. Complete proof candidate pending independent review.'
+        if old['id'] in SECOND:
+            if dec27:
+                row['six_deposit_status'] = 'Under review'
+                row['basis'] = '27 December 2026 series ' + link['paper'] + ' · Under review. Complete proof candidate pending independent review.'
+            else:
+                row['basis'] = '28 December 2026 series ' + link['paper'] + ' · Published. Complete proof candidate pending independent review.'
         rows.append(row)
     return rows
 
@@ -116,7 +122,7 @@ def validate():
     assert all(p['deposit_status'] == 'Published' and p['public_date'] and p['code_doi'] == DOI for p in first)
     for p in second:
         assert p['code_doi'] == DOI2 and p['hexagon_url'] == hexagon(p)
-        assert p['deposit_status'] in ('Under review', 'Published')
+        assert p['deposit_status'] == 'Published' and p['public_date'] == '2026-12-28'
         assert (p['deposit_status'] == 'Published') == bool(p['public_date'])
         data = (ROOT / p['pdf']).read_bytes()
         assert data.startswith(b'%PDF-') and hashlib.sha256(data).hexdigest() == p['sha256'], p['pdf']
@@ -143,9 +149,10 @@ def validate():
     verify_mirror()
 
 
-def counts_table(table):
+def counts_table(table, rows=None):
     import r5_release as historical
-    rows = effective()
+    if rows is None:
+        rows = effective(dec27=True)
     groups = [[x for x in rows if x['catalogue']=='main'],
               [x for x in rows if x['catalogue']=='supplementary'],
               rows,[x for x in rows if x['id'].startswith('SUN19-')]]
@@ -158,7 +165,7 @@ def hexagon(p):
     return 'https://hexagonmath.org/' + p['identifier'] + 'v1'
 
 
-def project():
+def project(*, dec27=False):
     """One row per problem, even when a manuscript answers several."""
     rows = []
     for old in r5:
@@ -172,7 +179,8 @@ def project():
             label = ('Sun ' if key.startswith('SUN19') else 'Dual ') + old['original_number']
         rows.append(dict(id=key, problem=label, source=old['original_url'],
                          coverage=link.get('coverage', 'partial'), paper=p.get('paper',''),
-                         deposit_status=p.get('deposit_status',''), locator=link.get('locator',''),
+                         deposit_status='Under review' if dec27 and key in SECOND else p.get('deposit_status',''),
+                         locator=link.get('locator',''),
                          hexagon_url=hexagon(p) if p else '', pdf=p.get('pdf',''),
                          code_doi=p.get('code_doi',''), remaining=gap))
     return rows
@@ -196,14 +204,20 @@ def pending_table(table):
                   for key, (label, gap) in PENDING.items()])
 
 
-def deposits(table, prefix=''):
+def deposits(table, prefix='', *, dec27=False):
+    # The dated concordance preserves the original moderation state.
+    group = [dict(p, deposit_status='Under review') for p in second] if dec27 else second
+    note = ('Santiago Pineda Montoya and Vedran Menđušić · 27 December 2026 (Bogotá). '
+            'HexagonMath compiled the six new manuscripts and reserved their v1 identifiers. '
+            'The **134 pages** are available here under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). '
+            'The HexagonMath links for papers under review may remain unavailable until moderation is complete.'
+            if dec27 else
+            'Santiago Pineda Montoya and Vedran Menđušić · HexagonMath published all six preprints on '
+            '28 December 2026. The **134 pages** are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).')
     return [
         '## Six new Sun preprints',
-        'Santiago Pineda Montoya and Vedran Menđušić · 27 December 2026 (Bogotá). '
-        'HexagonMath compiled the six new manuscripts and reserved their v1 identifiers. '
-        'The **134 pages** are available here under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). '
-        'The HexagonMath links for papers under review may remain unavailable until moderation is complete.',
-        paper_table(table, second, prefix),
+        note,
+        paper_table(table, group, prefix),
         '[Computational supplement · Zenodo 10.5281/zenodo.25704917](' + DOI2 + ') · '
         '[PDF checksums and metadata](' + prefix + 'catalog/sun_additional_preprints.csv) · '
         '[Theorems and prior work](' + prefix + 'catalog/sun_additional_conjecture_links.csv)',
@@ -244,9 +258,10 @@ def review_notice():
 
 def document(table):
     lines = ['# Two six-paper series and the 18-entry project',
-        '[Atlas](../README.md) · [Manuscripts](../papers/README.md) · [Project register](../catalog/project_18.csv) · [Evidence ledger](../catalog/effective_status_dec27.csv)',
+        '> **Snapshot of 27 December 2026.** On 28 December [all six later preprints](../README.md#six-new-sun-preprints) and [Sun 78](SUN78_R16.md) became public. See the [current register](../catalog/project_18.csv).',
+        '[Atlas](../README.md) · [Manuscripts](../papers/README.md) · [Project register](../catalog/project_18_dec27.csv) · [Evidence ledger](../catalog/effective_status_dec27.csv)',
         'These 18 entries were partial in the R5 review. Twelve preprints now present full arguments for fourteen entries, with four remaining partial. Each original entry counts once. Roman numerals identify papers within the atlas.',
-        *deposits(table, '../'),
+        *deposits(table, '../', dec27=True),
         '## Exact source-entry concordance',
         table(['Catalogue ID','Paper and locator','Scope of the proof candidate','Earlier credit and inputs'],
               [[x['id'],x['paper']+' · '+x['locator'],x['scope'],x['priority_note']] for x in links]),
@@ -265,9 +280,9 @@ def document(table):
 
 def outputs(table):
     validate()
-    return {'catalog/effective_status_dec27.csv': csv_text(effective()),
+    return {'catalog/effective_status_dec27.csv': csv_text(effective(dec27=True)),
             'catalog/review_81_dec27.csv': csv_text(review_rows()),
             'catalog/partial_review_dec27.csv': csv_text(follow_rows()),
-            'catalog/project_18.csv': csv_text(project()),
+            'catalog/project_18.csv': csv_text(project(dec27=True)),
             DOC:document(table)}
 

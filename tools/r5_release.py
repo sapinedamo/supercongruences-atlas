@@ -35,13 +35,13 @@ def opening(table,link):
  groups=[[x for x in ledger if x['catalogue']=='main'],[x for x in ledger if x['catalogue']=='supplementary'],ledger,[x for x in ledger if x['id'].startswith('SUN19-')]]
  counts=[Counter(x['status'] for x in g) for g in groups]
  public=[p for p in papers if p['deposit_status']=='Published']
- pending=[p for p in papers if p['deposit_status']!='Published']
+ assert len(public) == len(papers)
  public_pages=sum(int(p['prepared_pages']) for p in public)
- status_checked=papers[0]['status_checked']
+ status_checked=max(p['status_checked'] for p in papers)
  return ['## R5 supercongruence series',
-  f'**14 deposited manuscripts, 166 prepared PDF pages.** HexagonMath snapshot checked {status_checked}: **{len(public)} public preprints** ({public_pages} prepared pages) and **{len(pending)} under review** with reserved identifiers. The pending links may become accessible only upon publication. The new deposits repeat, extend or complete earlier arguments; they are not fourteen new conjectures. The full-scope proposals await independent verification.',
+  f'**14 deposited manuscripts, 166 prepared PDF pages.** As of {status_checked}, all **{len(public)} preprints** are public on HexagonMath, including XIII and XV ({public_pages} pages in total). These papers repeat, extend or complete earlier arguments. The full-scope proposals await independent verification.',
   table(['Paper','HexagonMath','Deposit state','Pages','Scope'],[[x['paper']+' · '+x['title'],link(x['identifier'],x['url']),x['deposit_status'],x['prepared_pages'],x['scope']] for x in papers]),
-  '[Code and reproducibility: Zenodo 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [65 statement links and credit](docs/R5_SUPERCONGRUENCES.md) · [CSV](catalog/r5_conjecture_links.csv). Prior public dates and author attributions remain in the existing history; reserved identifiers establish no public priority.',
+  '[Code and reproducibility: Zenodo 10.5281/zenodo.25674100](https://doi.org/10.5281/zenodo.25674100) · [65 statement links and credit](docs/R5_SUPERCONGRUENCES.md) · [CSV](catalog/r5_conjecture_links.csv). The historical records retain prior dates and author attributions.',
   '## Current catalogue status (R5)',
   '**Historical snapshot at R5.** For the later fourteen transitions see the [27 December balance](#current-catalogue-status-27-december-2026).',
   table(['Current evidence status','Main (411)','Supplement (42)','All (453)','Sun 2019 (100)'],[[v,*[c[k] for c in counts]] for k,v in statuslabels.items()]+[['**Total**',*[len(g) for g in groups]]]),

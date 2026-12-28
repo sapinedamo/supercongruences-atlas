@@ -131,14 +131,13 @@ def main():
     import sun78_release as sun78
     historic = six.outputs(render_readme.table)
     historic['catalog/project_18_dec27.csv'] = historic.pop('catalog/project_18.csv')
-    historic[six.DOC] = historic[six.DOC].replace('../catalog/project_18.csv','../catalog/project_18_dec27.csv')
     for path, body in historic.items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
     print('Validated the 27 December historical register and code mirror.')
     sun78.validate()
     for path, body in sun78.outputs(render_readme.table).items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
-    print('Validated R16: 15 complete proof candidates, 3 partial results, Zenodo supplement published.')
+    print('Validated R16: 15 complete proof candidates, 3 partial results, 13 public preprints. All 35 Sun 2019 candidates have public preprints.')
     print('All catalogue consistency checks passed.')
 
 

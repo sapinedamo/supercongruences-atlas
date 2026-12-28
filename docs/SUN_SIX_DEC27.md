@@ -1,5 +1,7 @@
 # Two six-paper series and the 18-entry project
 
+> **Snapshot of 27 December 2026.** On 28 December [all six later preprints](../README.md#six-new-sun-preprints) and [Sun 78](SUN78_R16.md) became public. See the [current register](../catalog/project_18.csv).
+
 [Atlas](../README.md) · [Manuscripts](../papers/README.md) · [Project register](../catalog/project_18_dec27.csv) · [Evidence ledger](../catalog/effective_status_dec27.csv)
 
 These 18 entries were partial in the R5 review. Twelve preprints now present full arguments for fourteen entries, with four remaining partial. Each original entry counts once. Roman numerals identify papers within the atlas.
