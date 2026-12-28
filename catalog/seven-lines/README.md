@@ -1,5 +1,9 @@
 # Seven Lines · a real CM catalogue
 
+**[All 7,308 equations and proof locations](evaluations/)** · [Combined CSV](evaluations/equations.csv)
+
+The expanded index gives a public reference or a draft location and the direct sum length for each presentation. It includes 3,654 arc inputs and 17 further entries alongside the original axis grid below. The 7,308 rows include six repeated pairs. Draft proofs remain under review.
+
 [Browse the 3,637-row index](summary.csv) · [Error checks](bounds.csv) · [Full tables](data) · [Source preprint](https://hexagonmath.org/2612.09664v1)
 
 This dataset evaluates seven published trinomial parametrizations on eleven real branches near the cusp. The grid has 910 imaginary quadratic order discriminants. The entries are numerical evaluations. A row count does not measure mathematical novelty, and different rows can represent equivalent periods. This directory is independent of the supercongruence status counts in the parent project.
@@ -53,4 +57,4 @@ The first program uses interval arithmetic on eta products at 170 decimal digits
 
 ## Attribution and limits
 
-Parametrizations and transfer functions adapted from S. Pineda Montoya and V. Menđušić, [Seven Lines of Trinomial Series for 1/π and Their Ramanujan–Sato Evaluations](https://hexagonmath.org/2612.09664v1), Tables 2 and 3 and the IX-6 formulas. [Original supplementary material](https://doi.org/10.5281/zenodo.25697879). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include the sampling grid, implementation, numerical tables and browser. AI-assisted computation and documentation. This is a companion dataset based on the public preprint. It does not announce unpublished results or claim an exhaustive comparison with other catalogues.
+Parametrizations and transfer functions adapted from S. Pineda Montoya and V. Menđušić, [Seven Lines of Trinomial Series for 1/π and Their Ramanujan–Sato Evaluations](https://hexagonmath.org/2612.09664v1), Tables 2 and 3 and the IX-6 formulas. [Original supplementary material](https://doi.org/10.5281/zenodo.25697879). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include the sampling grid, implementation, numerical tables and browser. AI-assisted computation and documentation. The original grid is based on the public preprint. The expanded proof index explicitly distinguishes public sources from drafts under review. Neither table makes an exhaustive comparison with other catalogues.
