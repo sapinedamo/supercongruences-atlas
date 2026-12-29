@@ -138,6 +138,11 @@ def main():
     for path, body in sun78.outputs(render_readme.table).items():
         assert (ROOT / path).read_text(encoding='utf8') == body, path
     print('Validated R16: 15 complete proof candidates, 3 partial results, 13 public preprints. All 35 Sun 2019 candidates have public preprints.')
+    import sun_recovery_release as recovery
+    recovery.validate()
+    for path, body in recovery.outputs(render_readme.table).items():
+        assert (ROOT / path).read_text(encoding='utf8') == body, path
+    print('Validated recovery series: six compiled submissions, 37 crosswalk records and 453 evidence records.')
     print('All catalogue consistency checks passed.')
 
 

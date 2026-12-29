@@ -2,6 +2,21 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, with the historical core checked 26 December 2026 and later receipts dated separately. A public preprint is not a peer-reviewed certification.
 
+## Six recovered Sun preprints (submitted 28 December 2026)
+
+Santiago Pineda Montoya and Vedran Menđušić. Six compiled submissions, **80 pages**, all awaiting moderator review; the prospective public version links may not resolve yet. CC BY 4.0.
+
+| Paper | Title | Hexagon identifier (pending public record) | Prepared pages | Files |
+| --- | --- | --- | --- | --- |
+| I | Supersingular reciprocity and reciprocal moments of central binomial cubes | [2612.10909](https://hexagonmath.org/2612.10909v1) | 10 | [PDF](../papers/sun-recovered-dec28/01_Reciprocity.pdf) · [Source ZIP](../papers/sun-recovered-dec28/01_Reciprocity_Hexagon_Submission.zip) |
+| II | A two-sheet congruence for truncated periods and the moments of central binomial cubes at 16 and 256 | [2612.10919](https://hexagonmath.org/2612.10919v1) | 10 | [PDF](../papers/sun-recovered-dec28/02_Two_sheets.pdf) · [Source ZIP](../papers/sun-recovered-dec28/02_Two_sheets_Hexagon_Submission.zip) |
+| III | Conjugate tangents at the equianharmonic point and binomial moments at discriminants -3 and -27 | [2612.10912](https://hexagonmath.org/2612.10912v1) | 12 | [PDF](../papers/sun-recovered-dec28/03_Tangent_periods.pdf) · [Source ZIP](../papers/sun-recovered-dec28/03_Tangent_periods_Hexagon_Submission.zip) |
+| IV | Two-digit transfer of binomial moments at discriminant -8 | [2612.10913](https://hexagonmath.org/2612.10913v1) | 10 | [PDF](../papers/sun-recovered-dec28/04_CM8.pdf) · [Source ZIP](../papers/sun-recovered-dec28/04_CM8_Hexagon_Submission.zip) |
+| V | Reciprocal moments and third digits of binomial periods at CM parameters | [2612.10914](https://hexagonmath.org/2612.10914v1) | 24 | [PDF](../papers/sun-recovered-dec28/05_Periods.pdf) · [Source ZIP](../papers/sun-recovered-dec28/05_Periods_Hexagon_Submission.zip) |
+| VI | Prime-power congruences for weighted Delannoy and Apéry sums | [2612.10915](https://hexagonmath.org/2612.10915v1) | 14 | [PDF](../papers/sun-recovered-dec28/06_Delannoy.pdf) · [Source ZIP](../papers/sun-recovered-dec28/06_Delannoy_Hexagon_Submission.zip) |
+
+[Public code DOI 10.5281/zenodo.25738796](https://doi.org/10.5281/zenodo.25738796) · [Scope and remaining recovery](../docs/SUN_RECOVERED_DEC28.md) · [Metadata and checksums](../catalog/sun_recovered_preprints.csv) · [Statement concordance](../catalog/sun_recovered_conjecture_links.csv).
+
 ## Sun 78 — R16 (28 December 2026)
 
 Santiago Pineda Montoya, Vedran Menđušić. *On weighted Domb sums and Sun's Conjecture 78* (46 pages), with a 105-page extended technical supplement. [Proof-candidate scope and status](../docs/SUN78_R16.md). [Zenodo DOI 10.5281/zenodo.25719697](https://doi.org/10.5281/zenodo.25719697) — extended supplement and reproducibility code published on 28 December 2026 under CC BY 4.0. HexagonMath published [2612.10443v1](https://hexagonmath.org/2612.10443v1) on 28 December 2026.
