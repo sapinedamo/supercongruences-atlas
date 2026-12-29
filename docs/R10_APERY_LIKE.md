@@ -1,14 +1,14 @@
 # R10 companion series: Apéry-like and Almkvist–Zudilin arithmetic
 
-**Santiago Pineda Montoya and Vedran Menđušić** — five research manuscripts, submitted to HexagonMath on 26 December 2026 (America/Bogota; 27 December UTC). The submission receipts confirm receipt, not publication, peer review, or independent mathematical certification. The identifiers below are assigned submission identifiers; public version links should be added only once the records are published.
+**Santiago Pineda Montoya and Vedran Menđušić** — five research manuscripts, submitted to HexagonMath on 26 December 2026 (America/Bogota; 27 December UTC). All five public version-1 records are dated 27 December 2026 and were verified on 29 December. Public preprints are not peer review or independent mathematical certification.
 
-| Paper | Assigned Hexagon identifier | Manuscript title | Pages in prepared PDF | Historical parent |
+| Paper | Public HexagonMath version | Manuscript title | Pages in prepared PDF | Historical parent |
 | --- | --- | --- | ---: | --- |
-| I | `2612.08950` | Liu’s Two Supercongruences, Integral Transfers and Defects at Every Height | 53 | [2612.08028v1](https://hexagonmath.org/2612.08028v1) |
-| II | `2612.08951` | Optimal Recovery of p-Adic Defect Limits and Meromorphic Tests for a 5-Adic Root | 74 | [2612.08028v1](https://hexagonmath.org/2612.08028v1) |
-| III | `2612.08953` | Small Almkvist–Zudilin Coefficients, Moving Indices and Isolated Equalities | 36 | [2612.08046v1](https://hexagonmath.org/2612.08046v1) |
-| IV | `2612.08954` | Dense Fibres and Uniform Pole Counts for the Almkvist–Zudilin Numbers | 60 | [2612.08046v1](https://hexagonmath.org/2612.08046v1) |
-| V | `2612.08956` | Joint Residue Laws and Zeros on Shifted Powers for the Almkvist–Zudilin Numbers | 70 | [2612.08046v1](https://hexagonmath.org/2612.08046v1) |
+| I | [2612.08950v1](https://hexagonmath.org/2612.08950v1) | Liu’s Two Supercongruences, Integral Transfers and Defects at Every Height | 53 | [2612.08028v1](https://hexagonmath.org/2612.08028v1) |
+| II | [2612.08951v1](https://hexagonmath.org/2612.08951v1) | Optimal Recovery of p-Adic Defect Limits and Meromorphic Tests for a 5-Adic Root | 74 | [2612.08028v1](https://hexagonmath.org/2612.08028v1) |
+| III | [2612.08953v1](https://hexagonmath.org/2612.08953v1) | Small Almkvist–Zudilin Coefficients, Moving Indices and Isolated Equalities | 36 | [2612.08046v1](https://hexagonmath.org/2612.08046v1) |
+| IV | [2612.08954v1](https://hexagonmath.org/2612.08954v1) | Dense Fibres and Uniform Pole Counts for the Almkvist–Zudilin Numbers | 60 | [2612.08046v1](https://hexagonmath.org/2612.08046v1) |
+| V | [2612.08956v1](https://hexagonmath.org/2612.08956v1) | Joint Residue Laws and Zeros on Shifted Powers for the Almkvist–Zudilin Numbers | 70 | [2612.08046v1](https://hexagonmath.org/2612.08046v1) |
 | | | **Total** | **293** | |
 
 ## Relationship to the atlas
@@ -16,7 +16,7 @@
 - **AT-009 and AT-010 (Liu 6.2, the δ and ζ branches).** Papers I–II extend the treatment in the joint historical parent. I develops integral transfers, normalized defects at every height, analytic substitution and moment criteria. II studies optimal recovery of defect limits and tests associated with the exceptional 5-adic root. The two all-index congruence branches modulo p⁴ at primes p ≥ 5 were already registered from the historical parent, so this series does not add two new solved conjectures. See the [priority review](PRIORITY_90.md#at-009).
 - **EXT-R26-24 (the Almkvist–Zudilin equality).** Papers III–V develop the restrictions on a possible additional positive solution of a(3n) = a(n). III treats small coefficients, moving indices, and isolated equalities, including finite archimedean/continued-fraction exclusion arguments. IV develops ternary dense fibres and uniform pole counts. V studies joint residue laws, shifted powers and digit constraints, including an extended finite odd-part scan below 2³⁷. See the [historical scope](TRUNCATED_PERIODS.md#ext-r26-24).
 - The arithmetic nature of the specified 5-adic limit (including rationality and ordinary integrality) and unrestricted uniqueness of the positive Almkvist–Zudilin equality remain open in these manuscripts. Finite searches and recorded certificates do not establish either infinite assertion.
-- The five companions are not five additional conjectures. The atlas's historical entry counts and the public-preprint subtotal are unchanged pending publication and a separate statement-level audit.
+- The five companions are not five additional conjectures. The fixed atlas conjecture counts are unchanged. All five are now public preprints and are not included in the historical pre-publication subtotal.
 
 ## Code and reproducibility
 

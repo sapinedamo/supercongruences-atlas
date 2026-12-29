@@ -2,11 +2,24 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, with the historical core checked 26 December 2026 and later receipts dated separately. A public preprint is not a peer-reviewed certification.
 
+## Four recovered hypergeometric preprints (29 December 2026)
+
+**29 December 2026 (Bogotá).** Santiago Pineda Montoya and Vedran Menđušić. Four manuscripts (38 prepared pages) and their source/check scripts have been publicly deposited on Zenodo under CC BY 4.0. The first three are public HexagonMath preprints; N6 is already publicly available through Zenodo but has not been submitted to HexagonMath (submission-slot limit). Public preprints and numerical checks do not certify proofs.
+
+| Recovery ID | Title and scope | HexagonMath | Pages | Files |
+| --- | --- | --- | ---: | --- |
+| N22 | The first correction at two adjacent indices of four Apéry-like binomial transforms; Sun 2020-B 3.10 = Sun 2022 7.1 (AT-061) | [2612.11510v1](https://hexagonmath.org/2612.11510v1) | 11 | [PDF](../papers/recovered-hypergeom-dec29/N22_Sun_Adjacent_Indices.pdf) · [Source ZIP](../papers/recovered-hypergeom-dec29/N22_Sun_Adjacent_Indices_Hexagon.zip) |
+| N5 | Balanced logarithmic p-adic Gauss functions at t = 1; Nemoto 1.2 (outside fixed catalogue) | [2612.11511v1](https://hexagonmath.org/2612.11511v1) | 9 | [PDF](../papers/recovered-hypergeom-dec29/N5_Nemoto_Balanced_Gauss.pdf) · [Source ZIP](../papers/recovered-hypergeom-dec29/N5_Nemoto_Balanced_Gauss_Hexagon.zip) |
+| N9 | Cubic cyclotomic congruences for translated sums of Guo and Schlosser; Guo–Schlosser 6.1–6.3 (outside fixed catalogue) | [2612.11512v1](https://hexagonmath.org/2612.11512v1) | 9 | [PDF](../papers/recovered-hypergeom-dec29/N9_Guo_Schlosser_Cyclotomic.pdf) · [Source ZIP](../papers/recovered-hypergeom-dec29/N9_Guo_Schlosser_Cyclotomic_Hexagon.zip) |
+| N6 | Inversion of Dwork and logarithmic hypergeometric quotients for arbitrary repeated parameters; Wang 5.2 and 5.5 (outside fixed catalogue) | Not submitted; [Zenodo](https://doi.org/10.5281/zenodo.25765547) | 9 | [PDF](../papers/recovered-hypergeom-dec29/N6_Wang_Hypergeometric_Inversion.pdf) · [Source and checks in common ZIP](../papers/recovered-hypergeom-dec29/Supercongruences_4_Reproducibility.zip) |
+
+[Zenodo DOI 10.5281/zenodo.25765547](https://doi.org/10.5281/zenodo.25765547) · [Reproducibility ZIP](../papers/recovered-hypergeom-dec29/Supercongruences_4_Reproducibility.zip) · [Metadata and SHA-256 checksums](../catalog/hypergeom_dec29_preprints.csv) · [Source-statement crosswalk](../catalog/hypergeom_dec29_links.csv) · [Release notes](../docs/HYPERGEOM_DEC29.md)
+
 ## Four new Sun preprints (submitted 29 December 2026)
 
-**29 December 2026.** All four source archives were received, screened and compiled by HexagonMath. All were observed ready for moderator review. The assigned version URLs may not resolve until public posting. Local author copies and exact source ZIPs are linked below. The four papers have 50 prepared pages, with the public code DOI in each manuscript. The authors authorized CC BY 4.0; Paper III lists Vedran Menđušić first and Santiago Pineda Montoya second; the other three reverse that order. Publication or compilation is not certification of the proofs.
+**29 December 2026.** All four archives were received and compiled by HexagonMath; their four listed version-1 records were verified public on 29 December 2026. Local author copies and exact source ZIPs are linked below. The four papers have 50 prepared pages, with the public code DOI in each manuscript. The authors authorized CC BY 4.0; Paper III lists Vedran Menđušić first and Santiago Pineda Montoya second; the other three reverse that order. Publication or compilation is not certification of the proofs.
 
-| Paper | Title and scope | Hexagon identifier (pending public record) | Pages | Files |
+| Paper | Title and scope | HexagonMath (public) | Pages | Files |
 | --- | --- | --- | ---: | --- |
 | I | Fermat determinants and reciprocal moments of quartic binomial sums; AIMS 5.25–5.27 and 5.32 | [2612.11286](https://hexagonmath.org/2612.11286v1) | 15 | [PDF](../papers/sun-four-dec29/Sun_I_Determinantes.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_I_Determinantes_Hexagon.zip) |
 | II | Reciprocal moments at six CM parameters and the last term of a truncated period; AIMS 5.40 and 5.42–5.46 (5.42(iii) interpreted) | [2612.11289](https://hexagonmath.org/2612.11289v1) | 11 | [PDF](../papers/sun-four-dec29/Sun_II_Momentos.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_II_Momentos_Hexagon.zip) |
@@ -17,9 +30,9 @@ This selected bibliography records each preprint individually, in the author ord
 
 ## Six recovered Sun preprints (submitted 28 December 2026)
 
-Santiago Pineda Montoya and Vedran Menđušić. Six compiled submissions, **80 pages**, all awaiting moderator review; the prospective public version links may not resolve yet. CC BY 4.0.
+Santiago Pineda Montoya and Vedran Menđušić. Six compiled submissions, **80 pages**, all verified public on 29 December 2026. CC BY 4.0.
 
-| Paper | Title | Hexagon identifier (pending public record) | Prepared pages | Files |
+| Paper | Title | HexagonMath (public) | Prepared pages | Files |
 | --- | --- | --- | --- | --- |
 | I | Supersingular reciprocity and reciprocal moments of central binomial cubes | [2612.10909](https://hexagonmath.org/2612.10909v1) | 10 | [PDF](../papers/sun-recovered-dec28/01_Reciprocity.pdf) · [Source ZIP](../papers/sun-recovered-dec28/01_Reciprocity_Hexagon_Submission.zip) |
 | II | A two-sheet congruence for truncated periods and the moments of central binomial cubes at 16 and 256 | [2612.10919](https://hexagonmath.org/2612.10919v1) | 10 | [PDF](../papers/sun-recovered-dec28/02_Two_sheets.pdf) · [Source ZIP](../papers/sun-recovered-dec28/02_Two_sheets_Hexagon_Submission.zip) |
@@ -95,20 +108,20 @@ HexagonMath lists all six earlier papers as published. Their 115 prepared pages 
 
 [27 December 18-entry balance](../catalog/project_18_dec27.csv) · [Theorem concordance and prior results](../docs/SUN_SIX_DEC27.md). The two series cover 14 of the 18 entries left partial at R5.
 
-## R10 companion series — five submitted manuscripts
+## R10 companion series — five public preprints
 
-S. Pineda Montoya and V. Menđušić submitted the following manuscripts to HexagonMath on 26 December 2026 local time (27 December UTC). Identifiers are assigned; processing and moderation are separate from public publication. Page counts refer to the prepared PDFs.
+S. Pineda Montoya and V. Menđušić submitted the following manuscripts to HexagonMath on 26 December 2026 local time (27 December UTC). All five version-1 records were published 27 December 2026 and verified on 29 December. Page counts refer to the prepared PDFs.
 
-| Assigned identifier | Manuscript | Pages |
+| Public HexagonMath version | Manuscript | Pages |
 | --- | --- | ---: |
-| `2612.08950` | Liu’s Two Supercongruences, Integral Transfers and Defects at Every Height | 53 |
-| `2612.08951` | Optimal Recovery of p-Adic Defect Limits and Meromorphic Tests for a 5-Adic Root | 74 |
-| `2612.08953` | Small Almkvist–Zudilin Coefficients, Moving Indices and Isolated Equalities | 36 |
-| `2612.08954` | Dense Fibres and Uniform Pole Counts for the Almkvist–Zudilin Numbers | 60 |
-| `2612.08956` | Joint Residue Laws and Zeros on Shifted Powers for the Almkvist–Zudilin Numbers | 70 |
+| [2612.08950v1](https://hexagonmath.org/2612.08950v1) | Liu’s Two Supercongruences, Integral Transfers and Defects at Every Height | 53 |
+| [2612.08951v1](https://hexagonmath.org/2612.08951v1) | Optimal Recovery of p-Adic Defect Limits and Meromorphic Tests for a 5-Adic Root | 74 |
+| [2612.08953v1](https://hexagonmath.org/2612.08953v1) | Small Almkvist–Zudilin Coefficients, Moving Indices and Isolated Equalities | 36 |
+| [2612.08954v1](https://hexagonmath.org/2612.08954v1) | Dense Fibres and Uniform Pole Counts for the Almkvist–Zudilin Numbers | 60 |
+| [2612.08956v1](https://hexagonmath.org/2612.08956v1) | Joint Residue Laws and Zeros on Shifted Powers for the Almkvist–Zudilin Numbers | 70 |
 | | **Total submitted pages** | **293** |
 
-[Relationship to the historical papers, scope, and reproducibility](../docs/R10_APERY_LIKE.md) · [10.5281/zenodo.25673406](https://doi.org/10.5281/zenodo.25673406). The historical public-preprint subtotal above is preserved; these five have not yet been counted as public preprints.
+[Relationship to the historical papers, scope, and reproducibility](../docs/R10_APERY_LIKE.md) · [10.5281/zenodo.25673406](https://doi.org/10.5281/zenodo.25673406). The historical public-preprint subtotal above is preserved; these five are now verified public and are additional to that historical subtotal.
 
 ## R5 research manuscripts (14 public preprints)
 

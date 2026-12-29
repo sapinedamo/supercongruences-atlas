@@ -2,7 +2,7 @@
 
 **28 December 2026 (America/Bogota; 29 December UTC)** · Santiago Pineda Montoya (Colombia), Vedran Menđušić (Croatia). CC BY 4.0.
 
-The six manuscripts, 80 pages in the locally compiled copies, were received and compiled by HexagonMath. All six were observed **awaiting moderator review**. Assigned version links are prospective, not evidence of public Hexagon publication. The copies in [papers/sun-recovered-dec28](../papers/sun-recovered-dec28/) are provided by the authors; the source archives match the SHA-256 prefixes displayed by the submission receipts. The public code record is [Zenodo 10.5281/zenodo.25738796](https://doi.org/10.5281/zenodo.25738796), containing the scripts, outputs and independent CPU/CUDA comparison (23,539 residues). The computations test finite cases, not the general proofs.
+The six manuscripts, 80 pages in the locally compiled copies, were received and compiled by HexagonMath. All six version-1 records were subsequently verified **public on 29 December 2026**. The copies in [papers/sun-recovered-dec28](../papers/sun-recovered-dec28/) are provided by the authors; the source archives match the SHA-256 prefixes displayed by the submission receipts. The public code record is [Zenodo 10.5281/zenodo.25738796](https://doi.org/10.5281/zenodo.25738796), containing the scripts, outputs and independent CPU/CUDA comparison (23,539 residues). The computations test finite cases, not the general proofs.
 
 | Paper | Source records at full proposed scope or prior coverage | Important qualification |
 |---|---|---|

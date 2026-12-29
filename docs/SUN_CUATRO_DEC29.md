@@ -1,8 +1,8 @@
 # Four Sun manuscripts — statement coverage and deposit status
 
-**29 December 2026.** All four source archives were received, screened and compiled by HexagonMath. All were observed ready for moderator review. The assigned version URLs may not resolve until public posting. Local author copies and exact source ZIPs are linked below. The four papers have 50 prepared pages, with the public code DOI in each manuscript. The authors authorized CC BY 4.0; Paper III lists Vedran Menđušić first and Santiago Pineda Montoya second; the other three reverse that order. Publication or compilation is not certification of the proofs.
+**29 December 2026.** All four source archives were received and compiled by HexagonMath; the four listed version-1 public records were verified on 29 December 2026. Local author copies and exact source ZIPs are linked below. The four papers have 50 prepared pages, with the public code DOI in each manuscript. The authors authorized CC BY 4.0; Paper III lists Vedran Menđušić first and Santiago Pineda Montoya second; the other three reverse that order. Publication or compilation is not certification of the proofs.
 
-| Paper | Title and scope | Hexagon identifier (pending public record) | Pages | Files |
+| Paper | Title and scope | HexagonMath (public) | Pages | Files |
 | --- | --- | --- | ---: | --- |
 | I | Fermat determinants and reciprocal moments of quartic binomial sums; AIMS 5.25–5.27 and 5.32 | [2612.11286](https://hexagonmath.org/2612.11286v1) | 15 | [PDF](../papers/sun-four-dec29/Sun_I_Determinantes.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_I_Determinantes_Hexagon.zip) |
 | II | Reciprocal moments at six CM parameters and the last term of a truncated period; AIMS 5.40 and 5.42–5.46 (5.42(iii) interpreted) | [2612.11289](https://hexagonmath.org/2612.11289v1) | 11 | [PDF](../papers/sun-four-dec29/Sun_II_Momentos.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_II_Momentos_Hexagon.zip) |
