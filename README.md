@@ -1,10 +1,41 @@
 # Supercongruences Atlas
 
-**28 December 2026** · 411 main entries · 42 supplementary records
+**29 December 2026** · 411 main entries · 42 supplementary records
 
-[Recovered Sun submissions and current balance](#recovered-sun-manuscripts-and-current-catalogue-balance) · [Earlier six Sun preprints](#six-new-sun-preprints) · [Current 18-entry balance](#sun-78-and-the-current-18-entry-project-28-december-2026) · [27 December snapshot](#the-18-entry-project-27-december-snapshot) · [Pre-recovery catalogue balance](#catalogue-balance-28-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)
+[Four new Sun submissions and current balance](#four-new-sun-manuscripts-and-current-catalogue-balance) · [Recovered Sun submissions and earlier balance](#recovered-sun-manuscripts-and-current-catalogue-balance-28-december-snapshot) · [Earlier six Sun preprints](#six-new-sun-preprints) · [Current 18-entry balance](#sun-78-and-the-current-18-entry-project-28-december-2026) · [27 December snapshot](#the-18-entry-project-27-december-snapshot) · [Pre-recovery catalogue balance](#catalogue-balance-28-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)
 
-## Recovered Sun manuscripts and current catalogue balance
+## Four new Sun manuscripts and current catalogue balance
+
+**29 December 2026.** All four source archives were received, screened and compiled by HexagonMath. All were observed ready for moderator review. The assigned version URLs may not resolve until public posting. Local author copies and exact source ZIPs are linked below. The four papers have 50 prepared pages, with the public code DOI in each manuscript. The authors authorized CC BY 4.0; Paper III lists Vedran Menđušić first and Santiago Pineda Montoya second; the other three reverse that order. Publication or compilation is not certification of the proofs.
+
+| Paper | Title and scope | Hexagon identifier (pending public record) | Pages | Files |
+| --- | --- | --- | ---: | --- |
+| I | Fermat determinants and reciprocal moments of quartic binomial sums; AIMS 5.25–5.27 and 5.32 | [2612.11286](https://hexagonmath.org/2612.11286v1) | 15 | [PDF](papers/sun-four-dec29/Sun_I_Determinantes.pdf) · [Source ZIP](papers/sun-four-dec29/Sun_I_Determinantes_Hexagon.zip) |
+| II | Reciprocal moments at six CM parameters and the last term of a truncated period; AIMS 5.40 and 5.42–5.46 (5.42(iii) interpreted) | [2612.11289](https://hexagonmath.org/2612.11289v1) | 11 | [PDF](papers/sun-four-dec29/Sun_II_Momentos.pdf) · [Source ZIP](papers/sun-four-dec29/Sun_II_Momentos_Hexagon.zip) |
+| III | Reflection at odd cutoffs and the twelve normalizations of central binomial cubes in Sun's Conjecture 22; Sun 2019 22, with corrected exponent in (2.20) | [2612.11291](https://hexagonmath.org/2612.11291v1) | 14 | [PDF](papers/sun-four-dec29/Sun_III_Reflexion.pdf) · [Source ZIP](papers/sun-four-dec29/Sun_III_Reflexion_Hexagon.zip) |
+| IV | An exceptional prime and reciprocal binomial moments at discriminant -267; AIMS 5.41, corrected range p > 5; nonunit valuation theorem | [2612.11293](https://hexagonmath.org/2612.11293v1) | 10 | [PDF](papers/sun-four-dec29/Sun_IV_Discriminante_267.pdf) · [Source ZIP](papers/sun-four-dec29/Sun_IV_Discriminante_267_Hexagon.zip) |
+
+[Published Zenodo supplement · 10.5281/zenodo.25756211](https://doi.org/10.5281/zenodo.25756211) · [Manuscript metadata and checksums](catalog/sun_four_dec29_preprints.csv) · [12-entry statement crosswalk](catalog/sun_four_dec29_links.csv) · [Scope and qualifications](docs/SUN_CUATRO_DEC29.md)
+
+### Current catalogue balance (strict source-statement accounting)
+
+Nine previously partial main records move to complete proof candidates. Two more are full intended/corrected-scope proposals but remain partial in the literal-source ledger, and AIMS 5.41 remains a refuted-clause record. This is a classification of 453 source records, not a count of independent novel discoveries or certified proofs.
+
+| Evidence status | Main (411) | Supplement (42) | All (453) | Sun 2019 (100) |
+| --- | ---: | ---: | ---: | ---: |
+| Earlier complete claim or combined coverage | 131 | 20 | 151 | 4 |
+| Complete proof candidate | 117 | 12 | 129 | 37 |
+| Partial result | 57 | 5 | 62 | 29 |
+| Unresolved; no matching proof or partial result located | 9 | 5 | 14 | 9 |
+| Related work / scope only | 49 | 0 | 49 | 7 |
+| Refuted clause or printed discrepancy | 44 | 0 | 44 | 13 |
+| Domain or version issue | 4 | 0 | 4 | 1 |
+| **Total** | **411** | **42** | **453** | **100** |
+
+[Current ledger](catalog/effective_status_sun_four_dec29.csv) · [28 December snapshot](catalog/effective_status_recovered_dec28.csv). The original 18-entry project is unchanged: **15 full-scope proof candidates and 3 partial entries** (Almkvist–Zudilin IV-C/1.1, SW-unit and Beckwith 1.6). See [original 18-entry register](catalog/project_18.csv). Within Sun 2019, Conjecture 22 additionally has a full corrected-scope proposed manuscript; it remains in the 29 partial literal-source records, rather than promoted without independently establishing the original printed wording.
+
+
+## Recovered Sun manuscripts and current catalogue balance (28 December snapshot)
 
 **28 December 2026 (Bogotá; 29 December UTC).** All six manuscripts were submitted to HexagonMath and compiled successfully. They await moderator review. The assigned version URLs may not resolve until publication; the PDFs and exact submitted source archives are available here. Neither a submission nor a public GitHub copy constitutes peer review.
 
@@ -21,7 +52,7 @@
 
 The six manuscripts cover 30 principal source records: the 18 recovered items, two extra entries (AIMS 5.2 and early 2.19), five Debrecen entries, three N20 applications, and Sun 2019 entries 63 and 64. Debrecen 4.11 already follows from Mao and Sun–Ye. Two further earlier results (2020-C 2.1 and 2021 2.4) are credited separately. Thus 29 records move to full-scope proof candidates, and three to earlier complete/combined coverage. This is a count of source IDs, not distinct mathematical conjectures or new discoveries. Three printed discrepancies and Sun 28(i) are separately recorded; the early 2.33 comparison is not promoted.
 
-**Current evidence ledger (453 records; includes submitted proof candidates).** The earlier 28 December table below is preserved as the pre-recovery snapshot.
+**28 December post-recovery evidence ledger (453 records; includes submitted proof candidates).** The earlier 28 December table below is preserved as the pre-recovery snapshot.
 
 | Current evidence status | Main (411) | Supplement (42) | All (453) | Sun 2019 (100) |
 | --- | --- | --- | --- | --- |
@@ -34,9 +65,9 @@ The six manuscripts cover 30 principal source records: the 18 recovered items, t
 | Domain or version issue | 4 | 0 | 4 | 1 |
 | **Total** | 411 | 42 | 453 | 100 |
 
-[Current recovery-aware ledger](catalog/effective_status_recovered_dec28.csv) · [Pre-recovery snapshot](catalog/effective_status_dec28.csv). The original 18-entry project is unchanged: 15 complete proof candidates in 13 public preprints, three partial entries. The Sun 2019 subset now has 35 candidates in earlier public Hexagon preprints and two in the new submitted series (63 and 64).
+[28 December recovery-aware ledger](catalog/effective_status_recovered_dec28.csv) · [Pre-recovery snapshot](catalog/effective_status_dec28.csv). The original 18-entry project is unchanged: 15 complete proof candidates in 13 public preprints, three partial entries. The Sun 2019 subset now has 35 candidates in earlier public Hexagon preprints and two in the new submitted series (63 and 64).
 
-Further recovery: N13 contains arguments to audit for AIMS 5.25–5.27, 5.32, 5.40, 5.42–5.46 (5.42 needs an explicit modulus interpretation); the literal 5.41 has a counterexample, with a proposed corrected range. These are not counted as verified complete or newly submitted. See the [recovery queue and overlap discussion](docs/SUN_RECOVERED_DEC28.md#further-recovery).
+Further recovery: N13 contains arguments to audit for AIMS 5.25–5.27, 5.32, 5.40, 5.42–5.46 (5.42 needs an explicit modulus interpretation); the literal 5.41 has a counterexample, with a proposed corrected range. As of this 28 December snapshot these were not counted as newly submitted; see the 29 December update above. See the [recovery queue and overlap discussion](docs/SUN_RECOVERED_DEC28.md#further-recovery).
 
 ## Sun 78 and the current 18-entry project (28 December 2026)
 

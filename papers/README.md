@@ -2,6 +2,19 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, with the historical core checked 26 December 2026 and later receipts dated separately. A public preprint is not a peer-reviewed certification.
 
+## Four new Sun preprints (submitted 29 December 2026)
+
+**29 December 2026.** All four source archives were received, screened and compiled by HexagonMath. All were observed ready for moderator review. The assigned version URLs may not resolve until public posting. Local author copies and exact source ZIPs are linked below. The four papers have 50 prepared pages, with the public code DOI in each manuscript. The authors authorized CC BY 4.0; Paper III lists Vedran Menđušić first and Santiago Pineda Montoya second; the other three reverse that order. Publication or compilation is not certification of the proofs.
+
+| Paper | Title and scope | Hexagon identifier (pending public record) | Pages | Files |
+| --- | --- | --- | ---: | --- |
+| I | Fermat determinants and reciprocal moments of quartic binomial sums; AIMS 5.25–5.27 and 5.32 | [2612.11286](https://hexagonmath.org/2612.11286v1) | 15 | [PDF](../papers/sun-four-dec29/Sun_I_Determinantes.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_I_Determinantes_Hexagon.zip) |
+| II | Reciprocal moments at six CM parameters and the last term of a truncated period; AIMS 5.40 and 5.42–5.46 (5.42(iii) interpreted) | [2612.11289](https://hexagonmath.org/2612.11289v1) | 11 | [PDF](../papers/sun-four-dec29/Sun_II_Momentos.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_II_Momentos_Hexagon.zip) |
+| III | Reflection at odd cutoffs and the twelve normalizations of central binomial cubes in Sun's Conjecture 22; Sun 2019 22, with corrected exponent in (2.20) | [2612.11291](https://hexagonmath.org/2612.11291v1) | 14 | [PDF](../papers/sun-four-dec29/Sun_III_Reflexion.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_III_Reflexion_Hexagon.zip) |
+| IV | An exceptional prime and reciprocal binomial moments at discriminant -267; AIMS 5.41, corrected range p > 5; nonunit valuation theorem | [2612.11293](https://hexagonmath.org/2612.11293v1) | 10 | [PDF](../papers/sun-four-dec29/Sun_IV_Discriminante_267.pdf) · [Source ZIP](../papers/sun-four-dec29/Sun_IV_Discriminante_267_Hexagon.zip) |
+
+[Published Zenodo supplement · 10.5281/zenodo.25756211](https://doi.org/10.5281/zenodo.25756211) · [Manuscript metadata and checksums](../catalog/sun_four_dec29_preprints.csv) · [12-entry statement crosswalk](../catalog/sun_four_dec29_links.csv) · [Scope and qualifications](../docs/SUN_CUATRO_DEC29.md)
+
 ## Six recovered Sun preprints (submitted 28 December 2026)
 
 Santiago Pineda Montoya and Vedran Menđušić. Six compiled submissions, **80 pages**, all awaiting moderator review; the prospective public version links may not resolve yet. CC BY 4.0.
