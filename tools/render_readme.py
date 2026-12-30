@@ -524,6 +524,22 @@ Five joint Apéry-like and Almkvist–Zudilin manuscripts (293 prepared PDF page
     return '\n\n'.join(sections)+'\n'
 
 
+def refresh_source_counts(document):
+    start, end = '<!-- source-counts -->', '<!-- /source-counts -->'
+    if document.count(start) != 1 or document.count(end) != 1:
+        raise ValueError('Expected one marked source-count table in README.md')
+    before, marked = document.split(start)
+    _, after = marked.split(end)
+    counts = Counter(row['original_source'] for row in main)
+    entries = ['| Collection | Entries |', '| --- | ---: |']
+    for source, (title, *_rest) in sources.items():
+        if source in counts:
+            anchor = title.lower().replace(' ', '-')
+            entries.append(f'| [{title}](#{anchor}) | {counts[source]} |')
+    entries.append(f'| [Supplementary records](#supplementary-records) | {len(extra)} |')
+    return before + start + '\n' + '\n'.join(entries) + '\n' + end + after
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true')
@@ -531,7 +547,12 @@ if __name__ == '__main__':
         raise SystemExit('Run with assertions enabled.')
     args = parser.parse_args()
     generated = audit.outputs()
-    generated['README.md'] = make_index()
+    index_path = ROOT / 'README.md'
+    document = index_path.read_text(encoding='utf8') if index_path.exists() else ''
+    if '<!-- source-counts -->' in document or '<!-- /source-counts -->' in document:
+        generated['README.md'] = refresh_source_counts(document)
+    else:
+        generated['README.md'] = make_index()
     old_review = review.document(table, link)
     first, rest = old_review.split('\n\n', 1)
     generated['docs/REVIEW_81.md'] = first+'\n\n'+sun78.review_notice()+six.review_notice().replace('../catalog/project_18.csv','../catalog/project_18_dec27.csv')+rest
