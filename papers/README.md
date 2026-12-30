@@ -2,6 +2,45 @@
 
 This selected bibliography records each preprint individually, in the author order of the public record, with the historical core checked 26 December 2026 and later receipts dated separately. A public preprint is not a peer-reviewed certification.
 
+## Papers of 30 December 2026
+
+### Truncated periods, supercongruences and CM graphs
+
+Vedran Menđušić and Santiago Pineda Montoya. [Reproducibility materials](https://doi.org/10.5281/zenodo.25796106).
+
+| Published preprint | Files |
+| --- | --- |
+| [Prime dilations on supersingular discs and weighted supercongruences at CM parameters](https://hexagonmath.org/2612.12358v1) | [PDF](https://hexagonmath.org/pdf/2612.12358v1) |
+| [Signed local factors, Newton polygons and ramification of hypergeometric truncations](https://hexagonmath.org/2612.12359v1) | [PDF](https://hexagonmath.org/pdf/2612.12359v1) |
+| [Weighted words, rational diagonals and exact boundary terms at growing precision](https://hexagonmath.org/2612.12362v1) | [PDF](https://hexagonmath.org/pdf/2612.12362v1) |
+| [From Picard–Fuchs equations to integral boundaries of truncated periods](https://hexagonmath.org/2612.12364v1) | [PDF](https://hexagonmath.org/pdf/2612.12364v1) |
+| [Analytic primitives, weighted prime dilation and the endpoint of a hypergeometric sum](https://hexagonmath.org/2612.12365v1) | [PDF](https://hexagonmath.org/pdf/2612.12365v1) |
+| [Relations at weight eight, shuffle coordinates and products at high odd weights](https://hexagonmath.org/2612.12368v1) | [PDF](https://hexagonmath.org/pdf/2612.12368v1) |
+| [Fibre coordinates, a graph model for Frobenius and cyclotomic evaluations at ramified primes](https://hexagonmath.org/2612.12370v1) | [PDF](https://hexagonmath.org/pdf/2612.12370v1) |
+| [Signed graphs in every CM order and the integral indices of eleven level-one classes](https://hexagonmath.org/2612.12372v1) | [PDF](https://hexagonmath.org/pdf/2612.12372v1) |
+
+The ninth submission, *Exact boundary terms and higher differences of weighted trinomial sums* (2612.12363v1), is awaiting revision of the author-approval statement.
+
+### Sun binomial periods and divisibilities
+
+Santiago Pineda Montoya and Vedran Menđušić. [Reproducibility materials](https://doi.org/10.5281/zenodo.25798198).
+
+| Published preprint | Files |
+| --- | --- |
+| [Digit cancellation and a cubic supercongruence at base 24](https://hexagonmath.org/2612.12407v1) | [PDF](https://hexagonmath.org/pdf/2612.12407v1) · [LaTeX](sun-seven-dec30/2612.12407v1.zip) |
+| [Laurent coefficients and binomial moments at discriminant minus sixteen](https://hexagonmath.org/2612.12410v1) | [PDF](https://hexagonmath.org/pdf/2612.12410v1) · [LaTeX](sun-seven-dec30/2612.12410v1.zip) |
+| [Binomial moments of Catalan–Larcombe–French numbers under prime dilation](https://hexagonmath.org/2612.12411v1) | [PDF](https://hexagonmath.org/pdf/2612.12411v1) · [LaTeX](sun-seven-dec30/2612.12411v1.zip) |
+| [A digit correction for alternating moments of Apéry-like polynomials](https://hexagonmath.org/2612.12412v1) | [PDF](https://hexagonmath.org/pdf/2612.12412v1) · [LaTeX](sun-seven-dec30/2612.12412v1.zip) |
+| [Nine binomial divisibilities from incomplete Legendre integrals](https://hexagonmath.org/2612.12413v1) | [PDF](https://hexagonmath.org/pdf/2612.12413v1) · [LaTeX](sun-seven-dec30/2612.12413v1.zip) |
+| [Legendre pairs and prime length congruences for binomial convolutions](https://hexagonmath.org/2612.12414v1) | [PDF](https://hexagonmath.org/pdf/2612.12414v1) · [LaTeX](sun-seven-dec30/2612.12414v1.zip) |
+| [Weighted binomial periods at base −192](https://hexagonmath.org/2612.12415v1) | [PDF](https://hexagonmath.org/pdf/2612.12415v1) · [LaTeX](sun-seven-dec30/2612.12415v1.zip) |
+
+[Machine-readable publication index](../catalog/preprints_2026_12_30.csv)
+
+## Nine binomial preprints of 29 December 2026
+
+[Articles, PDFs and source packages](../README.md#nine-binomial-manuscripts-and-current-balance) · [Public records and reproducibility metadata](../catalog/binomial_nine_preprints.csv)
+
 ## Four recovered hypergeometric preprints (29 December 2026)
 
 **29 December 2026 (Bogotá).** Santiago Pineda Montoya and Vedran Menđušić. Four manuscripts (38 prepared pages) and their source/check scripts have been publicly deposited on Zenodo under CC BY 4.0. The first three are public HexagonMath preprints; N6 is already publicly available through Zenodo but has not been submitted to HexagonMath (submission-slot limit). Public preprints and numerical checks do not certify proofs.
