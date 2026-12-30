@@ -26,7 +26,7 @@ This review uses [the 2019 journal record](https://doi.org/10.3969/j.issn.0469-5
 | [50](SUN2019.md#sun19-050) | Unresolved | Weighted sums and divisibility checked on a finite range only. The two quadratic-form tables require independent proofs. |
 | [51](SUN2019.md#sun19-051) | Unresolved | Five weighted sums and divisibilities tested on a finite range. The five unweighted tables remain separate. |
 | [52](SUN2019.md#sun19-052) | Unresolved | Both harmonic-square congruences need proofs at the stated precision. |
-| [53](SUN2019.md#sun19-053) | Refuted | The middle sum in (ii) fails at p = 5 as printed. The six other claims are separate. |
+| [53](SUN2019.md#sun19-053) | Unresolved | Previous witness withdrawn; see the corrected transcription below. |
 | [54](SUN2019.md#sun19-054) | Refuted | Part (iii) fails at p = 5, with 130 ≡ 5 mod 25. Parts (i) and (ii) are separate. |
 
 ## 15 · All three bases
@@ -67,15 +67,7 @@ For $p>5$, [S. Pineda Montoya and V. Menđušić, Theorem 6.1](https://hexagonma
 
 ## 53 · Reciprocal harmonic sum
 
-For $p=5$, [53(ii), middle formula](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) reads
-
-$$
-\sum_{k=1}^4 \frac{3H_{k-1}}{k^3\binom{2k}k}
-=\frac{1937}{26880},\qquad
--\frac{2H_4}{25}-\frac25\cdot25 B_0=-\frac{61}{6}.
-$$
-
-The difference $91739/8960$ has valuation $-1$ at 5, below the required 3. The leading $p$ on the following sum is absent here in the source text.
+In [53(ii), middle formula, p. 48](https://www.researchgate.net/publication/336577970_Open_Conjectures_on_Congruences) the numerator is $3H_k-1/k$. At $p=5$ the left side is $3631/3024$ and the right side is $-61/6$. Their difference is $34375/3024$, of valuation 5 at 5, above the required 3. The former calculation used a different numerator and is withdrawn. See the [recovery audit](RECOVERY_44.md#sun19-053).
 
 ## 54 · A lost digit
 
@@ -83,4 +75,4 @@ The prime $p=5$ satisfies $p>3$ and $p\equiv5\pmod7$ in [54(iii)](https://www.re
 
 ## Reproduction
 
-Run **python3 tools/check_early81.py** from the repository root. The [standard-library script](../tools/check_early81.py) reproduces the four witnesses. It checks both parts of 15(iii) at all three bases through lengths 6561, 2401, 121, 361, 529 and 961 for primes 3, 7, 11, 19, 23 and 31 respectively, testing the power formula at each eligible even exponent. For 50–51 it checks the seven divisibilities through 100 and the weighted prime congruences for eligible odd primes through 37. No unweighted quadratic-form table is inferred from those tests.
+Run **python3 tools/check_early81.py** from the repository root. The [standard-library script](../tools/check_early81.py) reproduces the witnesses and the corrected reading of No. 53. It checks both parts of 15(iii) at all three bases through lengths 6561, 2401, 121, 361, 529 and 961 for primes 3, 7, 11, 19, 23 and 31 respectively, testing the power formula at each eligible even exponent. For 50–51 it checks the seven divisibilities through 100 and the weighted prime congruences for eligible odd primes through 37. No unweighted quadratic-form table is inferred from those tests.

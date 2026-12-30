@@ -43,9 +43,9 @@ def failures():
     require(total == -19683 and bound == 10, ("40", total, bound))
     print("40, sum", total, "valuation", valuation(total, p), "bound", bound)
     # 53(ii), B_0 = 1.
-    left = sum(F(3, k**3 * central(k)) * harmonic(k-1) for k in range(1, 5))
+    left = sum((3*harmonic(k) - F(1,k)) / (k**2 * central(k)) for k in range(1, 5))
     right = -2 * harmonic(4)/25 - F(2, 5)*25
-    require(left-right == F(91739, 8960), ("53(ii)", left, right))
+    require(left-right == F(34375, 3024), ("53(ii)", left, right))
     print("53(ii), difference", left-right)
     total = sum(central(k)**3 * (harmonic(2*k)-harmonic(k)) for k in range(3))
     require(total == 130, ("54(iii)", total))

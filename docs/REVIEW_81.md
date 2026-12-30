@@ -4,6 +4,8 @@
 
 > **27 December 2026 update.** The [two series](SUN_SIX_DEC27.md) cover fourteen of the eighteen entries left partial at R5. The current 81-entry selection has 51 proposed proofs and four partial results. See the [current review](../catalog/review_81_dec27.csv) and [18-entry register](../catalog/project_18_dec27.csv). The original R5 assessment follows.
 
+The recovery audit withdraws the SUN19-053 witness and identifies the existing SUN19-098 corrected proof proposal. The decisions below are the dated historical snapshot. [Current recovery and credit](RECOVERY_44.md).
+
 [Atlas](../README.md#review-of-81-entries) · [Register](../catalog/review_81.csv) · [Source tables](../README.md#source-index)
 
 26 December 2026. The selection consists of the 14 partial groups of the earlier register, each with a single ID, plus the 58 previously unlinked main entries and nine supplementary dual-sequence entries. Sun’s 2019 collection accounts for 55 of the 81. The comparison uses the original numbers, prime domains, weights, cutoffs and precision. The register preserves earlier dated contributions in the main tables. Literature searches and the manuscript comparisons cannot establish that no other proof exists.

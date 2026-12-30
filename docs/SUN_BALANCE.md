@@ -2,19 +2,21 @@
 
 30 December 2026. The atlas tracks 411 main and 42 supplementary source records. A revised edition or a separately indexed remark can occupy its own row. A row with several assertions needs coverage of every clause at the stated precision, truncation length and primes.
 
-| Evidence | 29 December CSV | After seven atlas papers and scope review | After five Sun preprints |
-| --- | ---: | ---: | ---: |
-| Literature or combined full coverage | 151 | 160 | 167 |
-| Full proof proposal | 131 | 170 | 164 |
-| **Full coverage subtotal** | **282** | **330** | **331** |
-| Partial | 61 | 60 | 59 |
-| Unresolved | 14 | 14 | 14 |
-| Related work only | 48 | 0 | 0 |
-| Refutation or discrepancy in the printed statement | 44 | 45 | 45 |
-| Domain or version issue | 4 | 4 | 4 |
-| **Records** | **453** | **453** | **453** |
+| Evidence | 29 December CSV | After seven atlas papers and scope review | After five Sun preprints | After recovery audit |
+| --- | ---: | ---: | ---: | ---: |
+| Literature or combined full coverage | 151 | 160 | 167 | 167 |
+| Full proof proposal | 131 | 170 | 164 | 164 |
+| **Full coverage subtotal** | **282** | **330** | **331** | **331** |
+| Partial | 61 | 60 | 59 | 59 |
+| Unresolved | 14 | 14 | 14 | 15 |
+| Related work only | 48 | 0 | 0 | 0 |
+| Refutation or discrepancy in the printed statement | 44 | 45 | 45 | 44 |
+| Domain or version issue | 4 | 4 | 4 | 4 |
+| **Records** | **453** | **453** | **453** | **453** |
 
 [Current ledger and five-paper crosswalk](../catalog/sun_dec30.csv) · [Previous ledger with the full evidence history](../catalog/effective_status_binomial_nine.csv)
+
+[Recovery and credit for the 44 distinct cases](RECOVERY_44.md). The original SUN19-053 returns to unresolved after correcting the transcription of its harmonic numerator. The 44 remaining discrepancy records represent 43 distinct problems because AT-307 duplicates AT-271.
 
 ## What changed the total
 
