@@ -2,9 +2,52 @@
 
 **29 December 2026** · 411 main entries · 42 supplementary records
 
-[Latest four papers and current 453-entry balance](#four-recovered-hypergeometric-manuscripts-and-latest-catalogue-balance) · [Earlier four Sun manuscripts and balance](#four-new-sun-manuscripts-and-current-catalogue-balance) · [Recovered Sun submissions and earlier balance](#recovered-sun-manuscripts-and-current-catalogue-balance-28-december-snapshot) · [Earlier six Sun preprints](#six-new-sun-preprints) · [Current 18-entry balance](#sun-78-and-the-current-18-entry-project-28-december-2026) · [27 December snapshot](#the-18-entry-project-27-december-snapshot) · [Pre-recovery catalogue balance](#catalogue-balance-28-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Data](catalog/combined_progress.csv)
+[Nine manuscripts and current 453-entry balance](#nine-binomial-manuscripts-and-current-balance) · [Previous four hypergeometric papers](#four-recovered-hypergeometric-manuscripts-and-previous-catalogue-balance) · [Earlier four Sun manuscripts and balance](#four-new-sun-manuscripts-and-current-catalogue-balance) · [Recovered Sun submissions and earlier balance](#recovered-sun-manuscripts-and-current-catalogue-balance-28-december-snapshot) · [Earlier six Sun preprints](#six-new-sun-preprints) · [Current 18-entry balance](#sun-78-and-the-current-18-entry-project-28-december-2026) · [27 December snapshot](#the-18-entry-project-27-december-snapshot) · [Pre-recovery catalogue balance](#catalogue-balance-28-december-2026) · [R5 preprints](#r5-supercongruence-series) · [Earlier R5 follow-up](#follow-up-on-partial-entries) · [Latest comparisons](#factorial-blocks-and-truncated-periods) · [81-entry review](#review-of-81-entries) · [Programme](#programme-scope) · [Priority](#priority-review) · [17 proposals](docs/PROPOSED_PROOFS.md) · [Last 11](#the-last-11-groups) · [Source index](#source-index) · [Sun 2019](#sun-2019) · [Progress](#progress) · [Supplement](#supplementary-records) · [Current data](catalog/effective_status_binomial_nine.csv) · [Original data](catalog/combined_progress.csv)
 
-## Four recovered hypergeometric manuscripts and latest catalogue balance
+## Nine binomial manuscripts and current balance
+
+**29 December 2026** · Santiago Pineda Montoya and Vedran Menđušić · 93 manuscript pages
+
+Reproducibility code [10.5281/zenodo.25774925](https://doi.org/10.5281/zenodo.25774925) · [Code ZIP](papers/binomial-nine/Exact_checks_9.zip) · CC BY 4.0
+
+All nine articles are public on Zenodo. Each record contains the PDF and its standalone LaTeX source. The repositories date this release 30 December 2026 UTC. The atlas uses the date in Bogotá. HexagonMath identifiers marked “under review” are reserved. Use the Zenodo links until the corresponding records are public.
+
+| ID | Manuscript | Pages | Zenodo | HexagonMath |
+| --- | --- | ---: | --- | --- |
+| N19 | [CM comparisons and polynomial defects for the central binomial transform of Zagier's sequence W](papers/binomial-nine/N19.pdf) · [Source](papers/binomial-nine/N19.zip) | 11 | [10.5281/zenodo.25774986](https://doi.org/10.5281/zenodo.25774986) | 2612.11827v1 (under review) |
+| N11 | [Convergence of alternating binomial squares at prime-power cutoffs](papers/binomial-nine/N11.pdf) · [Source](papers/binomial-nine/N11.zip) | 12 | [10.5281/zenodo.25774983](https://doi.org/10.5281/zenodo.25774983) | 2612.11828v1 (under review) |
+| N7 | [Two weighted sextic congruences at discriminant −12](papers/binomial-nine/N7.pdf) · [Source](papers/binomial-nine/N7.zip) | 9 | [10.5281/zenodo.25774985](https://doi.org/10.5281/zenodo.25774985) | 2612.11829v1 (under review) |
+| N21 | [A congruence of order five in the height for successive differences of binomial sums](papers/binomial-nine/N21.pdf) · [Source](papers/binomial-nine/N21.zip) | 9 | [10.5281/zenodo.25775009](https://doi.org/10.5281/zenodo.25775009) | 2612.11833v1 (under review) |
+| N16 | [Signed multinomial sums and the parity of their polynomial quotients](papers/binomial-nine/N16.pdf) · [Source](papers/binomial-nine/N16.zip) | 6 | [10.5281/zenodo.25775014](https://doi.org/10.5281/zenodo.25775014) | 2612.11831v1 (under review) |
+| N4 | [Hurwitz stability of Turán determinants for the transformed polynomials of Mao and Xiao](papers/binomial-nine/N4.pdf) · [Source](papers/binomial-nine/N4.zip) | 14 | [10.5281/zenodo.25775011](https://doi.org/10.5281/zenodo.25775011) | 2612.11832v1 (under review) |
+| N10 | [Alternating Franel moments at arbitrary weights and deformed reciprocal sums](papers/binomial-nine/N10.pdf) · [Source](papers/binomial-nine/N10.zip) | 12 | [10.5281/zenodo.25775086](https://doi.org/10.5281/zenodo.25775086) | 2612.11837v1 (under review) |
+| N18 | [An exact interpolation remainder for central binomial polynomials at prime-power cutoffs](papers/binomial-nine/N18.pdf) · [Source](papers/binomial-nine/N18.zip) | 6 | [10.5281/zenodo.25775082](https://doi.org/10.5281/zenodo.25775082) | 2612.11836v1 (under review) |
+| N8 | [Bernoulli values and normalized congruences for the Kimoto–Wakayama numbers](papers/binomial-nine/N8.pdf) · [Source](papers/binomial-nine/N8.zip) | 14 | [10.5281/zenodo.25775080](https://doi.org/10.5281/zenodo.25775080) | 2612.11835v1 (under review) |
+
+### Strict balance for the 453 source records
+
+| Evidence status | Main (411) | Supplement (42) | All (453) | Sun 2019 (100) |
+| --- | ---: | ---: | ---: | ---: |
+| Earlier complete claim or combined coverage | 131 | 20 | 151 | 4 |
+| Complete proof candidate | 119 | 12 | 131 | 37 |
+| Partial result | 56 | 5 | 61 | 29 |
+| Unresolved with no matching result located | 9 | 5 | 14 | 9 |
+| Related work only | 48 | 0 | 48 | 7 |
+| Refutation or discrepancy in print | 44 | 0 | 44 | 13 |
+| Domain or version issue | 4 | 0 | 4 | 1 |
+| **Total** | **411** | **42** | **453** | **100** |
+
+**One record changes category.** N19 moves [AT-039](https://arxiv.org/abs/1803.10051v7) from related work to a complete proof candidate. Theorems A and B cover all seven parameters in Conjecture 4.28 and its quadratic-form clauses. The two additional parameters do not change the count.
+
+**One corrected statement remains flagged.** N7 treats the inert formulas in [AT-155](https://arxiv.org/abs/2111.04538v2) and derives the split formulas using earlier results. The printed split quadratic moment has an extra factor of p. The original record remains in the discrepancy category. The other seven papers cover external questions or refinements. SUN19-057 remains partial.
+
+The atlas counts source statements. Its 151 earlier claims include combined coverage and prior work of the authors. The 131 candidates are proposed proofs. Public posting does not establish their correctness or priority. The 18-entry project remains at 15 full-scope proposals and three partial results.
+
+[Current 453-entry ledger](catalog/effective_status_binomial_nine.csv) · [Statement crosswalk](catalog/binomial_nine_links.csv) · [Manuscript metadata](catalog/binomial_nine_preprints.csv) · [Scope and counting notes](docs/BINOMIAL_NINE.md) · [Previous ledger](catalog/effective_status_hypergeom_dec29.csv)
+
+## Four recovered hypergeometric manuscripts and previous catalogue balance
+
+*Historical snapshot before the nine binomial manuscripts.*
 
 **29 December 2026 (Bogotá).** Santiago Pineda Montoya and Vedran Menđušić. Four manuscripts (38 prepared pages) and their source/check scripts have been publicly deposited on Zenodo under CC BY 4.0. The first three are public HexagonMath preprints; N6 is already publicly available through Zenodo but has not been submitted to HexagonMath (submission-slot limit). Public preprints and numerical checks do not certify proofs.
 
@@ -17,7 +60,7 @@
 
 [Zenodo DOI 10.5281/zenodo.25765547](https://doi.org/10.5281/zenodo.25765547) · [Reproducibility ZIP](papers/recovered-hypergeom-dec29/Supercongruences_4_Reproducibility.zip) · [Metadata and SHA-256 checksums](catalog/hypergeom_dec29_preprints.csv) · [Source-statement crosswalk](catalog/hypergeom_dec29_links.csv) · [Release notes](docs/HYPERGEOM_DEC29.md)
 
-### Current catalogue balance (strict source-statement accounting)
+### Hypergeometric snapshot (strict source-statement accounting)
 
 | Evidence status | Main (411) | Supplement (42) | All (453) | Sun 2019 (100) |
 | --- | ---: | ---: | ---: | ---: |
@@ -38,7 +81,7 @@ One pre-existing main entry changes from partial to complete-candidate: **AT-061
 
 **Publication backlog:** N6 is the sole manuscript of the four still awaiting HexagonMath submission. The previous six recovered Sun manuscripts (2612.10909, 10919, 10912, 10913, 10914, 10915) and four Sun manuscripts (2612.11286, 11289, 11291, 11293) were verified public on 29 December. The older five R10 companion preprints (2612.08950, 08951, 08953, 08954, 08956) are also public (version 1 dated 27 December 2026); they extend existing atlas entries and do not add five newly closed conjectures. No other wholly unpublished complete-proposal manuscript was identified in these recovered batches. The separately managed six private manuscripts are excluded. The original 18-entry project remains **15 full-scope candidates and three partial entries** (Almkvist–Zudilin IV-C/1.1, SW-unit, Beckwith 1.6). This is not a claim that no other unexamined draft exists.
 
-[Current 453-entry ledger](catalog/effective_status_hypergeom_dec29.csv) · [Previous strict snapshot](catalog/effective_status_sun_four_dec29.csv) · [Current release crosswalk](catalog/hypergeom_dec29_links.csv) · [Verified publication status](catalog/hypergeom_dec29_verified_publications.csv)
+[Hypergeometric snapshot](catalog/effective_status_hypergeom_dec29.csv) · [Previous strict snapshot](catalog/effective_status_sun_four_dec29.csv) · [Hypergeometric crosswalk](catalog/hypergeom_dec29_links.csv) · [Verified publication status](catalog/hypergeom_dec29_verified_publications.csv)
 
 ## Four new Sun manuscripts and current catalogue balance
 
